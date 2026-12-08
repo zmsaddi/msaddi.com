@@ -120,6 +120,27 @@
       "title": "Need Laser Cutting Services?",
       "description": "Get a free quote for your project",
       "button": "Request Quote"
+    },
+    "faq": {
+      "title": "Laser Cutting — Frequently Asked Questions",
+      "items": [
+        {
+          "q": "What is the maximum thickness MSADDI can laser cut?",
+          "a": "MSADDI.EST cuts sheet metal up to 40 mm thick on a 6000×2500 mm fiber-laser bed with a precision of ±0.1 mm, at our workshop in Aleppo, Syria."
+        },
+        {
+          "q": "Which materials can you laser cut?",
+          "a": "We laser cut steel, stainless steel, aluminum, copper and bronze — both ferrous and non-ferrous sheet metal."
+        },
+        {
+          "q": "How accurate is your laser cutting?",
+          "a": "Cutting accuracy is ±0.1 mm with clean, burr-free edges, suitable for precision parts and production runs."
+        },
+        {
+          "q": "Do you offer laser cutting for customers outside Aleppo?",
+          "a": "Yes. We are based in Aleppo, Syria and serve customers across Syria, Turkey and the wider Middle East. Send your drawings for a quote via WhatsApp, phone (+963 944 244 604) or email (info@msaddi.com)."
+        }
+      ]
     }
   },
   "cncBending": {
@@ -231,6 +252,27 @@
       "title": "Need CNC Bending Services?",
       "description": "Get a free quote for your project",
       "button": "Request Quote"
+    },
+    "faq": {
+      "title": "CNC Bending — Frequently Asked Questions",
+      "items": [
+        {
+          "q": "What is your maximum CNC bending capacity?",
+          "a": "Our CNC press brake delivers 135 tons of force over a 3200 mm working length, bending steel up to 20 mm thick with ±0.5° accuracy."
+        },
+        {
+          "q": "Which materials can you bend?",
+          "a": "We bend steel, stainless steel and aluminum sheet and plate on our CNC press brake."
+        },
+        {
+          "q": "How long a part can you bend?",
+          "a": "Up to 3200 mm of bend length with a 135-ton press brake, at our workshop in Aleppo, Syria."
+        },
+        {
+          "q": "How do I get a CNC bending quote?",
+          "a": "Send your drawings or samples via WhatsApp, phone (+963 944 244 604) or email (info@msaddi.com). We serve Syria, Turkey and the Middle East."
+        }
+      ]
     }
   },
   "flangingDishing": {
@@ -340,6 +382,27 @@
       "title": "Need Flanging & Dishing Services?",
       "description": "Get a free quote for your project",
       "button": "Request Quote"
+    },
+    "faq": {
+      "title": "Flanging & Dishing — Frequently Asked Questions",
+      "items": [
+        {
+          "q": "What sizes can you flange and dish?",
+          "a": "We flange and dish heads up to 2000 mm in diameter, in material thickness of 1–10 mm, with forming angles from 30° to 180°."
+        },
+        {
+          "q": "Which materials can you flange and dish?",
+          "a": "Steel, stainless steel, aluminum and copper."
+        },
+        {
+          "q": "What is flanging & dishing used for?",
+          "a": "It forms dished ends and flanged heads for tanks, pressure vessels, boilers and similar fabrications."
+        },
+        {
+          "q": "Where do you provide flanging & dishing services?",
+          "a": "From our workshop in Aleppo, Syria, serving Syria, Turkey and the Middle East. Contact us via WhatsApp, phone (+963 944 244 604) or email (info@msaddi.com)."
+        }
+      ]
     }
   },
   "customFabrication": {
@@ -486,6 +549,27 @@
       "title": "Have a Custom Project?",
       "description": "Contact us to discuss your requirements",
       "button": "Start Your Project"
+    },
+    "faq": {
+      "title": "Custom Metal Fabrication — Frequently Asked Questions",
+      "items": [
+        {
+          "q": "What does your custom metal fabrication include?",
+          "a": "End-to-end sheet-metal fabrication: laser cutting, CNC bending, flanging & dishing, welding, assembly and finishing — built to your drawings."
+        },
+        {
+          "q": "Can you manufacture parts from my own drawings?",
+          "a": "Yes. Send CAD files or drawings and we fabricate to spec in steel, stainless steel, aluminum, copper or bronze."
+        },
+        {
+          "q": "Which industries do you serve?",
+          "a": "Construction, manufacturing, automotive, HVAC, energy and general industry."
+        },
+        {
+          "q": "Where are you located and how do I get a quote?",
+          "a": "We are in Aleppo, Syria, serving Syria, Turkey and the Middle East. Request a quote via WhatsApp, phone (+963 944 244 604) or email (info@msaddi.com)."
+        }
+      ]
     }
   }
 }
