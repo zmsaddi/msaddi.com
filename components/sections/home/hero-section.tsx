@@ -44,7 +44,7 @@ export function HeroSection() {
       </div>
 
       {/* ⚡ MOBILE-OPTIMIZED: Responsive container and spacing */}
-      <div className="container-custom pt-32 sm:pt-40 lg:pt-48 pb-12 sm:pb-16 lg:pb-20 relative z-10">
+      <div className="container-custom pt-24 sm:pt-32 lg:pt-40 pb-12 sm:pb-16 lg:pb-20 relative z-10">
         <div className="max-w-4xl mx-auto">
 
           {/* Text Content Card - 70% Transparent - MOBILE-OPTIMIZED */}
