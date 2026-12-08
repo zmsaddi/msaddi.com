@@ -55,7 +55,7 @@ const translations = {
         requestQuote: "Angebot anfordern", language: "Sprache"
       },
       footer: {
-        companyDescription: "MSADDI.EST - Führender Blechverarbeiter mit über 30 Jahren Erfahrung.",
+        companyDescription: "MSADDI.EST - Führender Blechverarbeiter mit über 60 Jahren Erfahrung.",
         location: "Al-Shaqeef Industriezone, Aleppo, Syrien",
         email: "E-Mail", phone: "Telefon", address: "Adresse"
       }
@@ -78,7 +78,7 @@ const translations = {
     },
     about: {
       page: { title: "Über MSADDI - Blechverarbeitung Syrien" },
-      intro: { title: "Über 30 Jahre Exzellenz in der Metallverarbeitung" }
+      intro: { title: "Über 60 Jahre Exzellenz in der Metallverarbeitung" }
     },
     contact: {
       page: { title: "Kontakt MSADDI - Angebot Blechverarbeitung" },
@@ -94,7 +94,7 @@ const translations = {
         requestQuote: "Solicitar presupuesto", language: "Idioma"
       },
       footer: {
-        companyDescription: "MSADDI.EST - Líder en fabricación de chapa metálica con más de 30 años.",
+        companyDescription: "MSADDI.EST - Líder en fabricación de chapa metálica con más de 60 años.",
         location: "Zona Industrial Al-Shaqeef, Alepo, Siria"
       }
     },
@@ -120,7 +120,7 @@ const translations = {
         requestQuote: "Richiedi preventivo", language: "Lingua"
       },
       footer: {
-        companyDescription: "MSADDI.EST - Leader nella lavorazione lamiere con oltre 30 anni.",
+        companyDescription: "MSADDI.EST - Leader nella lavorazione lamiere con oltre 60 anni.",
         location: "Zona Industriale Al-Shaqeef, Aleppo, Siria"
       }
     },
@@ -146,7 +146,7 @@ const translations = {
         requestQuote: "Solicitar orçamento", language: "Idioma"
       },
       footer: {
-        companyDescription: "MSADDI.EST - Líder em fabricação de chapas metálicas com mais de 30 anos.",
+        companyDescription: "MSADDI.EST - Líder em fabricação de chapas metálicas com mais de 60 anos.",
         location: "Zona Industrial Al-Shaqeef, Alepo, Síria"
       }
     },
@@ -172,7 +172,7 @@ const translations = {
         requestQuote: "Offerte aanvragen", language: "Taal"
       },
       footer: {
-        companyDescription: "MSADDI.EST - Leider in plaatbewerking met meer dan 30 jaar ervaring.",
+        companyDescription: "MSADDI.EST - Leider in plaatbewerking met meer dan 60 jaar ervaring.",
         location: "Al-Shaqeef Industriezone, Aleppo, Syrië"
       }
     },

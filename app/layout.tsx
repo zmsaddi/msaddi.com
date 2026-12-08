@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     default: "MSADDI.EST - Metal Fabrication Syria | Laser Cutting Services Aleppo",
     template: "%s | MSADDI.EST Metal Fabrication",
   },
-  description: "MSADDI.EST - Leading metal fabrication company in Syria. Professional laser cutting up to 40mm, CNC bending 135T/3200mm, custom sheet metal solutions. 30+ years serving construction, automotive & industrial sectors in Aleppo.",
+  description: "MSADDI.EST - Leading metal fabrication company in Syria. Professional laser cutting up to 40mm, CNC bending 135T/3200mm, custom sheet metal solutions. 60+ years serving construction, automotive & industrial sectors in Aleppo.",
   keywords: ["sheet metal fabrication Syria", "laser cutting services Aleppo", "metal fabrication Syria", "CNC bending", "laser cutting 40mm", "6000x2500mm laser cutting", "135T press brake", "industrial metal fabrication", "stainless steel cutting", "aluminum fabrication", "flanging dishing Syria", "tank head manufacturing", "custom metal parts", "MSADDI Aleppo"],
   authors: [{ name: "MSADDI.EST" }],
   creator: "MSADDI.EST",

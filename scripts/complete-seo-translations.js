@@ -12,7 +12,7 @@ const translations = {
         "cta1": "Obtener Presupuesto Gratuito",
         "cta2": "Ver Servicios",
         "stats": {
-          "years": "30+ años",
+          "years": "60+ años",
           "yearsLabel": "Experiencia en fabricación de metales",
           "projects": "500+",
           "projectsLabel": "Proyectos industriales",
@@ -62,7 +62,7 @@ const translations = {
         "cta1": "Richiedi Preventivo Gratuito",
         "cta2": "Visualizza Servizi",
         "stats": {
-          "years": "30+ anni",
+          "years": "60+ anni",
           "yearsLabel": "Esperienza nella lavorazione dei metalli",
           "projects": "500+",
           "projectsLabel": "Progetti industriali",
@@ -112,7 +112,7 @@ const translations = {
         "cta1": "Obter Orçamento Grátis",
         "cta2": "Ver Serviços",
         "stats": {
-          "years": "30+ anos",
+          "years": "60+ anos",
           "yearsLabel": "Experiência em fabricação de metais",
           "projects": "500+",
           "projectsLabel": "Projetos industriais",
@@ -162,7 +162,7 @@ const translations = {
         "cta1": "Gratis Offerte Aanvragen",
         "cta2": "Bekijk Diensten",
         "stats": {
-          "years": "30+ jaar",
+          "years": "60+ jaar",
           "yearsLabel": "Ervaring in metaalbewerking",
           "projects": "500+",
           "projectsLabel": "Industriële projecten",
@@ -212,7 +212,7 @@ const translations = {
         "cta1": "Kostenloses Angebot Anfordern",
         "cta2": "Dienste Ansehen",
         "stats": {
-          "years": "30+ Jahre",
+          "years": "60+ Jahre",
           "yearsLabel": "Erfahrung in der Metallverarbeitung",
           "projects": "500+",
           "projectsLabel": "Industrieprojekte",

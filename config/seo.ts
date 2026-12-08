@@ -128,57 +128,57 @@ export const seoConfig = {
   // Meta Descriptions (optimized for each page with location keywords)
   metaDescriptions: {
     en: {
-      home: "Sheet Metal Laser Cutting Aleppo Syria - MSADDI.EST. Professional laser cutting up to 40mm, CNC press brake bending 135T, custom metal fabrication. 30+ years serving Aleppo, Syria.",
+      home: "Sheet Metal Laser Cutting Aleppo Syria - MSADDI.EST. Professional laser cutting up to 40mm, CNC press brake bending 135T, custom metal fabrication. 60+ years serving Aleppo, Syria.",
       services: "Laser cutting services Aleppo Syria: Industrial laser cutting (6000x2500mm), sheet metal bending (135T/3200mm), flanging & dishing, custom metal fabrication in Aleppo. ISO quality.",
-      about: "MSADDI.EST Aleppo Syria - 30+ years sheet metal fabrication excellence. Leading metal cutting company in Aleppo. Trusted for precision laser cutting, CNC bending, custom solutions.",
+      about: "MSADDI.EST Aleppo Syria - 60+ years sheet metal fabrication excellence. Leading metal cutting company in Aleppo. Trusted for precision laser cutting, CNC bending, custom solutions.",
       contact: "Contact MSADDI.EST for laser cutting quotes in Aleppo Syria. Metal fabrication, bending, tank manufacturing. Call +963 944 244 604. Al-Shaqeef Industrial Zone, Aleppo, Syria."
     },
     ar: {
-      home: "قص ليزر معادن حلب سوريا - مسدّي للصناعات المعدنية. قص ليزر احترافي حتى 40مم، ثني CNC 135 طن، تصنيع معادن مخصص. خبرة 30+ سنة في حلب، سوريا.",
+      home: "قص ليزر معادن حلب سوريا - مسدّي للصناعات المعدنية. قص ليزر احترافي حتى 40مم، ثني CNC 135 طن، تصنيع معادن مخصص. خبرة 60+ سنة في حلب، سوريا.",
       services: "خدمات قص ليزر حلب سوريا: قص ليزر صناعي (6000×2500مم)، ثني صفائح معدنية (135طن/3200مم)، تشفيه وتقعير، تصنيع معادن مخصص في حلب. جودة ISO.",
-      about: "مسدّي حلب سوريا - 30+ عامًا من التميز في تصنيع المعادن. شركة رائدة في قص المعادن في حلب. موثوقة للقص بالليزر الدقيق، ثني CNC، حلول مخصصة.",
+      about: "مسدّي حلب سوريا - 60+ عامًا من التميز في تصنيع المعادن. شركة رائدة في قص المعادن في حلب. موثوقة للقص بالليزر الدقيق، ثني CNC، حلول مخصصة.",
       contact: "اتصل بمسدّي لعروض أسعار قص الليزر في حلب سوريا. تصنيع معادن، ثني، تصنيع خزانات. اتصل +963 944 244 604. المنطقة الصناعية الشقيف، حلب، سوريا."
     },
     tr: {
-      home: "Sac Metal Lazer Kesim Halep Suriye - MSADDI.EST. Profesyonel lazer kesim 40mm'ye kadar, CNC pres fren bükme 135T, özel metal imalat. Halep, Suriye'de 30+ yıl.",
+      home: "Sac Metal Lazer Kesim Halep Suriye - MSADDI.EST. Profesyonel lazer kesim 40mm'ye kadar, CNC pres fren bükme 135T, özel metal imalat. Halep, Suriye'de 60+ yıl.",
       services: "Lazer kesim hizmetleri Halep Suriye: Endüstriyel lazer kesim (6000x2500mm), sac metal bükme (135T/3200mm), flanşlama ve bombeleştirme, Halep'te özel metal imalat. ISO kalite.",
-      about: "MSADDI.EST Halep Suriye - 30+ yıl sac metal işleme mükemmelliği. Halep'te lider metal kesim şirketi. Hassas lazer kesim, CNC bükme, özel çözümler için güvenilir.",
+      about: "MSADDI.EST Halep Suriye - 60+ yıl sac metal işleme mükemmelliği. Halep'te lider metal kesim şirketi. Hassas lazer kesim, CNC bükme, özel çözümler için güvenilir.",
       contact: "Halep Suriye'de lazer kesim teklifleri için MSADDI.EST ile iletişime geçin. Metal imalat, bükme, tank üretimi. +963 944 244 604. Al-Shaqeef Sanayi Bölgesi, Halep, Suriye."
     },
     fr: {
-      home: "Découpe Laser Métal Alep Syrie - MSADDI.EST. Découpe laser professionnelle jusqu'à 40mm, pliage presse plieuse CNC 135T, fabrication métallique sur mesure. 30+ ans à Alep, Syrie.",
+      home: "Découpe Laser Métal Alep Syrie - MSADDI.EST. Découpe laser professionnelle jusqu'à 40mm, pliage presse plieuse CNC 135T, fabrication métallique sur mesure. 60+ ans à Alep, Syrie.",
       services: "Services de découpe laser Alep Syrie: Découpe laser industrielle (6000x2500mm), pliage tôle (135T/3200mm), bordage et emboutissage, fabrication métallique personnalisée à Alep. Qualité ISO.",
-      about: "MSADDI.EST Alep Syrie - 30+ ans d'excellence en fabrication métallique. Entreprise leader en découpe métal à Alep. De confiance pour découpe laser précise, pliage CNC, solutions personnalisées.",
+      about: "MSADDI.EST Alep Syrie - 60+ ans d'excellence en fabrication métallique. Entreprise leader en découpe métal à Alep. De confiance pour découpe laser précise, pliage CNC, solutions personnalisées.",
       contact: "Contactez MSADDI.EST pour devis découpe laser à Alep Syrie. Fabrication métallique, pliage, fabrication de réservoirs. +963 944 244 604. Zone Industrielle Al-Shaqeef, Alep, Syrie."
     },
     de: {
-      home: "Blech Laserschneiden Aleppo Syrien - MSADDI.EST. Professionelles Laserschneiden bis 40mm, CNC Abkantpresse 135T, kundenspezifische Metallbearbeitung. 30+ Jahre in Aleppo, Syrien.",
+      home: "Blech Laserschneiden Aleppo Syrien - MSADDI.EST. Professionelles Laserschneiden bis 40mm, CNC Abkantpresse 135T, kundenspezifische Metallbearbeitung. 60+ Jahre in Aleppo, Syrien.",
       services: "Laserschneiden Dienstleistungen Aleppo Syrien: Industrielles Laserschneiden (6000x2500mm), Blechbiegen (135T/3200mm), Bördeln und Tiefziehen, kundenspezifische Metallbearbeitung in Aleppo. ISO Qualität.",
-      about: "MSADDI.EST Aleppo Syrien - 30+ Jahre Exzellenz in Metallbearbeitung. Führendes Metallschneidunternehmen in Aleppo. Vertrauenswürdig für präzises Laserschneiden, CNC Biegen, kundenspezifische Lösungen.",
+      about: "MSADDI.EST Aleppo Syrien - 60+ Jahre Exzellenz in Metallbearbeitung. Führendes Metallschneidunternehmen in Aleppo. Vertrauenswürdig für präzises Laserschneiden, CNC Biegen, kundenspezifische Lösungen.",
       contact: "Kontaktieren Sie MSADDI.EST für Laserschneiden Angebote in Aleppo Syrien. Metallbearbeitung, Biegen, Tankherstellung. +963 944 244 604. Al-Shaqeef Industriegebiet, Aleppo, Syrien."
     },
     es: {
-      home: "Corte Láser Metal Alepo Siria - MSADDI.EST. Corte láser profesional hasta 40mm, plegado prensa plegadora CNC 135T, fabricación metálica personalizada. 30+ años en Alepo, Siria.",
+      home: "Corte Láser Metal Alepo Siria - MSADDI.EST. Corte láser profesional hasta 40mm, plegado prensa plegadora CNC 135T, fabricación metálica personalizada. 60+ años en Alepo, Siria.",
       services: "Servicios de corte láser Alepo Siria: Corte láser industrial (6000x2500mm), plegado chapa (135T/3200mm), flangeado y embutido, fabricación metálica personalizada en Alepo. Calidad ISO.",
-      about: "MSADDI.EST Alepo Siria - 30+ años de excelencia en fabricación metálica. Empresa líder en corte de metal en Alepo. Confiable para corte láser preciso, plegado CNC, soluciones personalizadas.",
+      about: "MSADDI.EST Alepo Siria - 60+ años de excelencia en fabricación metálica. Empresa líder en corte de metal en Alepo. Confiable para corte láser preciso, plegado CNC, soluciones personalizadas.",
       contact: "Contacte MSADDI.EST para presupuestos de corte láser en Alepo Siria. Fabricación metálica, plegado, fabricación de tanques. +963 944 244 604. Zona Industrial Al-Shaqeef, Alepo, Siria."
     },
     it: {
-      home: "Taglio Laser Metallo Aleppo Siria - MSADDI.EST. Taglio laser professionale fino a 40mm, piegatura pressa piegatrice CNC 135T, lavorazione metalli personalizzata. 30+ anni ad Aleppo, Siria.",
+      home: "Taglio Laser Metallo Aleppo Siria - MSADDI.EST. Taglio laser professionale fino a 40mm, piegatura pressa piegatrice CNC 135T, lavorazione metalli personalizzata. 60+ anni ad Aleppo, Siria.",
       services: "Servizi di taglio laser Aleppo Siria: Taglio laser industriale (6000x2500mm), piegatura lamiera (135T/3200mm), flangiatura e imbutitura, lavorazione metalli personalizzata ad Aleppo. Qualità ISO.",
-      about: "MSADDI.EST Aleppo Siria - 30+ anni di eccellenza nella lavorazione metalli. Azienda leader nel taglio metallo ad Aleppo. Affidabile per taglio laser preciso, piegatura CNC, soluzioni personalizzate.",
+      about: "MSADDI.EST Aleppo Siria - 60+ anni di eccellenza nella lavorazione metalli. Azienda leader nel taglio metallo ad Aleppo. Affidabile per taglio laser preciso, piegatura CNC, soluzioni personalizzate.",
       contact: "Contatta MSADDI.EST per preventivi taglio laser ad Aleppo Siria. Lavorazione metalli, piegatura, fabbricazione serbatoi. +963 944 244 604. Zona Industriale Al-Shaqeef, Aleppo, Siria."
     },
     nl: {
-      home: "Plaatwerk Lasersnijden Aleppo Syrië - MSADDI.EST. Professioneel lasersnijden tot 40mm, CNC kantpers buigen 135T, op maat gemaakte metaalbewerking. 30+ jaar in Aleppo, Syrië.",
+      home: "Plaatwerk Lasersnijden Aleppo Syrië - MSADDI.EST. Professioneel lasersnijden tot 40mm, CNC kantpers buigen 135T, op maat gemaakte metaalbewerking. 60+ jaar in Aleppo, Syrië.",
       services: "Lasersnijden diensten Aleppo Syrië: Industrieel lasersnijden (6000x2500mm), plaatwerk buigen (135T/3200mm), flensen en dieptrekken, op maat gemaakte metaalbewerking in Aleppo. ISO kwaliteit.",
-      about: "MSADDI.EST Aleppo Syrië - 30+ jaar uitmuntendheid in metaalbewerking. Toonaangevend metaalsnijbedrijf in Aleppo. Betrouwbaar voor nauwkeurig lasersnijden, CNC buigen, op maat gemaakte oplossingen.",
+      about: "MSADDI.EST Aleppo Syrië - 60+ jaar uitmuntendheid in metaalbewerking. Toonaangevend metaalsnijbedrijf in Aleppo. Betrouwbaar voor nauwkeurig lasersnijden, CNC buigen, op maat gemaakte oplossingen.",
       contact: "Neem contact op met MSADDI.EST voor lasersnijden offertes in Aleppo Syrië. Metaalbewerking, buigen, tankfabricage. +963 944 244 604. Al-Shaqeef Industriegebied, Aleppo, Syrië."
     },
     pt: {
-      home: "Corte a Laser Metal Aleppo Síria - MSADDI.EST. Corte a laser profissional até 40mm, dobra prensa dobradeira CNC 135T, fabricação de metal personalizada. 30+ anos em Aleppo, Síria.",
+      home: "Corte a Laser Metal Aleppo Síria - MSADDI.EST. Corte a laser profissional até 40mm, dobra prensa dobradeira CNC 135T, fabricação de metal personalizada. 60+ anos em Aleppo, Síria.",
       services: "Serviços de corte a laser Aleppo Síria: Corte a laser industrial (6000x2500mm), dobra de chapa (135T/3200mm), flangeamento e estampagem, fabricação de metal personalizada em Aleppo. Qualidade ISO.",
-      about: "MSADDI.EST Aleppo Síria - 30+ anos de excelência em fabricação de metal. Empresa líder em corte de metal em Aleppo. Confiável para corte a laser preciso, dobra CNC, soluções personalizadas.",
+      about: "MSADDI.EST Aleppo Síria - 60+ anos de excelência em fabricação de metal. Empresa líder em corte de metal em Aleppo. Confiável para corte a laser preciso, dobra CNC, soluções personalizadas.",
       contact: "Entre em contato com MSADDI.EST para orçamentos de corte a laser em Aleppo Síria. Fabricação de metal, dobra, fabricação de tanques. +963 944 244 604. Zona Industrial Al-Shaqeef, Aleppo, Síria."
     }
   },
@@ -270,7 +270,7 @@ export const seoConfig = {
           "name": "Turkey"
         }
       ],
-      "description": "Leading sheet metal laser cutting and fabrication company in Aleppo, Syria. Professional laser cutting up to 40mm, CNC bending 135T, custom metal manufacturing with 30+ years experience.",
+      "description": "Leading sheet metal laser cutting and fabrication company in Aleppo, Syria. Professional laser cutting up to 40mm, CNC bending 135T, custom metal manufacturing with 60+ years experience.",
       "knowsAbout": [
         "Laser Cutting",
         "Sheet Metal Fabrication",
@@ -328,55 +328,55 @@ export const seoConfig = {
     en: {
       home: "Sheet Metal Laser Cutting Aleppo Syria | MSADDI.EST",
       services: "Laser Cutting Services Aleppo | Metal Fabrication Syria | MSADDI",
-      about: "MSADDI Aleppo Syria | 30+ Years Metal Fabrication Excellence",
+      about: "MSADDI Aleppo Syria | 60+ Years Metal Fabrication Excellence",
       contact: "Contact MSADDI | Laser Cutting Quote Aleppo Syria"
     },
     ar: {
       home: "قص ليزر معادن حلب سوريا | مسدّي للصناعات المعدنية",
       services: "خدمات قص ليزر حلب | تصنيع معادن سوريا | مسدّي",
-      about: "مسدّي حلب سوريا | 30+ سنة تميز في تصنيع المعادن",
+      about: "مسدّي حلب سوريا | 60+ سنة تميز في تصنيع المعادن",
       contact: "اتصل بمسدّي | عرض أسعار قص ليزر حلب سوريا"
     },
     tr: {
       home: "Sac Metal Lazer Kesim Halep Suriye | MSADDI.EST",
       services: "Lazer Kesim Hizmetleri Halep | Metal İşleme Suriye | MSADDI",
-      about: "MSADDI Halep Suriye | 30+ Yıl Metal İşleme Mükemmelliği",
+      about: "MSADDI Halep Suriye | 60+ Yıl Metal İşleme Mükemmelliği",
       contact: "MSADDI İletişim | Lazer Kesim Teklifi Halep Suriye"
     },
     fr: {
       home: "Découpe Laser Métal Alep Syrie | MSADDI.EST",
       services: "Services Découpe Laser Alep | Fabrication Métallique Syrie | MSADDI",
-      about: "MSADDI Alep Syrie | 30+ Ans Excellence Fabrication Métallique",
+      about: "MSADDI Alep Syrie | 60+ Ans Excellence Fabrication Métallique",
       contact: "Contact MSADDI | Devis Découpe Laser Alep Syrie"
     },
     de: {
       home: "Blech Laserschneiden Aleppo Syrien | MSADDI.EST",
       services: "Laserschneiden Dienstleistungen Aleppo | Metallbearbeitung Syrien | MSADDI",
-      about: "MSADDI Aleppo Syrien | 30+ Jahre Metallbearbeitung Exzellenz",
+      about: "MSADDI Aleppo Syrien | 60+ Jahre Metallbearbeitung Exzellenz",
       contact: "MSADDI Kontakt | Laserschneiden Angebot Aleppo Syrien"
     },
     es: {
       home: "Corte Láser Metal Alepo Siria | MSADDI.EST",
       services: "Servicios Corte Láser Alepo | Fabricación Metálica Siria | MSADDI",
-      about: "MSADDI Alepo Siria | 30+ Años Excelencia Fabricación Metálica",
+      about: "MSADDI Alepo Siria | 60+ Años Excelencia Fabricación Metálica",
       contact: "Contacto MSADDI | Presupuesto Corte Láser Alepo Siria"
     },
     it: {
       home: "Taglio Laser Metallo Aleppo Siria | MSADDI.EST",
       services: "Servizi Taglio Laser Aleppo | Lavorazione Metalli Siria | MSADDI",
-      about: "MSADDI Aleppo Siria | 30+ Anni Eccellenza Lavorazione Metalli",
+      about: "MSADDI Aleppo Siria | 60+ Anni Eccellenza Lavorazione Metalli",
       contact: "Contatto MSADDI | Preventivo Taglio Laser Aleppo Siria"
     },
     nl: {
       home: "Plaatwerk Lasersnijden Aleppo Syrië | MSADDI.EST",
       services: "Lasersnijden Diensten Aleppo | Metaalbewerking Syrië | MSADDI",
-      about: "MSADDI Aleppo Syrië | 30+ Jaar Metaalbewerking Uitmuntendheid",
+      about: "MSADDI Aleppo Syrië | 60+ Jaar Metaalbewerking Uitmuntendheid",
       contact: "MSADDI Contact | Lasersnijden Offerte Aleppo Syrië"
     },
     pt: {
       home: "Corte a Laser Metal Aleppo Síria | MSADDI.EST",
       services: "Serviços Corte a Laser Aleppo | Fabricação Metal Síria | MSADDI",
-      about: "MSADDI Aleppo Síria | 30+ Anos Excelência Fabricação Metal",
+      about: "MSADDI Aleppo Síria | 60+ Anos Excelência Fabricação Metal",
       contact: "Contato MSADDI | Orçamento Corte a Laser Aleppo Síria"
     }
   },
