@@ -1,6 +1,8 @@
 import { NextResponse } from "next/server";
 import { env } from "@/lib/env";
 import { locales } from "@/config/locales";
+import { BLOG_SLUGS } from "@/config/blog";
+import { isArticleAvailable, availableLocales } from "@/lib/blog";
 import { SITE_LASTMOD } from "@/lib/seo-helpers";
 
 /**
@@ -44,10 +46,25 @@ export async function GET(
     { slug: "custom-fabrication", priority: "0.9", changefreq: "weekly" },
   ];
 
+  const allLocales = [...locales] as string[];
+
+  // Blog index (all locales) + article pages only where the article renders in
+  // THIS locale; each article's alternates list only the locales it exists in.
+  const blogPages = [
+    { path: "/blog", priority: "0.7", changefreq: "weekly", alt: allLocales },
+    ...BLOG_SLUGS.filter((slug) => isArticleAvailable(locale, slug)).map((slug) => ({
+      path: `/blog/${slug}`,
+      priority: "0.7",
+      changefreq: "monthly",
+      alt: availableLocales(slug),
+    })),
+  ];
+
   // Generate all page URLs for this locale
   const allPages = [
-    ...mainPages,
-    ...servicePages.map((s) => ({ path: `/services/${s.slug}`, priority: s.priority, changefreq: s.changefreq })),
+    ...mainPages.map((p) => ({ ...p, alt: allLocales })),
+    ...servicePages.map((s) => ({ path: `/services/${s.slug}`, priority: s.priority, changefreq: s.changefreq, alt: allLocales })),
+    ...blogPages,
   ];
 
   const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
@@ -69,7 +86,7 @@ export async function GET(
       <image:title>MSADDI.EST Logo</image:title>
       <image:caption>MSADDI.EST - Leading Sheet Metal Fabrication in Syria</image:caption>
     </image:image>` : ""}
-    ${locales
+    ${page.alt
       .map(
         (altLang) => `
     <xhtml:link
@@ -81,7 +98,7 @@ export async function GET(
     <xhtml:link
       rel="alternate"
       hreflang="x-default"
-      href="${baseUrl}/en${page.path}" />
+      href="${baseUrl}/${page.alt.includes("en") ? "en" : page.alt[0]}${page.path}" />
   </url>`
     )
     .join("")}

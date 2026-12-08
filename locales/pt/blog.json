@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "title": "Conhecimento industrial — Guias de chapa e metais | MSADDI.EST",
+    "description": "Guias simples e com fontes sobre corte a laser, dobragem CNC, flangeamento e abaulamento e escolha de metais — da MSADDI.EST, chapa em Alepo, Síria."
+  },
+  "index": {
+    "title": "Conhecimento industrial",
+    "subtitle": "Guias simples e com fontes que explicam corte, dobragem, conformação e escolha do metal em linguagem clara — com ligações a fontes fiáveis para quem quiser aprofundar.",
+    "readArticle": "Ler artigo",
+    "allArticles": "Todos os artigos",
+    "downloadLabel": "Descarregar o guia completo (PDF)",
+    "minRead": "min de leitura",
+    "ctaTitle": "Tem um projeto em metal?",
+    "ctaText": "Envie-nos o desenho, o material, a espessura e a quantidade e estudaremos a melhor forma de o fabricar.",
+    "ctaButton": "Pedir orçamento",
+    "rightsNotice": "© {year} MSADDI.EST — Todos os direitos reservados. São bem-vindas citações curtas com link para esta página.",
+    "copyLabel": "© MSADDI.EST — Fonte:"
+  }
+}

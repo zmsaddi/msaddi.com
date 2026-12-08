@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "title": "Savoir industriel — Guides tôlerie et métaux | MSADDI.EST",
+    "description": "Guides simples et sourcés sur la découpe laser, le pliage CNC, le bordage et emboutissage et le choix des métaux — par MSADDI.EST, tôlerie à Alep, Syrie."
+  },
+  "index": {
+    "title": "Savoir industriel",
+    "subtitle": "Des guides simples et sourcés qui expliquent la découpe, le pliage, la mise en forme et le choix des métaux en langage clair — avec des liens vers des sources fiables pour aller plus loin.",
+    "readArticle": "Lire l'article",
+    "allArticles": "Tous les articles",
+    "downloadLabel": "Télécharger le guide complet (PDF)",
+    "minRead": "min de lecture",
+    "ctaTitle": "Un projet métallique ?",
+    "ctaText": "Envoyez-nous le plan, la matière, l'épaisseur et la quantité, et nous étudierons la meilleure façon de le réaliser.",
+    "ctaButton": "Demander un devis",
+    "rightsNotice": "© {year} MSADDI.EST — Tous droits réservés. Les courtes citations avec un lien vers cette page sont les bienvenues.",
+    "copyLabel": "© MSADDI.EST — Source :"
+  }
+}

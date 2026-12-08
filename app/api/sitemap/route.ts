@@ -1,6 +1,8 @@
 import { NextResponse } from "next/server";
 import { env } from "@/lib/env";
 import { locales } from "@/config/locales";
+import { BLOG_SLUGS } from "@/config/blog";
+import { availableLocales } from "@/lib/blog";
 import { SITE_LASTMOD } from "@/lib/seo-helpers";
 
 export async function GET() {
@@ -27,9 +29,18 @@ export async function GET() {
 
   const currentDate = SITE_LASTMOD; // Stable last-modified date (see seo-helpers)
 
-  // Helper function to generate URL entries with hreflang
-  const generateUrlEntry = (path: string, priority: string, changefreq: string, includeImage = false) => {
-    return languages
+  // Helper function to generate URL entries with hreflang. `langsList` limits
+  // the URL + its alternates to the locales where the page exists (defaults to
+  // every locale); partially-translated blog articles pass a shorter list.
+  const generateUrlEntry = (
+    path: string,
+    priority: string,
+    changefreq: string,
+    includeImage = false,
+    langsList: readonly string[] = languages,
+  ) => {
+    const xDefault = langsList.includes("en") ? "en" : langsList[0] ?? "en";
+    return langsList
       .map(
         (lang) => `
   <url>
@@ -41,7 +52,7 @@ export async function GET() {
       <image:loc>${baseUrl}/logo.png</image:loc>
       <image:title>MSADDI.EST Logo</image:title>
       <image:caption>MSADDI.EST - Leading Sheet Metal Fabrication in Syria</image:caption>
-    </image:image>` : ""}${languages
+    </image:image>` : ""}${langsList
       .map(
         (altLang) => `
     <xhtml:link
@@ -53,7 +64,7 @@ export async function GET() {
     <xhtml:link
       rel="alternate"
       hreflang="x-default"
-      href="${baseUrl}/en${path}" />
+      href="${baseUrl}/${xDefault}${path}" />
   </url>`
       )
       .join("");
@@ -69,6 +80,10 @@ export async function GET() {
 
   <!-- Service Detail Pages - All 9 Languages (${languages.length * servicePages.length} URLs) -->
   ${servicePages.map((service) => generateUrlEntry(`/services/${service.slug}`, service.priority, service.changefreq)).join("")}
+
+  <!-- Blog index + articles - All 9 Languages (${languages.length * (1 + BLOG_SLUGS.length)} URLs) -->
+  ${generateUrlEntry("/blog", "0.7", "weekly")}
+  ${BLOG_SLUGS.map((slug) => generateUrlEntry(`/blog/${slug}`, "0.7", "monthly", false, availableLocales(slug))).join("")}
 
 </urlset>`;
 

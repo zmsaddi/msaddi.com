@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "title": "Endüstriyel Bilgi — Sac ve Metal Rehberleri | MSADDI.EST",
+    "description": "Lazer kesim, CNC bükme, flanş ve bombeleme ve metal seçimi hakkında basit, kaynaklı rehberler — Halep, Suriye'deki sac imalatçısı MSADDI.EST'ten."
+  },
+  "index": {
+    "title": "Endüstriyel Bilgi",
+    "subtitle": "Metal kesme, bükme, şekillendirme ve malzeme seçimini sade bir dille anlatan, kaynaklı rehberler — derinleşmek isteyenler için güvenilir kaynak bağlantılarıyla.",
+    "readArticle": "Makaleyi oku",
+    "allArticles": "Tüm makaleler",
+    "downloadLabel": "Tam rehberi indir (PDF)",
+    "minRead": "dk okuma",
+    "ctaTitle": "Metal projeniz mi var?",
+    "ctaText": "Çizim, malzeme, kalınlık ve adedi gönderin, en iyi üretim yolunu değerlendirelim.",
+    "ctaButton": "Teklif iste",
+    "rightsNotice": "© {year} MSADDI.EST — Tüm hakları saklıdır. Bu sayfaya bağlantı verilen kısa alıntılar memnuniyetle karşılanır.",
+    "copyLabel": "© MSADDI.EST — Kaynak:"
+  }
+}

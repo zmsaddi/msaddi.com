@@ -21,6 +21,7 @@ export function Header() {
     { href: `/${locale}`, label: t("home") },
     { href: `/${locale}/services`, label: t("services") },
     { href: `/${locale}/about`, label: t("about") },
+    { href: `/${locale}/blog`, label: t("blog") },
     { href: `/${locale}/contact`, label: t("contact") },
   ];
 

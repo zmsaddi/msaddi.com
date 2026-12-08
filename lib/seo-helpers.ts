@@ -21,7 +21,7 @@ export const SITE_URL = "https://www.msaddi.com";
  * both teach search engines to ignore lastmod. Bump this when site content
  * actually changes.
  */
-export const SITE_LASTMOD = "2026-12-08";
+export const SITE_LASTMOD = "2026-12-09";
 
 /**
  * Generate language alternates for a given path
@@ -31,18 +31,26 @@ export const SITE_LASTMOD = "2026-12-08";
  * @param currentLocale - The current locale (optional, for canonical URL)
  * @returns Object with canonical and languages alternates
  */
-export function generateAlternates(path: string, currentLocale?: string) {
+export function generateAlternates(
+  path: string,
+  currentLocale?: string,
+  localesList: readonly string[] = locales,
+) {
   // Remove leading slash if present
   const cleanPath = path.startsWith("/") ? path.substring(1) : path;
 
-  // Generate alternate links for all locales
-  const languages = [...locales].reduce((acc, lang) => {
+  // Generate alternate links only for the locales where the page actually
+  // exists (defaults to every locale). Advertising an alternate that 404s
+  // confuses crawlers, so partially-translated content passes a shorter list.
+  const languages = [...localesList].reduce((acc, lang) => {
     acc[lang] = `${SITE_URL}/${lang}/${cleanPath}`;
     return acc;
   }, {} as Record<string, string>);
 
-  // Add x-default pointing to English version
-  languages['x-default'] = `${SITE_URL}/en/${cleanPath}`;
+  // x-default points to English when available, otherwise the first available
+  // locale, so it never references a missing page.
+  const xDefault = localesList.includes("en") ? "en" : localesList[0] ?? "en";
+  languages['x-default'] = `${SITE_URL}/${xDefault}/${cleanPath}`;
 
   return {
     canonical: currentLocale ? `${SITE_URL}/${currentLocale}/${cleanPath}` : undefined,

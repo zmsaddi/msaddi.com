@@ -56,7 +56,7 @@ export default getRequestConfig(async ({ requestLocale }) => {
     }
   };
 
-  const [common, home, services, servicesDetails, about, contact, privacy, terms, seo] = await Promise.all([
+  const [common, home, services, servicesDetails, about, contact, privacy, terms, seo, blog] = await Promise.all([
     load('common'),
     load('home'),
     load('services'),
@@ -66,6 +66,7 @@ export default getRequestConfig(async ({ requestLocale }) => {
     load('privacy'),
     load('terms'),
     load('seo'),
+    load('blog'),
   ]);
 
   // Merge all translations with proper namespacing to support both flat and nested access
@@ -85,6 +86,7 @@ export default getRequestConfig(async ({ requestLocale }) => {
     privacy,
     terms,
     seo,
+    blog,
   };
 
   return {
