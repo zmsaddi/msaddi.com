@@ -69,24 +69,72 @@ User-agent: Yandex
 Allow: /
 Crawl-delay: 1
 
-# AI Crawlers (ChatGPT, Claude, Bard, etc. - Allow for AI Search Visibility)
+# AI Crawlers & Answer Engines — explicitly allowed so MSADDI's services can be
+# discovered and cited by ChatGPT, Claude, Perplexity, Gemini, Copilot, etc.
+# (training/indexing crawlers and live "answer" fetchers both listed).
+
+# OpenAI / ChatGPT
 User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
 Allow: /
 
 User-agent: ChatGPT-User
 Allow: /
 
-User-agent: Google-Extended
+# Anthropic / Claude
+User-agent: ClaudeBot
 Allow: /
 
-User-agent: CCBot
+User-agent: Claude-Web
 Allow: /
 
 User-agent: anthropic-ai
 Allow: /
 
-User-agent: ClaudeBot
+User-agent: Claude-SearchBot
 Allow: /
+
+# Perplexity
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+# Google (Gemini / AI Overviews) & Apple Intelligence
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Microsoft Copilot / others
+User-agent: Amazonbot
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+User-agent: YouBot
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+# Common Crawl (feeds many LLM datasets)
+User-agent: CCBot
+Allow: /
+
+# llms.txt: machine-readable company + services summary for AI assistants
+# See https://www.msaddi.com/llms.txt
 
 # Sitemap: a single index that points to the 9 per-language sitemaps.
 # (Declaring only the index avoids listing the same URLs in several sitemaps.)
