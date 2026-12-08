@@ -1,6 +1,6 @@
-import { getTranslations } from "next-intl/server";
+import { getTranslations, unstable_setRequestLocale } from "next-intl/server";
 import { Metadata } from "next";
-import { locales } from "@/config/locales";
+import { locales, getOgLocale } from "@/config/locales";
 
 interface TermsPageProps {
   params: { locale: string };
@@ -37,7 +37,7 @@ export async function generateMetadata({ params }: TermsPageProps): Promise<Meta
       description: t("description"),
       url: canonicalUrl,
       siteName: "MSADDI.EST",
-      locale: params.locale === 'ar' ? 'ar_SY' : params.locale === 'tr' ? 'tr_TR' : 'en_US',
+      locale: getOgLocale(params.locale),
       type: "website",
     },
     twitter: {
@@ -53,6 +53,7 @@ export async function generateMetadata({ params }: TermsPageProps): Promise<Meta
 }
 
 export default async function TermsPage({ params }: TermsPageProps) {
+  unstable_setRequestLocale(params.locale);
   const t = await getTranslations({
     locale: params.locale,
     namespace: "terms"
@@ -110,7 +111,7 @@ export default async function TermsPage({ params }: TermsPageProps) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }}
       />
 
-      <main className="pt-32 pb-16 min-h-screen">
+      <div className="pt-32 pb-16 min-h-screen">
         <div className="container-custom">
           <div className="max-w-4xl mx-auto">
           <h1 className="text-4xl font-heading font-bold mb-8">
@@ -185,7 +186,7 @@ export default async function TermsPage({ params }: TermsPageProps) {
           </div>
         </div>
       </div>
-    </main>
+    </div>
     </>
   );
 }

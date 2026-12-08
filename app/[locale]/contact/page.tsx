@@ -1,4 +1,5 @@
 import dynamic from "next/dynamic";
+import { unstable_setRequestLocale } from "next-intl/server";
 import { ContactHero } from "@/components/sections/contact/contact-hero";
 import { ContactForm } from "@/components/sections/contact/contact-form";
 import { ContactInfo } from "@/components/sections/contact/contact-info";
@@ -35,6 +36,7 @@ export async function generateMetadata({ params }: ContactPageProps) {
 }
 
 export default function ContactPage({ params }: ContactPageProps) {
+  unstable_setRequestLocale(params.locale);
   return (
     <>
       <StructuredData page="contact" locale={params.locale} />

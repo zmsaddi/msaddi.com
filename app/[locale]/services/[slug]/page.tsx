@@ -1,7 +1,17 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { getTranslations } from "next-intl/server";
-import { locales, isValidLocale } from "@/config/locales";
+import { getTranslations, unstable_setRequestLocale } from "next-intl/server";
+import { locales, isValidLocale, getOgLocale } from "@/config/locales";
+import { generateBreadcrumbData } from "@/config/seo";
+import {
+  generateAlternates,
+  getFullUrl,
+  getSchemaId,
+  getImageUrl,
+  ORGANIZATION_ID,
+  LOGO_URL,
+  SITE_URL,
+} from "@/lib/seo-helpers";
 import { ServiceDetailHero } from "@/components/sections/services/service-detail-hero";
 import { ServiceDetailSpecs } from "@/components/sections/services/service-detail-specs";
 import { ServiceDetailFeatures } from "@/components/sections/services/service-detail-features";
@@ -20,8 +30,22 @@ const SLUG_TO_KEY = {
 type Slug = keyof typeof SLUG_TO_KEY;
 type ServiceKey = (typeof SLUG_TO_KEY)[Slug];
 
+const SLUGS = Object.keys(SLUG_TO_KEY) as Slug[];
+
+const SERVICE_TYPE: Record<ServiceKey, string> = {
+  laserCutting: "Laser Cutting Services",
+  cncBending: "CNC Bending Services",
+  flangingDishing: "Flanging & Dishing Services",
+  customFabrication: "Custom Metal Fabrication",
+};
+
 interface ServiceDetailPageProps {
   params: { locale: string; slug: string };
+}
+
+// Pre-render every locale × service slug at build time.
+export function generateStaticParams() {
+  return locales.flatMap((locale) => SLUGS.map((slug) => ({ locale, slug })));
 }
 
 export async function generateMetadata({
@@ -37,45 +61,31 @@ export async function generateMetadata({
     namespace: `services-details.${serviceKey}.meta`,
   });
 
-  const baseUrl = "https://www.msaddi.com";
-  const path = `/${locale}/services/${slug}`;
-  const url = `${baseUrl}${path}`;
-
-  const languages = [...locales].reduce((acc, lang) => {
-    acc[lang] = `${baseUrl}/${lang}/services/${slug}`;
-    return acc;
-  }, {} as Record<string, string>);
-  languages["x-default"] = `${baseUrl}/en/services/${slug}`;
-
   const title = t("title");
   const description = t("description");
+  const ogImage = getImageUrl(`/images/demo/service-${slug}-demo.webp`);
 
   return {
-    title,
+    // Title already carries the brand suffix — absolute prevents the root
+    // layout template from appending the brand again.
+    title: { absolute: title },
     description,
-    metadataBase: new URL(baseUrl),
-    alternates: { canonical: url, languages },
+    metadataBase: new URL(SITE_URL),
+    alternates: generateAlternates(`services/${slug}`, locale),
     openGraph: {
       title,
       description,
-      url,
+      url: getFullUrl(locale, `services/${slug}`),
       siteName: "MSADDI.EST",
-      locale: locale === "ar" ? "ar_SY" : locale === "tr" ? "tr_TR" : "en_US",
+      locale: getOgLocale(locale),
       type: "website",
-      images: [
-        {
-          url: `${baseUrl}/og-image.png`,
-          width: 1200,
-          height: 630,
-          alt: title,
-        },
-      ],
+      images: [{ url: ogImage, width: 1200, height: 630, alt: title }],
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
-      images: [`${baseUrl}/og-image.png`],
+      images: [ogImage],
     },
     robots: { index: true, follow: true },
   };
@@ -88,58 +98,60 @@ export default async function ServiceDetailPage({
     notFound();
   }
 
-  const serviceKey = SLUG_TO_KEY[slug as Slug] as ServiceKey;
+  unstable_setRequestLocale(locale);
+
+  const serviceKey = SLUG_TO_KEY[slug as Slug];
 
   const t = await getTranslations({
     locale,
     namespace: `services-details.${serviceKey}`,
   });
   const tNav = await getTranslations({ locale, namespace: "common.nav" });
+  const tContact = await getTranslations({ locale, namespace: "contact.info" });
 
-  const baseUrl = "https://www.msaddi.com";
-
-  // Service / Product structured data — gives each service a catalog-style rich result.
+  // Service structured data — catalog-style rich result, linked to the Organization entity.
   const serviceJsonLd = {
     "@context": "https://schema.org",
     "@type": "Service",
+    "@id": getSchemaId(`${locale}/services/${slug}`),
     name: t("hero.title"),
     description: t("meta.description"),
-    serviceType: t("hero.title"),
-    url: `${baseUrl}/${locale}/services/${slug}`,
-    image: `${baseUrl}/images/demo/service-${slug}-demo.webp`,
-    areaServed: ["Aleppo", "Syria", "Middle East"],
+    serviceType: SERVICE_TYPE[serviceKey],
+    category: "Metal Fabrication",
+    url: getFullUrl(locale, `services/${slug}`),
+    image: getImageUrl(`/images/demo/service-${slug}-demo.webp`),
+    areaServed: { "@type": "Country", name: "Syria" },
     provider: {
       "@type": "Organization",
+      "@id": ORGANIZATION_ID,
       name: "MSADDI.EST",
-      url: baseUrl,
-      logo: `${baseUrl}/logo.png`,
-      telephone: "+963944244604",
+      url: SITE_URL,
+      logo: LOGO_URL,
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: "Aleppo",
+        addressRegion: "Aleppo Governorate",
+        addressCountry: "SY",
+        streetAddress: "Al-Shaqeef Industrial Zone",
+      },
+      contactPoint: {
+        "@type": "ContactPoint",
+        telephone: tContact("items.phone.value"),
+        email: tContact("items.email.value"),
+        contactType: "Customer Service",
+        availableLanguage: ["English", "Arabic", "Turkish"],
+      },
     },
   };
 
-  const breadcrumbJsonLd = {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    itemListElement: [
-      {
-        "@type": "ListItem",
-        position: 1,
-        name: tNav("home"),
-        item: `${baseUrl}/${locale}`,
-      },
-      {
-        "@type": "ListItem",
-        position: 2,
-        name: tNav("services"),
-        item: `${baseUrl}/${locale}/services`,
-      },
-      {
-        "@type": "ListItem",
-        position: 3,
-        name: t("hero.title"),
-      },
+  const breadcrumbJsonLd = generateBreadcrumbData(
+    [
+      { name: tNav("home"), url: "" },
+      { name: tNav("services"), url: "/services" },
+      { name: t("hero.title"), url: "" },
     ],
-  };
+    locale
+  );
 
   return (
     <>

@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { env } from "@/lib/env";
 import { locales } from "@/config/locales";
+import { SITE_LASTMOD } from "@/lib/seo-helpers";
 
 /**
  * Language-specific sitemap generation
@@ -23,7 +24,7 @@ export async function GET(
   }
 
   const baseUrl = env.NEXT_PUBLIC_SITE_URL;
-  const currentDate = new Date().toISOString().split('T')[0];
+  const currentDate = SITE_LASTMOD;
 
   // Main pages
   const mainPages = [

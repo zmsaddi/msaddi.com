@@ -462,3 +462,35 @@
   unicode-range: U+0660-0669, U+06F0-06F9; /* Arabic-Indic digits */
   src: local('Inter'); /* Force fallback to Inter which uses Latin numerals */
 }
+
+/* ♿ Respect the user's OS "reduce motion" setting (WCAG 2.3.3):
+   near-instant transitions/animations and no smooth scroll. */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ♿ Skip-to-content link: hidden until keyboard-focused. */
+.skip-to-content {
+  position: absolute;
+  inset-inline-start: 0.5rem;
+  top: -3rem;
+  z-index: 100;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  background-color: #0D1116;
+  color: #ffffff;
+  transition: top 0.15s ease;
+}
+.skip-to-content:focus {
+  top: 0.5rem;
+}

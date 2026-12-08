@@ -27,7 +27,8 @@ export function ServiceDetailHero({ serviceKey }: ServiceDetailHeroProps) {
           src={serviceImages[serviceKey]}
           alt={t("title")}
           fill
-          quality={85}
+          priority
+          quality={75}
           sizes="100vw"
           className="object-cover object-center"
         />

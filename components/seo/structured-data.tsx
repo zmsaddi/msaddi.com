@@ -1,4 +1,3 @@
-import Script from "next/script";
 import { getTranslations } from "next-intl/server";
 import { seoConfig, generateBreadcrumbData, generateFAQData } from "@/config/seo";
 
@@ -13,6 +12,18 @@ export async function StructuredData({ page, locale }: StructuredDataProps) {
 
   // Organization structured data (appears on all pages)
   const organizationData = seoConfig.structuredData.organization;
+
+  // WebSite entity (site-wide) — resolves `#website` references used elsewhere
+  // and makes the site eligible for the brand sitelinks treatment.
+  const websiteData = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": "https://www.msaddi.com/#website",
+    url: "https://www.msaddi.com",
+    name: "MSADDI.EST",
+    inLanguage: locale,
+    publisher: { "@id": "https://www.msaddi.com/#organization" },
+  };
 
   // Local business data (appears on home and contact pages)
   const localBusinessData = seoConfig.structuredData.localBusiness;
@@ -52,23 +63,24 @@ export async function StructuredData({ page, locale }: StructuredDataProps) {
   // Combine all structured data
   const structuredDataArray = [
     organizationData,
+    websiteData,
     page === "home" || page === "contact" ? localBusinessData : null,
     page === "services" ? servicesData : null,
     breadcrumbData,
     faqData
   ].filter(Boolean);
 
+  // Render JSON-LD as plain <script> tags in the server HTML so crawlers see
+  // Organization / LocalBusiness / FAQ / Breadcrumb data on the first pass.
   return (
     <>
       {structuredDataArray.map((data, index) => (
-        <Script
+        <script
           key={index}
-          id={`structured-data-${index}`}
           type="application/ld+json"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify(data),
           }}
-          strategy="afterInteractive"
         />
       ))}
     </>

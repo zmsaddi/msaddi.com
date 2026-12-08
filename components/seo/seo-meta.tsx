@@ -1,6 +1,6 @@
 import { Metadata } from "next";
 import { seoConfig, getKeywordsForPage } from "@/config/seo";
-import { locales } from "@/config/locales";
+import { locales, getOgLocale } from "@/config/locales";
 
 interface GenerateMetadataProps {
   title?: string;
@@ -56,7 +56,9 @@ export function generatePageMetadata({
       : undefined;
 
   return {
-    title: seoTitle,
+    // Page titles already carry the brand suffix, so mark them absolute to stop
+    // the root layout's title template from appending the brand a second time.
+    title: { absolute: seoTitle },
     description: seoDescription,
     keywords: seoKeywords.join(", "),
     authors: [{ name: "MSADDI.EST" }],
@@ -69,7 +71,7 @@ export function generatePageMetadata({
       description: seoDescription,
       url: url,
       siteName: "MSADDI.EST",
-      locale: locale === "ar" ? "ar_SY" : locale === "tr" ? "tr_TR" : "en_US",
+      locale: getOgLocale(locale),
       type: "website",
       images: [
         {

@@ -1,6 +1,6 @@
-import { getTranslations } from "next-intl/server";
+import { getTranslations, unstable_setRequestLocale } from "next-intl/server";
 import { Metadata } from "next";
-import { locales } from "@/config/locales";
+import { locales, getOgLocale } from "@/config/locales";
 
 interface PrivacyPageProps {
   params: { locale: string };
@@ -37,7 +37,7 @@ export async function generateMetadata({ params }: PrivacyPageProps): Promise<Me
       description: t("description"),
       url: canonicalUrl,
       siteName: "MSADDI.EST",
-      locale: params.locale === 'ar' ? 'ar_SY' : params.locale === 'tr' ? 'tr_TR' : 'en_US',
+      locale: getOgLocale(params.locale),
       type: "website",
     },
     twitter: {
@@ -53,6 +53,7 @@ export async function generateMetadata({ params }: PrivacyPageProps): Promise<Me
 }
 
 export default async function PrivacyPage({ params }: PrivacyPageProps) {
+  unstable_setRequestLocale(params.locale);
   const t = await getTranslations({
     locale: params.locale,
     namespace: "privacy"
@@ -110,7 +111,7 @@ export default async function PrivacyPage({ params }: PrivacyPageProps) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }}
       />
 
-      <main className="pt-32 pb-16 min-h-screen">
+      <div className="pt-32 pb-16 min-h-screen">
         <div className="container-custom">
           <div className="max-w-4xl mx-auto">
           <h1 className="text-4xl font-heading font-bold mb-8">
@@ -169,7 +170,7 @@ export default async function PrivacyPage({ params }: PrivacyPageProps) {
           </div>
         </div>
       </div>
-    </main>
+    </div>
     </>
   );
 }

@@ -1,9 +1,11 @@
 import { NextResponse } from "next/server";
 import { env } from "@/lib/env";
+import { locales } from "@/config/locales";
+import { SITE_LASTMOD } from "@/lib/seo-helpers";
 
 export async function GET() {
   const baseUrl = env.NEXT_PUBLIC_SITE_URL;
-  const languages = ["en", "ar", "tr", "fr", "de", "es", "it", "nl", "pt"];
+  const languages = locales;
 
   // Main pages with their priorities and change frequencies for better SEO
   const mainPages = [
@@ -23,7 +25,7 @@ export async function GET() {
     { slug: "custom-fabrication", priority: "0.9", changefreq: "weekly" },
   ];
 
-  const currentDate = new Date().toISOString().split('T')[0]; // Format: YYYY-MM-DD
+  const currentDate = SITE_LASTMOD; // Stable last-modified date (see seo-helpers)
 
   // Helper function to generate URL entries with hreflang
   const generateUrlEntry = (path: string, priority: string, changefreq: string, includeImage = false) => {

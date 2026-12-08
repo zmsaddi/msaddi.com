@@ -7,12 +7,8 @@ const nextConfig = {
   reactStrictMode: true,
   images: {
     formats: ['image/avif', 'image/webp'],
-    remotePatterns: [
-      {
-        protocol: 'https',
-        hostname: '**',
-      },
-    ],
+    // All images are served locally from /public, so no remote hosts are
+    // allowed — this closes the image-optimizer open-proxy/abuse vector.
   },
   async headers() {
     return [

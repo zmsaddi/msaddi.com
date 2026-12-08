@@ -63,7 +63,7 @@ const translations = {
     home: {
       hero: {
         title: "MSADDI.EST - Laserschneiden und Blechverarbeitung in Syrien",
-        subtitle: "Führender Anbieter von Präzisions-Laserschneiden und CNC-Biegen seit 1994",
+        subtitle: "Führender Anbieter von Präzisions-Laserschneiden und CNC-Biegen seit 1960",
         description: "Spezialist für Laserschneiden bis 40mm, 135T Biegen und maßgeschneiderte Fertigung."
       }
     },
@@ -101,7 +101,7 @@ const translations = {
     home: {
       hero: {
         title: "MSADDI.EST - Corte Láser y Fabricación Metálica en Siria",
-        subtitle: "Líder en corte láser de precisión y plegado CNC desde 1994"
+        subtitle: "Líder en corte láser de precisión y plegado CNC desde 1960"
       }
     },
     services: {
@@ -127,7 +127,7 @@ const translations = {
     home: {
       hero: {
         title: "MSADDI.EST - Taglio Laser e Lavorazione Lamiere in Siria",
-        subtitle: "Leader nel taglio laser di precisione e piegatura CNC dal 1994"
+        subtitle: "Leader nel taglio laser di precisione e piegatura CNC dal 1960"
       }
     },
     services: {
@@ -153,7 +153,7 @@ const translations = {
     home: {
       hero: {
         title: "MSADDI.EST - Corte a Laser e Fabricação Metálica na Síria",
-        subtitle: "Líder em corte a laser de precisão e dobra CNC desde 1994"
+        subtitle: "Líder em corte a laser de precisão e dobra CNC desde 1960"
       }
     },
     services: {
@@ -179,7 +179,7 @@ const translations = {
     home: {
       hero: {
         title: "MSADDI.EST - Lasersnijden en Metaalbewerking in Syrië",
-        subtitle: "Leider in precisie lasersnijden en CNC buigen sinds 1994"
+        subtitle: "Leider in precisie lasersnijden en CNC buigen sinds 1960"
       }
     },
     services: {

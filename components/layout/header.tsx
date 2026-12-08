@@ -44,6 +44,16 @@ export function Header() {
     };
   }, [isMobileMenuOpen]);
 
+  // Close the mobile menu with the Escape key.
+  useEffect(() => {
+    if (!isMobileMenuOpen) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setIsMobileMenuOpen(false);
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [isMobileMenuOpen]);
+
   return (
     <header
       className={cn(
@@ -106,6 +116,7 @@ export function Header() {
                       : "text-text-primary hover:bg-primary/10 hover:text-primary"
                   )}
                   href={item.href}
+                  aria-current={pathname === item.href ? "page" : undefined}
                 >
                   {item.label}
                 </Link>
@@ -127,6 +138,8 @@ export function Header() {
           )}
           onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
           aria-label={tCommon("toggleMenu")}
+          aria-expanded={isMobileMenuOpen}
+          aria-controls="mobile-menu"
         >
           {isMobileMenuOpen ? (
             // X (Close) Icon - Inline SVG
@@ -166,6 +179,7 @@ export function Header() {
 
       {/* ⚡ MOBILE-OPTIMIZED: Faster animations and better touch targets */}
       <div
+        id="mobile-menu"
         className={cn(
           "lg:hidden fixed left-0 right-0 bg-surface-white border-t border-outline",
           "transition-all duration-200 shadow-elevation-3",
@@ -196,6 +210,7 @@ export function Header() {
                       : "text-text-primary hover:bg-primary/10 hover:text-primary"
                   )}
                   href={item.href}
+                  aria-current={pathname === item.href ? "page" : undefined}
                   onClick={() => setIsMobileMenuOpen(false)}
                 >
                   {item.label}

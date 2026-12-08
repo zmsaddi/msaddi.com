@@ -48,6 +48,20 @@ export function isRTL(locale: Locale): boolean {
   return rtlLocales.includes(locale);
 }
 
+// Open Graph locale codes (og:locale) per app locale.
+const ogLocales: Partial<Record<string, string>> = {
+  ar: 'ar_SY',
+  tr: 'tr_TR',
+};
+
+/**
+ * Map an app locale to its Open Graph `og:locale` value.
+ * Falls back to 'en_US' for locales without a specific mapping.
+ */
+export function getOgLocale(locale: string): string {
+  return ogLocales[locale] ?? 'en_US';
+}
+
 /**
  * Check if a locale is a main/visible locale
  */

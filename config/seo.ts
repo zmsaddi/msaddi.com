@@ -188,11 +188,12 @@ export const seoConfig = {
     organization: {
       "@context": "https://schema.org",
       "@type": "Organization",
+      "@id": "https://www.msaddi.com/#organization",
       "name": "MSADDI.EST",
       "alternateName": "مسدّي للصناعات المعدنية",
       "url": "https://www.msaddi.com",
       "logo": "https://www.msaddi.com/logo.png",
-      "foundingDate": "1994",
+      "foundingDate": "1960",
       "description": "Leading sheet metal fabrication company in Syria specializing in laser cutting, bending, and custom manufacturing.",
       "address": {
         "@type": "PostalAddress",
@@ -214,6 +215,8 @@ export const seoConfig = {
     localBusiness: {
       "@context": "https://schema.org",
       "@type": "LocalBusiness",
+      "@id": "https://www.msaddi.com/#localbusiness",
+      "parentOrganization": { "@id": "https://www.msaddi.com/#organization" },
       "name": "MSADDI.EST - Sheet Metal Laser Cutting",
       "alternateName": ["مؤسسة مسدي", "MSADDI Metal Fabrication", "مسدّي للصناعات المعدنية"],
       "image": "https://www.msaddi.com/logo.png",

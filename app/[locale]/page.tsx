@@ -1,4 +1,5 @@
 import dynamic from "next/dynamic";
+import { unstable_setRequestLocale } from "next-intl/server";
 import { HeroSection } from "@/components/sections/home/hero-section";
 import { StructuredData } from "@/components/seo/structured-data";
 import { generatePageMetadata } from "@/components/seo/seo-meta";
@@ -39,6 +40,7 @@ export async function generateMetadata({ params }: HomePageProps) {
 }
 
 export default function HomePage({ params }: HomePageProps) {
+  unstable_setRequestLocale(params.locale);
   return (
     <>
       <StructuredData page="home" locale={params.locale} />

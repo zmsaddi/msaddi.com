@@ -76,7 +76,8 @@
     "toggleMenu": "تبديل القائمة",
     "mapTitle": "خريطة موقع MSADDI.EST",
     "companyLogo": "MSADDI.EST",
-    "closeTooltip": "إغلاق التلميح"
+    "closeTooltip": "إغلاق التلميح",
+    "skipToContent": "الانتقال إلى المحتوى"
   },
   "placeholders": {
     "workshopImage": "صورة المصنع"

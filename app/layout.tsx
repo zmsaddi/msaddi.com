@@ -1,41 +1,5 @@
 import type { Metadata } from "next";
-import { Inter, Cairo, Tajawal } from "next/font/google";
 import "./globals.css";
-
-// ⚡ PERFORMANCE: Optimized Font Loading
-// Only load weights that are actually used to reduce bundle size
-
-// Material Design 3 Typography - English
-const inter = Inter({
-  weight: ["400", "600", "700"], // Reduced from 4 to 3 weights (removed 500)
-  subsets: ["latin"],
-  display: "swap", // Prevent FOIT (Flash of Invisible Text)
-  variable: "--font-inter",
-  preload: true, // Preload critical font
-  fallback: ['system-ui', '-apple-system', 'sans-serif'],
-});
-
-// Material Design 3 Typography - Arabic (Headers)
-const cairo = Cairo({
-  weight: ["600", "700"], // Reduced from 4 to 2 weights (only bold for headers)
-  subsets: ["arabic"], // Removed "latin" subset (not needed)
-  display: "swap",
-  variable: "--font-cairo",
-  preload: false, // ⚡ Conditional preload via locale layout for Arabic pages only
-  fallback: ['Tajawal', 'Arial', 'sans-serif'],
-  adjustFontFallback: false, // Disable for better performance
-});
-
-// Material Design 3 Typography - Arabic (Body)
-const tajawal = Tajawal({
-  weight: ["400", "700"], // Reduced from 3 to 2 weights (removed 500)
-  subsets: ["arabic"], // Removed "latin" subset
-  display: "swap",
-  variable: "--font-tajawal",
-  preload: false, // ⚡ Conditional preload via locale layout for Arabic pages only
-  fallback: ['Arial', 'sans-serif'],
-  adjustFontFallback: false, // Disable for better performance
-});
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.msaddi.com"),
@@ -80,7 +44,7 @@ export const metadata: Metadata = {
     url: "https://www.msaddi.com",
     siteName: "MSADDI.EST Metal Fabrication",
     title: "MSADDI.EST - Metal Fabrication Syria | Laser Cutting Services",
-    description: "Professional metal fabrication in Syria. Laser cutting up to 40mm, CNC bending 135T/3200mm, custom sheet metal solutions. Serving Aleppo & Middle East since 1994.",
+    description: "Professional metal fabrication in Syria. Laser cutting up to 40mm, CNC bending 135T/3200mm, custom sheet metal solutions. Serving Aleppo & Middle East since 1960.",
     images: [
       {
         url: "/og-image.png",
@@ -93,37 +57,31 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "MSADDI.EST - Metal Fabrication Syria | Laser Cutting Services",
-    description: "Professional metal fabrication in Syria. Laser cutting up to 40mm, CNC bending 135T/3200mm, custom sheet metal solutions. Serving Aleppo & Middle East since 1994.",
+    description: "Professional metal fabrication in Syria. Laser cutting up to 40mm, CNC bending 135T/3200mm, custom sheet metal solutions. Serving Aleppo & Middle East since 1960.",
     images: ["/og-image.png"],
   },
+  icons: {
+    icon: [
+      { url: "/favicon.ico", sizes: "any" },
+      { url: "/favicon-32.png", type: "image/png", sizes: "32x32" },
+      { url: "/favicon-16.png", type: "image/png", sizes: "16x16" },
+      { url: "/icon-192.png", type: "image/png", sizes: "192x192" },
+      { url: "/icon-512.png", type: "image/png", sizes: "512x512" },
+    ],
+    shortcut: "/favicon.ico",
+    apple: [{ url: "/apple-touch-icon.png", sizes: "180x180" }],
+  },
+  manifest: "/site.webmanifest",
 };
 
+// The <html>/<body> tags are rendered in app/[locale]/layout.tsx, where the
+// active locale is known, so lang/dir are set in the server HTML (required for
+// correct hreflang signals and first-paint RTL). This root layout only carries
+// global metadata and the global stylesheet.
 export default function RootLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
-  return (
-    <html
-      className={`${inter.variable} ${cairo.variable} ${tajawal.variable}`}
-      suppressHydrationWarning
-    >
-      <head>
-        {/* ⚡ Performance: Resource Hints */}
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link rel="preconnect" href="https://www.googletagmanager.com" />
-
-        {/* ⚡ Performance: Preload Critical Assets */}
-        <link
-          rel="preload"
-          href="/logo.png"
-          as="image"
-          type="image/png"
-          fetchPriority="high"
-        />
-      </head>
-      <body className="font-inter antialiased min-h-screen flex flex-col bg-surface-light">{children}</body>
-    </html>
-  );
+  return children;
 }

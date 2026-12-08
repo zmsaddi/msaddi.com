@@ -178,68 +178,83 @@ function ContactFormContent() {
       <form onSubmit={handleSubmit(onSubmit)} className="space-y-6">
         <div className="grid md:grid-cols-2 gap-6">
           <div>
-            <label className="block text-sm font-medium mb-2">{t("fields.name.label")}</label>
+            <label htmlFor="contact-name" className="block text-sm font-medium mb-2">{t("fields.name.label")}</label>
             <input
               {...register("name")}
+              id="contact-name"
+              aria-invalid={errors.name ? "true" : undefined}
+              aria-describedby={errors.name ? "contact-name-error" : undefined}
               className="input-field"
               placeholder={t("fields.name.placeholder")}
             />
             {errors.name && (
-              <p className="text-red-500 text-sm mt-1">{errors.name.message}</p>
+              <p id="contact-name-error" role="alert" className="text-red-500 text-sm mt-1">{errors.name.message}</p>
             )}
           </div>
 
           <div>
-            <label className="block text-sm font-medium mb-2">{t("fields.email.label")}</label>
+            <label htmlFor="contact-email" className="block text-sm font-medium mb-2">{t("fields.email.label")}</label>
             <input
               {...register("email")}
+              id="contact-email"
               type="email"
+              aria-invalid={errors.email ? "true" : undefined}
+              aria-describedby={errors.email ? "contact-email-error" : undefined}
               className="input-field"
               placeholder={t("fields.email.placeholder")}
             />
             {errors.email && (
-              <p className="text-red-500 text-sm mt-1">{errors.email.message}</p>
+              <p id="contact-email-error" role="alert" className="text-red-500 text-sm mt-1">{errors.email.message}</p>
             )}
           </div>
         </div>
 
         <div className="grid md:grid-cols-2 gap-6">
           <div>
-            <label className="block text-sm font-medium mb-2">{t("fields.phone.label")}</label>
+            <label htmlFor="contact-phone" className="block text-sm font-medium mb-2">{t("fields.phone.label")}</label>
             <input
               {...register("phone")}
+              id="contact-phone"
               type="tel"
+              aria-invalid={errors.phone ? "true" : undefined}
+              aria-describedby={errors.phone ? "contact-phone-error" : undefined}
               className="input-field"
               placeholder={t("fields.phone.placeholder")}
             />
             {errors.phone && (
-              <p className="text-red-500 text-sm mt-1">{errors.phone.message}</p>
+              <p id="contact-phone-error" role="alert" className="text-red-500 text-sm mt-1">{errors.phone.message}</p>
             )}
           </div>
 
           <div>
-            <label className="block text-sm font-medium mb-2">{t("fields.subject.label")}</label>
+            <label htmlFor="contact-subject" className="block text-sm font-medium mb-2">{t("fields.subject.label")}</label>
             <input
               {...register("subject")}
+              id="contact-subject"
+              aria-invalid={errors.subject ? "true" : undefined}
+              aria-describedby={errors.subject ? "contact-subject-error" : undefined}
               className="input-field"
               placeholder={t("fields.subject.placeholder")}
             />
             {errors.subject && (
-              <p className="text-red-500 text-sm mt-1">{errors.subject.message}</p>
+              <p id="contact-subject-error" role="alert" className="text-red-500 text-sm mt-1">{errors.subject.message}</p>
             )}
           </div>
         </div>
 
         <div>
-          <label className="block text-sm font-medium mb-2">{t("fields.message.label")}</label>
+          <label htmlFor="contact-message" className="block text-sm font-medium mb-2">{t("fields.message.label")}</label>
           <textarea
             {...register("message")}
+            id="contact-message"
             rows={5}
+            aria-invalid={errors.message ? "true" : undefined}
+            aria-describedby={errors.message ? "contact-message-error" : undefined}
             className="input-field resize-none"
             placeholder={t("fields.message.placeholder")}
           />
           {errors.message && (
-            <p className="text-red-500 text-sm mt-1">{errors.message.message}</p>
+            <p id="contact-message-error" role="alert" className="text-red-500 text-sm mt-1">{errors.message.message}</p>
           )}
         </div>
 
@@ -295,6 +310,7 @@ function ContactFormContent() {
 
         {submitStatus === "success" && (
           <motion.div
+            role="alert"
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
             className="bg-green-100 dark:bg-green-900/20 border border-green-500 text-green-700 dark:text-green-400 px-4 py-3 rounded"
@@ -306,6 +322,7 @@ function ContactFormContent() {
 
         {submitStatus === "error" && (
           <motion.div
+            role="alert"
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
             className="bg-red-100 dark:bg-red-900/20 border border-red-500 text-red-700 dark:text-red-400 px-4 py-3 rounded"

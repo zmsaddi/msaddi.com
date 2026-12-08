@@ -14,6 +14,16 @@ import { locales } from "@/config/locales";
 export const SITE_URL = "https://www.msaddi.com";
 
 /**
+ * Last meaningful content-update date, in YYYY-MM-DD form, used as the sitemap
+ * <lastmod> for every URL. Deliberately a fixed editorial date, not a clock:
+ * a per-request `new Date()` stamps "today" on every crawl, and even a
+ * build-time `new Date()` advances on every rebuild with no content change —
+ * both teach search engines to ignore lastmod. Bump this when site content
+ * actually changes.
+ */
+export const SITE_LASTMOD = "2026-12-08";
+
+/**
  * Generate language alternates for a given path
  * Includes all supported locales + x-default
  *

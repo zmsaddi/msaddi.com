@@ -15,6 +15,7 @@ export function AboutHero() {
           src="/images/hero-metal-workshop.jpg"
           alt={t("imageAlt")}
           fill
+          priority
           quality={75}
           sizes="100vw"
           className="object-cover object-center"
