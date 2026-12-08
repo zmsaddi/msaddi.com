@@ -10,7 +10,7 @@ export function CTASection() {
   const locale = useLocale();
 
   return (
-    <section className="section-padding bg-gradient-to-r from-metal-gray to-dark-base relative overflow-hidden">
+    <section className="section-padding bg-secondary relative overflow-hidden">
       {/* Animated background pattern */}
       <div className="absolute inset-0 opacity-10">
         <div className="absolute inset-0 laser-beam" />

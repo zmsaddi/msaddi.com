@@ -47,7 +47,7 @@ export function WhatsAppButton() {
       >
         {/* Tooltip */}
         {isTooltipVisible && (
-          <div className="absolute bottom-full right-0 mb-3 max-w-[80vw] animate-in fade-in slide-in-from-bottom-2">
+          <div className="hidden sm:block absolute bottom-full right-0 mb-3 w-64 max-w-[80vw] animate-in fade-in slide-in-from-bottom-2">
             <div className="relative bg-white px-4 py-2 rounded-lg shadow-lg border border-gray-200">
               <button
                 onClick={() => setIsTooltipVisible(false)}
