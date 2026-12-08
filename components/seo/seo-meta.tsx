@@ -42,6 +42,19 @@ export function generatePageMetadata({
     languages: alternateLanguages
   };
 
+  // Site verification codes come from environment variables so the owner can
+  // paste the real Search Console / Yandex code in Vercel without a code change.
+  // When unset, no (fake) verification meta tag is emitted.
+  const googleVerification = process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION;
+  const yandexVerification = process.env.NEXT_PUBLIC_YANDEX_SITE_VERIFICATION;
+  const verification =
+    googleVerification || yandexVerification
+      ? {
+          ...(googleVerification ? { google: googleVerification } : {}),
+          ...(yandexVerification ? { yandex: yandexVerification } : {}),
+        }
+      : undefined;
+
   return {
     title: seoTitle,
     description: seoDescription,
@@ -86,9 +99,6 @@ export function generatePageMetadata({
         "max-snippet": -1,
       },
     },
-    verification: {
-      google: "verification-code-here",
-      yandex: "verification-code-here",
-    },
+    ...(verification ? { verification } : {}),
   };
 }

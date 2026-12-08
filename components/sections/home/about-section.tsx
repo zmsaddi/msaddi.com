@@ -2,13 +2,13 @@
 
 import { useTranslations } from "next-intl";
 import Link from "next/link";
+import Image from "next/image";
 import { useLocale } from "next-intl";
 import { motion } from "@/components/ui/motion";
 import { CheckCircle } from "lucide-react";
 
 export function AboutSection() {
   const t = useTranslations("home.about");
-  const tCommon = useTranslations("common.placeholders");
   const locale = useLocale();
 
   const features = [
@@ -30,12 +30,16 @@ export function AboutSection() {
             transition={{ duration: 0.6 }}
             className="relative"
           >
-            <div className="aspect-video bg-gradient-to-br from-primary/20 to-metal-gray/20 rounded-lg overflow-hidden">
-              <div className="absolute inset-0 metal-shine opacity-30" />
-              {/* Placeholder for workshop image */}
-              <div className="flex items-center justify-center h-full text-metal-gray/50">
-                <span className="text-lg">{tCommon("workshopImage")}</span>
-              </div>
+            <div className="relative aspect-video rounded-lg overflow-hidden shadow-elevation-2">
+              <Image
+                src="/images/hero-metal-workshop.jpg"
+                alt={t("title")}
+                fill
+                quality={70}
+                sizes="(max-width: 1024px) 100vw, 50vw"
+                className="object-cover object-center"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-secondary/40 to-transparent" />
             </div>
           </motion.div>
 

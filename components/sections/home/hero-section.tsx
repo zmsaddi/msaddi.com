@@ -4,31 +4,31 @@ import { useTranslations, useLocale } from "next-intl";
 import Link from "next/link";
 import Image from "next/image";
 import { motion } from "@/components/ui/motion";
-import { ArrowRight, CheckCircle } from "lucide-react";
+import { ArrowRight, MessageCircle, Sparkles } from "lucide-react";
 import { trackButtonClick } from "@/lib/gtag";
 import { cn } from "@/lib/utils";
+import { CONTACT_PHONE } from "@/components/sections/services/services-data";
 
 export function HeroSection() {
   const t = useTranslations("home.hero");
+  const tWhatsApp = useTranslations("common.whatsapp");
   const locale = useLocale();
   const isRTL = locale === "ar";
 
-  const features = [
-    t("stats.years") + " " + t("stats.yearsLabel"),
-    t("stats.projects") + " " + t("stats.projectsLabel"),
-    t("stats.satisfaction") + " " + t("stats.satisfactionLabel"),
-  ];
+  // Prefilled WhatsApp message (falls back gracefully if key missing)
+  const waMessage = encodeURIComponent(tWhatsApp("message"));
+  const whatsappUrl = `https://wa.me/${CONTACT_PHONE}?text=${waMessage}`;
 
+  // Compact headline trust stats (shown as a slim strip inside the card)
   const stats = [
-    { valueKey: "stats.cuttingArea", labelKey: "stats.cuttingAreaLabel", unit: "mm" },
-    { valueKey: "stats.bendingForce", labelKey: "stats.bendingForceLabel", unit: "" },
-    { valueKey: "stats.satisfaction", labelKey: "stats.satisfactionLabel", unit: "" },
-    { valueKey: "stats.projects", labelKey: "stats.projectsLabel", unit: "" },
+    { valueKey: "stats.years", labelKey: "stats.yearsLabel" },
+    { valueKey: "stats.projects", labelKey: "stats.projectsLabel" },
+    { valueKey: "stats.satisfaction", labelKey: "stats.satisfactionLabel" },
   ];
 
   return (
-    <section className="relative min-h-screen flex items-center overflow-hidden">
-      {/* Industrial background image with overlay - Material Design 3 - OPTIMIZED */}
+    <section className="relative flex items-center overflow-hidden min-h-[88vh] sm:min-h-screen">
+      {/* Industrial background image with overlay */}
       <div className="absolute inset-0">
         <Image
           src="/images/hero-metal-workshop.jpg"
@@ -39,97 +39,68 @@ export function HeroSection() {
           className="object-cover object-center"
           priority
         />
-        {/* Dark overlay for text readability */}
-        <div className="absolute inset-0 bg-gradient-to-br from-secondary/60 via-secondary/50 to-primary/55" />
+        <div className="absolute inset-0 bg-gradient-to-br from-secondary/70 via-secondary/55 to-primary/55" />
       </div>
 
-      {/* ⚡ MOBILE-OPTIMIZED: Responsive container and spacing */}
-      <div className="container-custom pt-24 sm:pt-32 lg:pt-40 pb-12 sm:pb-16 lg:pb-20 relative z-10">
-        <div className="max-w-4xl mx-auto">
-
-          {/* Text Content Card - 70% Transparent - MOBILE-OPTIMIZED */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
-            className="bg-white/70 backdrop-blur-md rounded-2xl p-6 sm:p-8 lg:p-12 shadow-2xl"
-          >
-            {/* ⚡ MOBILE-OPTIMIZED: Responsive heading using text-responsive utility */}
-            <h1 className="text-responsive-4xl font-heading font-bold text-text-primary mb-4 sm:mb-6">
-              {t("title")}
-              <span className="block text-accent mt-2">
-                {t("subtitle")}
-              </span>
-            </h1>
-
-            {/* ⚡ MOBILE-OPTIMIZED: Responsive description */}
-            <p className="text-responsive-base text-text-secondary mb-6 sm:mb-8 max-w-xl leading-relaxed">
-              {t("description")}
-            </p>
-
-            {/* Features List - Mobile-optimized spacing */}
-            <ul className="space-y-3 sm:space-y-4 mb-8 sm:mb-12">
-              {features.map((feature, index) => (
-                <motion.li
-                  key={index}
-                  initial={{ opacity: 0, x: isRTL ? 20 : -20 }}
-                  animate={{ opacity: 1, x: 0 }}
-                  transition={{ delay: 0.2 + index * 0.1 }}
-                  className="flex items-center gap-3"
-                >
-                  <CheckCircle className="h-5 w-5 text-accent flex-shrink-0" />
-                  <span className="text-responsive-base text-text-primary">
-                    {feature}
-                  </span>
-                </motion.li>
-              ))}
-            </ul>
-
-            {/* Material Design 3 Extended FAB Button - Touch-friendly */}
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.5 }}
-            >
-              <Link
-                href={`/${locale}/contact`}
-                onClick={() => trackButtonClick("hero_cta_primary")}
-                className="btn-fab-extended inline-flex min-h-[48px]"
-              >
-                {t("cta1")}
-                <ArrowRight className={cn(
-                  "h-5 w-5",
-                  isRTL && "rotate-180"
-                )} />
-              </Link>
-            </motion.div>
-          </motion.div>
-        </div>
-
-        {/* Bottom stats bar Card - 70% Transparent - MOBILE-OPTIMIZED */}
+      {/* MOBILE-FIRST: tighter vertical rhythm, one focused glass card */}
+      <div className="container-custom pt-28 sm:pt-32 lg:pt-40 pb-12 sm:pb-16 lg:pb-20 relative z-10">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 1.5 }}
-          className="mt-12 sm:mt-16 lg:mt-24 bg-white/70 backdrop-blur-md rounded-2xl p-6 sm:p-8 lg:p-12 shadow-2xl"
+          transition={{ duration: 0.6 }}
+          className="max-w-3xl bg-white/75 backdrop-blur-md rounded-2xl p-6 sm:p-8 lg:p-10 shadow-2xl"
         >
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
+          {/* Experience trust badge */}
+          <span className="inline-flex items-center gap-2 rounded-full bg-primary/10 text-primary px-3 py-1.5 text-sm font-semibold mb-4 sm:mb-5">
+            <Sparkles className="h-4 w-4 flex-shrink-0" />
+            {t("stats.years")} {t("stats.yearsLabel")}
+          </span>
+
+          {/* Heading */}
+          <h1 className="text-responsive-4xl font-heading font-bold text-text-primary mb-3 sm:mb-4">
+            {t("title")}
+            <span className="block text-accent mt-2">{t("subtitle")}</span>
+          </h1>
+
+          {/* Description */}
+          <p className="text-responsive-base text-text-secondary mb-6 sm:mb-8 max-w-xl leading-relaxed">
+            {t("description")}
+          </p>
+
+          {/* Dual CTA — primary quote + WhatsApp, stack on mobile */}
+          <div className="flex flex-col sm:flex-row gap-3 mb-7 sm:mb-8">
+            <Link
+              href={`/${locale}/contact`}
+              onClick={() => trackButtonClick("hero_cta_primary")}
+              className="btn-fab-extended inline-flex items-center justify-center min-h-[52px] w-full sm:w-auto"
+            >
+              {t("cta1")}
+              <ArrowRight className={cn("h-5 w-5", isRTL && "rotate-180")} />
+            </Link>
+
+            <a
+              href={whatsappUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => trackButtonClick("hero_cta_whatsapp")}
+              className="inline-flex items-center justify-center gap-2 min-h-[52px] w-full sm:w-auto rounded-full px-6 font-semibold text-green-700 bg-green-50 border border-green-500/40 hover:bg-green-100 transition-colors"
+            >
+              <MessageCircle className="h-5 w-5 flex-shrink-0" />
+              {tWhatsApp("button")}
+            </a>
+          </div>
+
+          {/* Compact stat strip (replaces the heavy second card on mobile) */}
+          <div className="grid grid-cols-3 gap-3 sm:gap-4 border-t border-text-primary/10 pt-5">
             {stats.map((stat, index) => (
-              <motion.div
-                key={index}
-                initial={{ opacity: 0, y: 10 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: 1.6 + index * 0.1 }}
-                className="text-center"
-              >
-                <p className="text-responsive-3xl font-bold text-accent latin-numerals">
+              <div key={index} className="text-center">
+                <p className="text-responsive-2xl font-bold text-accent latin-numerals leading-none">
                   {t(stat.valueKey)}
-                  {stat.unit && <span className="text-responsive-base font-normal">{stat.unit}</span>}
                 </p>
-                <p className="text-responsive-sm text-text-secondary mt-1">
+                <p className="text-xs sm:text-sm text-text-secondary mt-1.5 leading-snug">
                   {t(stat.labelKey)}
                 </p>
-              </motion.div>
+              </div>
             ))}
           </div>
         </motion.div>
