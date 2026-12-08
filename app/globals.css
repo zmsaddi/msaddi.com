@@ -42,12 +42,25 @@
     -webkit-overflow-scrolling: touch;
     /* Ensure Latin numerals in all contexts */
     font-variant-numeric: lining-nums;
+    /* ⚡ MOBILE: prevent any element from causing horizontal scroll (page sliding left/right) */
+    overflow-x: hidden;
   }
 
   body {
     @apply bg-surface text-text-primary;
     font-variant-numeric: lining-nums;
     font-feature-settings: "lnum" 1;
+    /* ⚡ MOBILE: contain width so nothing overflows the viewport horizontally */
+    overflow-x: hidden;
+    max-width: 100%;
+    position: relative;
+  }
+
+  /* Safety net: never let a child exceed the viewport width on small screens */
+  #__next,
+  main {
+    max-width: 100%;
+    overflow-x: hidden;
   }
 
   /* RTL Support - but numbers stay LTR */

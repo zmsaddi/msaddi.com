@@ -47,7 +47,7 @@ export function WhatsAppButton() {
       >
         {/* Tooltip */}
         {isTooltipVisible && (
-          <div className="absolute bottom-full right-0 mb-3 whitespace-nowrap animate-in fade-in slide-in-from-bottom-2">
+          <div className="absolute bottom-full right-0 mb-3 max-w-[80vw] animate-in fade-in slide-in-from-bottom-2">
             <div className="relative bg-white px-4 py-2 rounded-lg shadow-lg border border-gray-200">
               <button
                 onClick={() => setIsTooltipVisible(false)}
@@ -94,7 +94,7 @@ export function WhatsAppButton() {
           </svg>
 
           {/* Hover Label */}
-          <span className="absolute right-full mr-3 px-3 py-1.5 bg-gray-800 text-white text-sm rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-200 pointer-events-none whitespace-nowrap">
+          <span className="hidden lg:block absolute right-full mr-3 px-3 py-1.5 bg-gray-800 text-white text-sm rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-200 pointer-events-none whitespace-nowrap">
             {tWhatsApp("label")}
           </span>
         </button>
