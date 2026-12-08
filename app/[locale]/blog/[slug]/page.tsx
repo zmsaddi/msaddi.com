@@ -25,6 +25,11 @@ interface BlogArticlePageProps {
   params: { locale: string; slug: string };
 }
 
+// Only the (locale, slug) pairs from generateStaticParams exist; any other
+// combination (e.g. a locale with no translation yet) returns a hard 404
+// instead of being rendered on demand as a soft-404 (HTTP 200 not-found page).
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   // Only pre-render a (locale, slug) where the article actually renders —
   // its own translation or the English fallback exists. Untranslated locales
