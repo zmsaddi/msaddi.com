@@ -1,4 +1,4 @@
-import { Inter, Cairo, Tajawal, Almarai, IBM_Plex_Mono } from "next/font/google";
+import { Inter, Almarai, IBM_Plex_Mono } from "next/font/google";
 import { MotionConfig } from "framer-motion";
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages, getTranslations, unstable_setRequestLocale } from "next-intl/server";
@@ -14,7 +14,8 @@ import { isValidLocale, isRTL, locales, type Locale } from "@/config/locales";
 
 // ⚡ PERFORMANCE: Optimized Font Loading — only used weights are loaded.
 
-// Material Design 3 Typography - English
+// Latin fallback for Almarai (kept as the --font-inter variable Almarai falls
+// back to); no font-inter class is used directly anymore.
 const inter = Inter({
   weight: ["400", "600", "700"],
   subsets: ["latin"],
@@ -22,28 +23,6 @@ const inter = Inter({
   variable: "--font-inter",
   preload: true,
   fallback: ["system-ui", "-apple-system", "sans-serif"],
-});
-
-// Material Design 3 Typography - Arabic (Headers)
-const cairo = Cairo({
-  weight: ["600", "700"],
-  subsets: ["arabic"],
-  display: "swap",
-  variable: "--font-cairo",
-  preload: false,
-  fallback: ["Tajawal", "Arial", "sans-serif"],
-  adjustFontFallback: false,
-});
-
-// Material Design 3 Typography - Arabic (Body)
-const tajawal = Tajawal({
-  weight: ["400", "700"],
-  subsets: ["arabic"],
-  display: "swap",
-  variable: "--font-tajawal",
-  preload: false,
-  fallback: ["Arial", "sans-serif"],
-  adjustFontFallback: false,
 });
 
 // Redesign 2026-12 · Almarai — primary typeface (Arabic + Latin), headings + body.
@@ -93,7 +72,7 @@ export default async function LocaleLayout({
     <html
       lang={locale}
       dir={dir}
-      className={`${almarai.variable} ${plexMono.variable} ${inter.variable} ${cairo.variable} ${tajawal.variable}`}
+      className={`${almarai.variable} ${plexMono.variable} ${inter.variable}`}
       suppressHydrationWarning
     >
       <head>

@@ -3,21 +3,6 @@
 @tailwind utilities;
 
 @layer base {
-  :root {
-    /* Material Design 3 Color System - Per MD3 Specifications */
-    --primary: #007BFF;
-    --primary-hover: #005AC1;
-    --secondary: #0D1116;
-    --accent: #1E88E5;
-    --surface: #F8FAFC;
-    --surface-white: #FFFFFF;
-    --surface-container: #F8FAFC;
-    --surface-footer: #F3F4F6;
-    --text-primary: #0D1116;
-    --text-secondary: #5E646A;
-    --divider: #D5D8DC;
-  }
-
   /* CRITICAL: ENFORCE LATIN NUMERALS GLOBALLY */
   * {
     font-variant-numeric: lining-nums;
@@ -47,7 +32,7 @@
   }
 
   body {
-    @apply bg-surface text-text-primary;
+    @apply bg-canvas text-ink;
     font-variant-numeric: lining-nums;
     font-feature-settings: "lnum" 1;
     /* ⚡ MOBILE: contain width so nothing overflows the viewport horizontally */
@@ -81,170 +66,31 @@
     text-align: left !important;
   }
 
-  /* Custom scrollbar - Material Design 3 */
+  /* Custom scrollbar */
   ::-webkit-scrollbar {
     width: 8px;
     height: 8px;
   }
 
   ::-webkit-scrollbar-track {
-    @apply bg-surface-container;
+    @apply bg-canvas-2;
   }
 
   ::-webkit-scrollbar-thumb {
-    @apply bg-outline rounded-md;
+    @apply bg-line-2 rounded-md;
   }
 
   ::-webkit-scrollbar-thumb:hover {
-    @apply bg-text-secondary;
+    @apply bg-ink-3;
   }
 }
 
 @layer components {
-  /* Material Design 3 Button styles - FAB & Elevated */
-  .btn-primary {
-    @apply bg-primary text-white px-8 py-4 rounded-full font-medium
-    hover:bg-primary-hover transition-all duration-300 ease-out
-    shadow-elevation-3 hover:shadow-elevation-4
-    active:shadow-elevation-2 transform hover:-translate-y-0.5
-    active:scale-[0.97] disabled:opacity-50 disabled:cursor-not-allowed
-    relative overflow-hidden;
-  }
-
-  /* Material Design 3 Filled Tonal Button */
-  .btn-secondary {
-    @apply bg-primary/12 text-primary px-8 py-4 rounded-full font-medium
-    hover:bg-primary/18 transition-all duration-300 ease-out
-    shadow-elevation-1 hover:shadow-elevation-2
-    active:shadow-elevation-0 transform hover:-translate-y-0.5
-    active:scale-[0.97] disabled:opacity-50 disabled:cursor-not-allowed
-    relative overflow-hidden;
-  }
-
-  /* Material Design 3 Text Button */
-  .btn-ghost {
-    @apply text-primary px-6 py-3.5 rounded-full font-medium
-    hover:bg-primary/8 transition-all duration-300 ease-out
-    active:bg-primary/12
-    active:scale-[0.97] disabled:opacity-50 disabled:cursor-not-allowed
-    relative overflow-hidden;
-  }
-
-  /* Material Design 3 FAB Button — unified brand accent (10%) */
-  .btn-fab {
-    @apply bg-primary text-white w-14 h-14 rounded-2xl
-    flex items-center justify-center font-medium
-    shadow-elevation-3 hover:shadow-elevation-4
-    transition-all duration-300 ease-out
-    hover:bg-primary-hover transform hover:-translate-y-0.5
-    active:scale-[0.95] disabled:opacity-50 disabled:cursor-not-allowed
-    relative overflow-hidden;
-  }
-
-  /* Material Design 3 Extended FAB — unified brand accent (10%) */
-  .btn-fab-extended {
-    @apply bg-primary text-white px-8 py-4 rounded-2xl
-    flex items-center gap-3 font-medium
-    shadow-elevation-3 hover:shadow-elevation-4
-    transition-all duration-300 ease-out
-    hover:bg-primary-hover transform hover:-translate-y-1
-    active:scale-[0.97] disabled:opacity-50 disabled:cursor-not-allowed
-    relative overflow-hidden;
-  }
-
-  /* Material Design 3 Ripple Effect */
-  .btn-primary::before,
-  .btn-secondary::before,
-  .btn-ghost::before,
-  .btn-fab::before,
-  .btn-fab-extended::before {
-    content: '';
-    @apply absolute inset-0 bg-white/20 opacity-0 scale-0 rounded-full
-    transition-all duration-500 ease-out;
-  }
-
-  .btn-primary:active::before,
-  .btn-secondary:active::before,
-  .btn-ghost:active::before,
-  .btn-fab:active::before,
-  .btn-fab-extended:active::before {
-    @apply opacity-100 scale-100;
-  }
-
-  /* Material Design 3 Card */
-  .card-md3 {
-    @apply bg-surface rounded-md-lg border border-outline
-    shadow-elevation-1 hover:shadow-elevation-2
-    transition-shadow duration-200;
-  }
-
-  /* ⚡ MOBILE-FIRST: Optimized spacing for small screens */
-
-  /* Container with mobile-optimized padding */
+  /* Page container — matches the redesign section width exactly
+     (used by the header/footer; sections inline the same values). */
   .container-custom {
     @apply max-w-[1400px] mx-auto px-4 sm:px-6 md:px-8 lg:px-12;
     /* Mobile: 16px → Tablet: 24px → Desktop: 32px → Large: 48px */
-  }
-
-  /* Section padding - Mobile-first (32px → 48px → 80px) */
-  .section-padding {
-    @apply py-8 sm:py-12 md:py-md-2xl lg:py-md-4xl;
-    /* Mobile: 32px → Small: 48px → Medium: 48px → Large: 80px */
-  }
-
-  /* Mobile-specific card padding */
-  .card-padding-mobile {
-    @apply p-4 sm:p-5 md:p-6 lg:p-8;
-    /* Mobile: 16px → Tablet: 20px → Desktop: 24px → Large: 32px */
-  }
-
-  /* Mobile-specific gap utilities */
-  .gap-mobile {
-    @apply gap-4 sm:gap-5 md:gap-6 lg:gap-8;
-    /* Mobile: 16px → Tablet: 20px → Desktop: 24px → Large: 32px */
-  }
-
-  /* Gradient text - Updated colors */
-  .gradient-text {
-    @apply bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent;
-  }
-
-  /* Material Design 3 Input fields - Mobile-optimized */
-  .input-field {
-    @apply w-full px-4 py-3.5 rounded-lg border border-outline
-    bg-surface text-text-primary placeholder:text-text-secondary
-    focus:outline-none focus:ring-2 focus:ring-primary focus:border-primary
-    transition-all duration-200;
-    /* Mobile-friendly height (48px minimum) */
-    min-height: 48px;
-    /* Ensure Latin numerals in inputs */
-    font-variant-numeric: lining-nums tabular-nums;
-    font-feature-settings: "lnum" 1, "tnum" 1;
-  }
-
-  /* ⚡ TOUCH-FRIENDLY: Minimum 44x44px for all interactive elements */
-
-  /* Mobile buttons with proper touch targets */
-  .btn-mobile {
-    @apply min-h-[44px] min-w-[44px] px-6 py-3;
-    /* iOS/Android minimum touch target: 44x44px */
-  }
-
-  /* Navigation items - mobile friendly */
-  .nav-item-mobile {
-    @apply block py-4 px-4 min-h-[48px];
-    /* 16px padding = 48px total height (easy to tap) */
-  }
-
-  /* Clickable cards - mobile friendly */
-  .card-clickable-mobile {
-    @apply min-h-[72px] p-4;
-    /* Easy to tap anywhere on card */
-  }
-
-  /* Loading spinner */
-  .spinner {
-    @apply inline-block w-6 h-6 border-2 border-primary border-t-transparent rounded-full animate-spin;
   }
 
   /* ── Redesign 2026-12 · design-system utilities ───────────────────────── */
@@ -276,98 +122,10 @@
 @layer utilities {
   /* Text selection color */
   ::selection {
-    @apply bg-primary text-white;
+    @apply bg-steel text-white;
   }
 
-  /* Focus visible for accessibility */
-  .focus-visible-ring {
-    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2;
-  }
-
-  /* ⚡ MOBILE-FIRST: Optimized text sizes for small screens */
-  /* Mobile-specific text utilities */
-  .text-mobile-sm {
-    font-size: 14px;
-    line-height: 20px;
-  }
-
-  .text-mobile-base {
-    font-size: 16px;
-    line-height: 24px;
-  }
-
-  .text-mobile-lg {
-    font-size: 18px;
-    line-height: 26px;
-  }
-
-  .text-mobile-xl {
-    font-size: 20px;
-    line-height: 28px;
-  }
-
-  .text-mobile-2xl {
-    font-size: 24px;
-    line-height: 32px;
-  }
-
-  .text-mobile-3xl {
-    font-size: 28px;
-    line-height: 36px;
-  }
-
-  .text-mobile-4xl {
-    font-size: 32px;
-    line-height: 40px;
-  }
-
-  /* ⚡ OPTIMIZED: Mobile-first responsive text sizes */
-  /* Readable on small screens (375px), scales up for tablets/desktops */
-
-  .text-responsive-xs {
-    @apply text-xs sm:text-sm;
-  }
-
-  .text-responsive-sm {
-    @apply text-sm sm:text-base;
-  }
-
-  .text-responsive-base {
-    @apply text-[14px] leading-[20px] sm:text-body-md md:text-body-lg;
-    /* Mobile: 14px → Tablet: 16px → Desktop: 18px */
-  }
-
-  .text-responsive-lg {
-    @apply text-[16px] leading-[24px] sm:text-body-lg md:text-title-lg;
-    /* Mobile: 16px → Tablet: 18px → Desktop: 22px */
-  }
-
-  .text-responsive-xl {
-    @apply text-[18px] leading-[26px] sm:text-title-lg md:text-headline-sm;
-    /* Mobile: 18px → Tablet: 22px → Desktop: 24px */
-  }
-
-  .text-responsive-2xl {
-    @apply text-[20px] leading-[28px] sm:text-headline-sm md:text-headline-md;
-    /* Mobile: 20px → Tablet: 24px → Desktop: 28px */
-  }
-
-  .text-responsive-3xl {
-    @apply text-[24px] leading-[32px] sm:text-headline-md md:text-headline-lg;
-    /* Mobile: 24px → Tablet: 28px → Desktop: 32px */
-  }
-
-  .text-responsive-4xl {
-    @apply text-[28px] leading-[36px] sm:text-headline-lg md:text-display-sm lg:text-display-md;
-    /* Mobile: 28px → Tablet: 32px → Desktop: 36px → Large: 45px */
-  }
-
-  .text-responsive-5xl {
-    @apply text-[32px] leading-[40px] sm:text-display-sm md:text-display-md lg:text-display-lg;
-    /* Mobile: 32px → Tablet: 36px → Desktop: 45px → Large: 57px */
-  }
-
-  /* Material Design 3 Animations */
+  /* Entrance animations */
   .animate-fade-up {
     animation: fadeUp 0.3s ease-out;
   }

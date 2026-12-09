@@ -3,48 +3,48 @@
  */
 export default function ContactLoading() {
   return (
-    <div className="min-h-screen bg-surface">
-      {/* Hero Skeleton */}
-      <div className="bg-gradient-to-r from-primary/10 to-accent/10 py-20">
-        <div className="container-custom">
-          <div className="max-w-3xl mx-auto text-center">
-            <div className="h-12 bg-surface-white/20 rounded-lg mb-4 w-1/2 mx-auto animate-pulse" />
-            <div className="h-6 bg-surface-white/20 rounded-lg w-2/3 mx-auto animate-pulse" />
+    <div className="min-h-screen bg-canvas">
+      {/* Hero skeleton */}
+      <div className="bg-canvas-2 py-20">
+        <div className="mx-auto w-full max-w-[1400px] px-4 sm:px-6 md:px-8 lg:px-12">
+          <div className="mx-auto max-w-3xl text-center">
+            <div className="mx-auto mb-4 h-12 w-1/2 animate-pulse rounded-lg bg-line-2" />
+            <div className="mx-auto h-6 w-2/3 animate-pulse rounded-lg bg-line-2" />
           </div>
         </div>
       </div>
 
-      {/* Content Skeleton */}
-      <div className="container-custom py-16">
-        <div className="grid lg:grid-cols-2 gap-12">
-          {/* Form Skeleton */}
+      {/* Content skeleton */}
+      <div className="mx-auto w-full max-w-[1400px] px-4 py-16 sm:px-6 md:px-8 lg:px-12">
+        <div className="grid gap-12 lg:grid-cols-2">
+          {/* Form skeleton */}
           <div className="space-y-6">
-            <div className="h-12 bg-surface-white rounded-lg animate-pulse" />
-            <div className="h-12 bg-surface-white rounded-lg animate-pulse" />
-            <div className="h-12 bg-surface-white rounded-lg animate-pulse" />
-            <div className="h-32 bg-surface-white rounded-lg animate-pulse" />
-            <div className="h-12 bg-primary/20 rounded-lg w-32 animate-pulse" />
+            <div className="h-12 animate-pulse rounded-lg bg-canvas-2" />
+            <div className="h-12 animate-pulse rounded-lg bg-canvas-2" />
+            <div className="h-12 animate-pulse rounded-lg bg-canvas-2" />
+            <div className="h-32 animate-pulse rounded-lg bg-canvas-2" />
+            <div className="h-12 w-32 animate-pulse rounded-lg bg-steel/20" />
           </div>
 
-          {/* Contact Info Skeleton */}
+          {/* Contact info skeleton */}
           <div className="space-y-6">
-            <div className="bg-surface-white rounded-xl p-6 animate-pulse">
-              <div className="h-6 bg-surface rounded w-1/3 mb-4" />
+            <div className="animate-pulse rounded-[10px] border border-line bg-card p-6">
+              <div className="mb-4 h-6 w-1/3 rounded bg-canvas-2" />
               <div className="space-y-3">
                 {[1, 2, 3, 4].map((i) => (
                   <div key={i} className="flex items-center gap-3">
-                    <div className="w-10 h-10 bg-surface rounded-full" />
+                    <div className="h-10 w-10 rounded-full bg-canvas-2" />
                     <div className="flex-1 space-y-2">
-                      <div className="h-4 bg-surface rounded w-1/3" />
-                      <div className="h-4 bg-surface rounded w-2/3" />
+                      <div className="h-4 w-1/3 rounded bg-canvas-2" />
+                      <div className="h-4 w-2/3 rounded bg-canvas-2" />
                     </div>
                   </div>
                 ))}
               </div>
             </div>
 
-            {/* Map Skeleton */}
-            <div className="aspect-video bg-surface-white rounded-xl animate-pulse" />
+            {/* Map skeleton */}
+            <div className="aspect-video animate-pulse rounded-xl bg-canvas-2" />
           </div>
         </div>
       </div>

@@ -8,10 +8,10 @@ import { Loader2 } from 'lucide-react';
  */
 export default function Loading() {
   return (
-    <div className="min-h-screen flex items-center justify-center bg-surface">
+    <div className="flex min-h-screen items-center justify-center bg-canvas">
       <div className="flex flex-col items-center gap-4">
-        <Loader2 className="w-12 h-12 text-primary animate-spin" />
-        <p className="text-text-secondary text-sm">Loading...</p>
+        <Loader2 className="h-12 w-12 animate-spin text-steel" />
+        <p className="text-sm text-ink-2">Loading...</p>
       </div>
     </div>
   );

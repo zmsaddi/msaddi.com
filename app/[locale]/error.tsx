@@ -4,6 +4,8 @@ import { useEffect } from 'react';
 import { useTranslations } from 'next-intl';
 import Link from 'next/link';
 import { AlertTriangle, Home, RefreshCw } from 'lucide-react';
+import { buttonClassName } from '@/components/ui/button';
+import { cn } from '@/lib/utils';
 
 /**
  * Error Boundary Component
@@ -42,31 +44,31 @@ export default function Error({
   }, [error]);
 
   return (
-    <div className="min-h-screen flex items-center justify-center bg-gradient-to-b from-surface to-surface-footer px-4">
-      <div className="max-w-md w-full">
+    <div className="flex min-h-screen items-center justify-center bg-canvas px-4">
+      <div className="w-full max-w-md">
         {/* Error Icon */}
-        <div className="flex justify-center mb-6">
-          <div className="w-20 h-20 bg-error/10 rounded-full flex items-center justify-center">
-            <AlertTriangle className="w-10 h-10 text-error" />
+        <div className="mb-6 flex justify-center">
+          <div className="flex h-20 w-20 items-center justify-center rounded-full bg-red-500/10">
+            <AlertTriangle className="h-10 w-10 text-red-600" />
           </div>
         </div>
 
         {/* Error Message */}
-        <div className="text-center mb-8">
-          <h1 className="text-3xl font-bold text-text-primary mb-4">
+        <div className="mb-8 text-center">
+          <h1 className="mb-4 text-3xl font-extrabold tracking-tight text-ink">
             {t('errors.title') || 'Oops! Something went wrong'}
           </h1>
-          <p className="text-text-secondary mb-2">
+          <p className="mb-2 text-ink-2">
             {t('errors.description') || 'We encountered an unexpected error. Please try again.'}
           </p>
 
           {/* Show error details in development */}
           {process.env.NODE_ENV === 'development' && (
-            <details className="mt-4 text-left bg-surface-footer p-4 rounded-lg text-sm">
-              <summary className="cursor-pointer font-medium text-error mb-2">
+            <details className="mt-4 rounded-[8px] bg-canvas-2 p-4 text-left text-sm">
+              <summary className="mb-2 cursor-pointer font-bold text-red-600">
                 Error Details (Development Only)
               </summary>
-              <pre className="text-xs overflow-auto text-text-secondary whitespace-pre-wrap">
+              <pre className="num overflow-auto whitespace-pre-wrap text-xs text-ink-2">
                 {error.message}
                 {error.digest && `\n\nDigest: ${error.digest}`}
               </pre>
@@ -75,31 +77,25 @@ export default function Error({
         </div>
 
         {/* Action Buttons */}
-        <div className="flex flex-col sm:flex-row gap-3 justify-center">
+        <div className="flex flex-col justify-center gap-3 sm:flex-row">
           {/* Try Again Button */}
-          <button
-            onClick={reset}
-            className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-primary text-white rounded-lg font-medium hover:bg-primary/90 transition-colors shadow-md hover:shadow-lg"
-          >
-            <RefreshCw className="w-4 h-4" />
+          <button onClick={reset} className={buttonClassName('primary', 'lg')}>
+            <RefreshCw className="h-4 w-4" />
             {t('buttons.tryAgain') || 'Try Again'}
           </button>
 
           {/* Go Home Button */}
-          <Link
-            href="/"
-            className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-surface-white border-2 border-outline text-text-primary rounded-lg font-medium hover:bg-surface transition-colors"
-          >
-            <Home className="w-4 h-4" />
+          <Link href="/" className={cn(buttonClassName('ghost', 'lg'))}>
+            <Home className="h-4 w-4" />
             {t('buttons.goHome') || 'Go Home'}
           </Link>
         </div>
 
         {/* Support Info */}
-        <div className="mt-8 text-center text-sm text-text-secondary">
+        <div className="mt-8 text-center text-sm text-ink-2">
           <p>
             {t('errors.persist') || 'If the problem persists, please'}{' '}
-            <Link href="/contact" className="text-primary hover:underline">
+            <Link href="/contact" className="font-bold text-steel hover:underline">
               {t('nav.contact') || 'contact us'}
             </Link>
           </p>

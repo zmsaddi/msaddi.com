@@ -14,9 +14,9 @@ const MapSection = dynamic(
   {
     ssr: false, // Don't SSR maps (requires browser APIs)
     loading: () => (
-      <div className="h-[400px] md:h-[500px] bg-surface-container animate-pulse">
-        <div className="h-full flex items-center justify-center">
-          <div className="text-text-secondary">Loading map...</div>
+      <div className="h-[400px] animate-pulse bg-canvas-2 md:h-[500px]">
+        <div className="flex h-full items-center justify-center">
+          <div className="text-ink-2">Loading map...</div>
         </div>
       </div>
     )
@@ -41,10 +41,10 @@ export default function ContactPage({ params }: ContactPageProps) {
     <>
       <StructuredData page="contact" locale={params.locale} />
       <ContactHero />
-      <div className="section-padding bg-surface">
-        <div className="container-custom">
-          {/* MD3 Two-column layout: Form + Info with 20px/32px gap */}
-          <div className="grid lg:grid-cols-3 gap-5 md:gap-8">
+      <div className="bg-canvas-2 py-16 md:py-24 lg:py-28">
+        <div className="mx-auto w-full max-w-[1400px] px-4 sm:px-6 md:px-8 lg:px-12">
+          {/* Two-column layout: form + info */}
+          <div className="grid gap-5 md:gap-8 lg:grid-cols-3">
             <div className="lg:col-span-2">
               <ContactForm />
             </div>

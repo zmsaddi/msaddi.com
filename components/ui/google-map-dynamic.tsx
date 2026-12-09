@@ -13,10 +13,10 @@ const GoogleMapDynamic = dynamic(
   () => import('@/components/ui/google-map').then((mod) => mod.GoogleMap),
   {
     loading: () => (
-      <div className="w-full h-[450px] bg-surface flex items-center justify-center rounded-xl border border-outline">
+      <div className="flex h-[450px] w-full items-center justify-center rounded-xl border border-line bg-canvas-2">
         <div className="text-center">
-          <Loader2 className="w-8 h-8 text-primary animate-spin mx-auto mb-2" />
-          <p className="text-sm text-text-secondary">Loading map...</p>
+          <Loader2 className="mx-auto mb-2 h-8 w-8 animate-spin text-steel" />
+          <p className="text-sm text-ink-2">Loading map...</p>
         </div>
       </div>
     ),
