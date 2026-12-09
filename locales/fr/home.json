@@ -3,13 +3,23 @@
     "title": "MSADDI.EST - Découpe Laser et Fabrication Métallique en Syrie",
     "subtitle": "Leader de la découpe laser de précision et du pliage CNC depuis 1960",
     "description": "Spécialiste de la découpe laser jusqu'à 40mm, pliage 135T, et fabrication sur mesure. Plus de 60 ans d'excellence dans la fabrication métallique à Alep, Syrie.",
-    "cta": {
-      "primary": "Demander un devis",
-      "secondary": "Nos services"
+    "imageAlt": "Atelier de fabrication métallique MSADDI - Services de découpe laser professionnels à Alep, Syrie",
+    "cta1": "Demander un devis",
+    "cta2": "Nos services",
+    "stats": {
+      "years": "60+",
+      "yearsLabel": "Années d'expérience",
+      "cuttingArea": "6000×2500",
+      "cuttingAreaLabel": "Surface de découpe",
+      "bendingForce": "135T",
+      "bendingForceLabel": "Force de pliage",
+      "satisfaction": "Priorité",
+      "satisfactionLabel": "Satisfaction client",
+      "projects": "40mm",
+      "projectsLabel": "Épaisseur de coupe max"
     }
   },
   "about": {
-    "badge": "À propos de MSADDI",
     "title": "Excellence en Fabrication Métallique depuis 1960",
     "subtitle": "Leader de la découpe laser et du pliage CNC en Syrie et au Moyen-Orient",
     "description": "MSADDI.EST est votre partenaire de confiance pour la découpe laser de précision, le pliage CNC et la fabrication métallique sur mesure. Avec plus de 60 ans d'expertise, nous servons des clients en Syrie, Turquie, et dans toute l'Europe avec des solutions métalliques de haute qualité.",
@@ -18,34 +28,22 @@
       "technology": "Technologie de découpe laser 40mm",
       "team": "Experts en fabrication métallique",
       "delivery": "Délais courts et livraison rapide"
-    }
+    },
+    "cta": "Découvrez nos capacités"
   },
   "services": {
-    "badge": "Nos Services",
     "title": "Solutions de Fabrication Métallique Professionnelles",
-    "subtitle": "Découpe laser de précision et services de pliage pour tous vos besoins industriels"
+    "subtitle": "Découpe laser de précision et services de pliage pour tous vos besoins industriels",
+    "learnMore": "En savoir plus"
   },
-  "stats": {
-    "title": "MSADDI en Chiffres",
-    "subtitle": "Fournisseur de confiance de solutions métalliques depuis 1960",
-    "items": {
-      "experience": {
-        "value": "60+",
-        "label": "Années d'expérience"
-      },
-      "projects": {
-        "value": "Centaines",
-        "label": "Projets réalisés"
-      },
-      "clients": {
-        "value": "Dizaines",
-        "label": "Clients"
-      },
-      "precision": {
-        "value": "±0.1mm",
-        "label": "Précision de découpe"
-      }
-    }
+  "capabilities": {
+    "title": "Capacités avancées de traitement des métaux",
+    "subtitle": "Découpe laser 6000×2500mm et presse plieuse CNC 135T",
+    "description": "Atelier de fabrication métallique complet traitant l'acier inoxydable jusqu'à 40mm, les tôles d'aluminium et les pièces métalliques sur mesure avec des tolérances de précision pour les applications industrielles"
+  },
+  "clients": {
+    "title": "Partenaire de fabrication métallique de confiance en Syrie",
+    "subtitle": "Au service des secteurs de la construction, de l'automobile et de l'industrie avec des solutions de tôlerie de qualité"
   },
   "cta": {
     "title": "Prêt à Commencer Votre Projet?",
