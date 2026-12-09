@@ -56,19 +56,19 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     slug: "why-bent-parts-differ",
     date: "2026-09-10",
     service: "cnc-bending",
-    image: "/images/demo/service-cnc-bending-demo.webp",
+    image: "/images/blog/covers/why-bent-parts-differ.webp",
   },
   {
     slug: "sheet-metal-enclosure-design",
     date: "2026-08-28",
     service: "cnc-bending",
-    image: "/images/demo/service-cnc-bending-demo.webp",
+    image: "/images/blog/covers/sheet-metal-enclosure-design.webp",
   },
   {
     slug: "why-stainless-steel-rusts",
     date: "2026-08-15",
     service: "custom-fabrication",
-    image: "/images/demo/service-custom-fabrication-demo.webp",
+    image: "/images/blog/covers/why-stainless-steel-rusts.webp",
   },
   {
     slug: "sheet-metal-distortion",
@@ -122,13 +122,13 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     slug: "sheet-metal-cost-saving",
     date: "2026-04-20",
     service: "laser-cutting",
-    image: "/images/demo/service-laser-cutting-demo.webp",
+    image: "/images/blog/covers/sheet-metal-cost-saving.webp",
   },
   {
     slug: "sheet-metal-file-checklist",
     date: "2026-04-07",
     service: "laser-cutting",
-    image: "/images/demo/service-laser-cutting-demo.webp",
+    image: "/images/blog/covers/sheet-metal-file-checklist.webp",
   },
   {
     slug: "sheet-metal-design-mistakes",
@@ -140,7 +140,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     slug: "stainless-steel-304-vs-316",
     date: "2026-03-12",
     service: "custom-fabrication",
-    image: "/images/demo/service-custom-fabrication-demo.webp",
+    image: "/images/blog/covers/stainless-steel-304-vs-316.webp",
     download: {
       file: "/downloads/msaddi-stainless-steel-guide-ar.pdf",
       lang: "ar",
@@ -162,19 +162,19 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     slug: "sheet-metal-thickness-guide",
     date: "2026-02-01",
     service: "cnc-bending",
-    image: "/images/demo/service-cnc-bending-demo.webp",
+    image: "/images/blog/covers/sheet-metal-thickness-guide.webp",
   },
   {
     slug: "laser-vs-plasma-vs-waterjet",
     date: "2026-01-19",
     service: "laser-cutting",
-    image: "/images/demo/service-laser-cutting-demo.webp",
+    image: "/images/blog/covers/laser-vs-plasma-vs-waterjet.webp",
   },
   {
     slug: "what-is-laser-cutting",
     date: "2026-01-06",
     service: "laser-cutting",
-    image: "/images/demo/service-laser-cutting-demo.webp",
+    image: "/images/blog/covers/what-is-laser-cutting.webp",
   },
 ];
 

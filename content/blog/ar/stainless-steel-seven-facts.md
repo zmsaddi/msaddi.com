@@ -52,4 +52,4 @@ cover_image: /images/blog/assets/14-01-passive-film.svg
 
 لا تشترِ كلمة «ستانلس» فقط. حدّد الدرجة والتشطيب وظروف الاستخدام؛ فكل واحد منها يؤثر في النتيجة.
 
-أرسل إلى مسدّي رسم قطعتك أو أبعادها ونوع المادة والكمية، لنؤكد إمكانية تنفيذ طلبك ونقدّم لك عرض السعر المناسب. تعرّف على خدمات [قص الليزر](https://www.msaddi.com/ar/services/laser-cutting) و[ثني المعادن بمكابس CNC](https://www.msaddi.com/ar/services/cnc-bending).
+قبل أن تختار الستانلس لمشروعك، قل لنا البيئة والاستخدام، ونرشّح لك الدرجة والتشطيب المناسبين حتى لا تدفع أكثر مما تحتاج ولا أقلّ مما يتطلبه المكان. تعرّف على خدمتَي [قص الليزر](https://www.msaddi.com/ar/services/laser-cutting) و[ثني المعادن بمكابس CNC](https://www.msaddi.com/ar/services/cnc-bending).

@@ -64,4 +64,4 @@ cover_image: /images/blog/assets/15-01-caliper.svg
 
 قبل تسجيل الرقم اسأل: هل اخترت الأداة الصحيحة؟ هل أقيس من المكان المطلوب؟ وهل أعرف المجال المقبول؟
 
-أرسل إلى مسدّي رسم قطعتك أو أبعادها ونوع المادة والكمية، لنؤكد إمكانية تنفيذ طلبك ونقدّم لك عرض السعر المناسب. تعرّف على خدمات [قص الليزر](https://www.msaddi.com/ar/services/laser-cutting) و[ثني المعادن بمكابس CNC](https://www.msaddi.com/ar/services/cnc-bending).
+خطأ قياس بسيط قد يُفسد لوحًا كاملًا. إن لم تكن متأكدًا من بُعد أو موضع ثقب، أرسل لنا الرسم ونراجع الأبعاد الحرجة معك قبل القص لا بعده. تعرّف على خدمتَي [قص الليزر](https://www.msaddi.com/ar/services/laser-cutting) و[ثني المعادن بمكابس CNC](https://www.msaddi.com/ar/services/cnc-bending).
