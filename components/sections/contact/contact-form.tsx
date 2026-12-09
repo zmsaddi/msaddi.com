@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useMemo } from "react";
 import { useTranslations, useLocale } from "next-intl";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
@@ -11,15 +11,13 @@ import { GoogleReCaptchaProvider, useGoogleReCaptcha } from "react-google-recapt
 import { envPublic } from "@/lib/env-public";
 import { trackFormSubmission, trackQuoteRequest } from "@/lib/gtag";
 
-const formSchema = z.object({
-  name: z.string().min(2, "Name must be at least 2 characters"),
-  email: z.string().email("Invalid email address"),
-  phone: z.string().min(10, "Phone number must be at least 10 digits"),
-  subject: z.string().min(3, "Subject must be at least 3 characters"),
-  message: z.string().min(20, "Message must be at least 20 characters"),
-});
-
-type FormData = z.infer<typeof formSchema>;
+type FormData = {
+  name: string;
+  email: string;
+  phone: string;
+  subject: string;
+  message: string;
+};
 
 function ContactFormContent() {
   const t = useTranslations("contact.form");
@@ -29,6 +27,20 @@ function ContactFormContent() {
   const [attachedFile, setAttachedFile] = useState<File | null>(null);
   const [fileError, setFileError] = useState<string>("");
   const { executeRecaptcha} = useGoogleReCaptcha();
+
+  // Build the validation schema with localized messages so field errors
+  // are shown in the active language, not hardcoded English.
+  const formSchema = useMemo(
+    () =>
+      z.object({
+        name: z.string().min(2, t("fields.name.error")),
+        email: z.string().email(t("fields.email.error")),
+        phone: z.string().min(10, t("fields.phone.error")),
+        subject: z.string().min(3, t("fields.subject.error")),
+        message: z.string().min(20, t("fields.message.error")),
+      }),
+    [t]
+  );
 
   const {
     register,
@@ -51,7 +63,7 @@ function ContactFormContent() {
     // Validate file size (max 20MB)
     const maxSize = 20 * 1024 * 1024; // 20MB in bytes
     if (file.size > maxSize) {
-      setFileError("File size must be less than 20MB");
+      setFileError(t("attachment.errorSize"));
       setAttachedFile(null);
       e.target.value = "";
       return;
@@ -105,7 +117,7 @@ function ContactFormContent() {
     ];
 
     if (!allowedTypes.includes(file.type) && !allowedExtensions.includes(fileExtension || '')) {
-      setFileError("File type not supported. Please upload images, PDF, documents, CAD files, or compressed archives.");
+      setFileError(t("attachment.errorType"));
       setAttachedFile(null);
       e.target.value = "";
       return;
@@ -261,7 +273,7 @@ function ContactFormContent() {
         <div>
           <label className="block text-sm font-medium mb-2">
             <Paperclip className="inline h-4 w-4 mr-1" />
-            Attachment (Optional)
+            {t("attachment.label")}
           </label>
           <div className="space-y-2">
             {!attachedFile ? (
@@ -279,7 +291,7 @@ function ContactFormContent() {
                 >
                   <Paperclip className="h-5 w-5 text-gray-500" />
                   <span className="text-sm text-gray-600 dark:text-gray-400">
-                    Click to upload file (Max 20MB)
+                    {t("attachment.upload")}
                   </span>
                 </label>
               </div>
@@ -303,7 +315,7 @@ function ContactFormContent() {
               <p className="text-red-500 text-sm">{fileError}</p>
             )}
             <p className="text-xs text-gray-500">
-              Supported: Images, PDF, Word, Excel, CSV, CAD files (AutoCAD, SolidWorks, Inventor, STEP, IGES, STL), Archives - Max 20MB
+              {t("attachment.supported")}
             </p>
           </div>
         </div>

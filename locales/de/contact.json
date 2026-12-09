@@ -4,7 +4,14 @@
   },
   "form": {
     "title": "Angebotsanfrage",
-    "submit": "Senden"
+    "submit": "Senden",
+    "attachment": {
+      "label": "Anhang (optional)",
+      "upload": "Zum Hochladen einer Datei klicken (max. 20 MB)",
+      "supported": "Unterstützt: Bilder, PDF, Word, Excel, CSV, CAD-Dateien (AutoCAD, SolidWorks, Inventor, STEP, IGES, STL), Archive — max. 20 MB",
+      "errorSize": "Die Dateigröße muss kleiner als 20 MB sein",
+      "errorType": "Dateityp nicht unterstützt. Bitte laden Sie Bilder, PDF, Dokumente, CAD-Dateien oder komprimierte Archive hoch."
+    }
   },
   "map": {
     "address": "Al-Shaqeef Industriegebiet, Aleppo, Syrien",

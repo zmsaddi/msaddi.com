@@ -25,7 +25,14 @@
       "label": "Message",
       "placeholder": "Décrivez votre projet..."
     },
-    "submit": "Envoyer"
+    "submit": "Envoyer",
+    "attachment": {
+      "label": "Pièce jointe (facultatif)",
+      "upload": "Cliquez pour téléverser un fichier (max 20 Mo)",
+      "supported": "Pris en charge : images, PDF, Word, Excel, CSV, fichiers CAO (AutoCAD, SolidWorks, Inventor, STEP, IGES, STL), archives — max 20 Mo",
+      "errorSize": "La taille du fichier doit être inférieure à 20 Mo",
+      "errorType": "Type de fichier non pris en charge. Veuillez téléverser des images, un PDF, des documents, des fichiers CAO ou des archives compressées."
+    }
   },
   "info": {
     "title": "Informations de Contact",
