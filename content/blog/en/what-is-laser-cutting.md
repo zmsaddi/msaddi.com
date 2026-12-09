@@ -12,7 +12,7 @@ If you need a metal panel, a machine cover, or a batch of identical parts with p
 
 ## How Does Laser Cutting Work?
 
-The technology relies on a highly focused beam of light that heats the metal at a small point until it melts. An assist gas blows the molten metal out of the cut path. The cutting head, or the sheet itself, moves according to the pattern programmed into the machine, so the part takes on the shape you want. [1]
+The technology relies on a highly focused beam of light that heats the metal at a small point until it melts. An assist gas blows the molten metal out of the cut path. The cutting head, or the sheet itself, moves according to the pattern programmed into the machine, so the part takes on the shape you want.
 
 Fiber laser machines cut many kinds of metal — steel sheet, stainless steel, aluminum and copper — within the limits suited to each machine and material.
 
@@ -23,7 +23,7 @@ Fiber laser machines cut many kinds of metal — steel sheet, stainless steel, a
 - When edge quality and dimensional accuracy matter.
 - When you want to adjust the design or make a prototype without paying for a dedicated die.
 
-Laser usually offers a narrow cut path and clean edges compared with some other thermal cutting methods, but you may still need to remove burrs or finish edges, depending on thickness and the part's requirements. [2, 3]
+Laser usually offers a narrow cut path and clean edges compared with some other thermal cutting methods, but you may still need to remove burrs or finish edges, depending on thickness and the part's requirements.
 
 ## A Practical Example
 
@@ -37,12 +37,6 @@ There is no single cutting thickness that suits every metal, and the cost of a p
 
 ## Metal Laser Cutting in Aleppo
 
-At MSADDI, you can send the drawing or the details of the part you need so we can review whether it can be made and choose the right cutting method.
+If you have a DXF file — or even a dimensioned sketch — send it to us with the metal type, thickness and quantity, and you'll have the price and cutting time back quickly. And if the file isn't ready yet, we'll help you prepare it.
 
 [Learn more about laser cutting at MSADDI](https://www.msaddi.com/en/services/laser-cutting).
-
-## Sources
-
-1. [TRUMPF](https://www.trumpf.com/en_US/solutions/applications/laser-cutting/)
-2. [TRUMPF](https://www.trumpf.com/en_US/solutions/applications/laser-cutting/technology-comparison/)
-3. [American Welding Society (AWS)](https://www.aws.org/magazines-and-media/welding-journal/2024/may/wj-may-24-feature-03-thompson-trumpf)

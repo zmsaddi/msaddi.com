@@ -126,7 +126,7 @@
       "items": [
         {
           "q": "What is the maximum thickness MSADDI can laser cut?",
-          "a": "MSADDI.EST cuts sheet metal up to 40 mm thick on a 6000×2500 mm fiber-laser bed with a precision of ±0.1 mm, at our workshop in Aleppo, Syria."
+          "a": "We laser cut up to 40 mm thick on a 6000×2500 mm fiber-laser bed, with ±0.1 mm precision — enough for precise parts and production runs."
         },
         {
           "q": "Which materials can you laser cut?",
@@ -138,7 +138,7 @@
         },
         {
           "q": "Do you offer laser cutting for customers outside Aleppo?",
-          "a": "Yes. We are based in Aleppo, Syria and serve customers across Syria, Turkey and the wider Middle East. Send your drawings for a quote via WhatsApp, phone (+963 944 244 604) or email (info@msaddi.com)."
+          "a": "Yes; we are based in Aleppo and we serve customers wherever they are. Send your drawing to get a quote via WhatsApp, phone (+963 944 244 604) or email (info@msaddi.com)."
         }
       ]
     }
@@ -266,11 +266,11 @@
         },
         {
           "q": "How long a part can you bend?",
-          "a": "Up to 3200 mm of bend length with a 135-ton press brake, at our workshop in Aleppo, Syria."
+          "a": "Up to 3200 mm of bend length on a 135-ton press brake — in a single bend, with no joints."
         },
         {
           "q": "How do I get a CNC bending quote?",
-          "a": "Send your drawings or samples via WhatsApp, phone (+963 944 244 604) or email (info@msaddi.com). We serve Syria, Turkey and the Middle East."
+          "a": "Send your drawings or a sample of the part and we'll come back with the price and the lead time. Reach us via WhatsApp, phone (+963 944 244 604) or email (info@msaddi.com)."
         }
       ]
     }
@@ -400,7 +400,7 @@
         },
         {
           "q": "Where do you provide flanging & dishing services?",
-          "a": "From our workshop in Aleppo, Syria, serving Syria, Turkey and the Middle East. Contact us via WhatsApp, phone (+963 944 244 604) or email (info@msaddi.com)."
+          "a": "We make them at our Aleppo workshop, and we serve you wherever you are. Contact us via WhatsApp, phone (+963 944 244 604) or email (info@msaddi.com)."
         }
       ]
     }
@@ -567,7 +567,7 @@
         },
         {
           "q": "Where are you located and how do I get a quote?",
-          "a": "We are in Aleppo, Syria, serving Syria, Turkey and the Middle East. Request a quote via WhatsApp, phone (+963 944 244 604) or email (info@msaddi.com)."
+          "a": "We're based in Aleppo, and we serve you wherever you are. Request a quote via WhatsApp, phone (+963 944 244 604) or email (info@msaddi.com)."
         }
       ]
     }
