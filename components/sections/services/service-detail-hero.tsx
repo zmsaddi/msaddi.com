@@ -2,7 +2,7 @@
 
 import { useTranslations } from "next-intl";
 import { motion } from "@/components/ui/motion";
-import Image from "next/image";
+import { PhotoBand } from "@/components/ui/photo-band";
 
 interface ServiceDetailHeroProps {
   serviceKey: "laserCutting" | "cncBending" | "flangingDishing" | "customFabrication";
@@ -20,55 +20,24 @@ export function ServiceDetailHero({ serviceKey }: ServiceDetailHeroProps) {
   };
 
   return (
-    <section className="relative pt-32 pb-16 overflow-hidden">
-      {/* Service background image with MD3 overlay */}
-      <div className="absolute inset-0">
-        <Image
-          src={serviceImages[serviceKey]}
-          alt={t("title")}
-          fill
-          priority
-          quality={75}
-          sizes="100vw"
-          className="object-cover object-center"
-        />
-        <div className="absolute inset-0 bg-gradient-to-br from-secondary/70 via-secondary/60 to-primary/60" />
-      </div>
-
-      <div className="container-custom relative z-10">
+    <section className="bg-canvas pb-12 pt-32 lg:pb-16">
+      <div className="mx-auto w-full max-w-[1400px] px-4 sm:px-6 md:px-8 lg:px-12">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
-          className="text-center max-w-4xl mx-auto"
+          className="mx-auto max-w-4xl text-center"
         >
-          <motion.h1
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.1 }}
-            className="text-responsive-4xl font-heading font-bold mb-4 text-white"
-          >
+          <h1 className="text-4xl font-extrabold leading-[1.1] tracking-tight text-ink sm:text-5xl md:text-6xl">
             {t("title")}
-          </motion.h1>
-
-          <motion.p
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.2 }}
-            className="text-responsive-xl text-white/95 font-semibold mb-6"
-          >
-            {t("subtitle")}
-          </motion.p>
-
-          <motion.p
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.3 }}
-            className="text-responsive-lg text-white/90"
-          >
-            {t("description")}
-          </motion.p>
+          </h1>
+          <p className="mt-5 text-lg font-bold text-steel sm:text-xl">{t("subtitle")}</p>
+          <p className="mt-4 leading-relaxed text-ink-2">{t("description")}</p>
         </motion.div>
+
+        <div className="mt-12">
+          <PhotoBand src={serviceImages[serviceKey]} alt={t("title")} priority />
+        </div>
       </div>
     </section>
   );

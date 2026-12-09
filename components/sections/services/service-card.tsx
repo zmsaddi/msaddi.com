@@ -6,6 +6,8 @@ import Link from "next/link";
 import Image from "next/image";
 import { ArrowRight, MessageCircle } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { Card } from "@/components/ui/card";
+import { buttonClassName } from "@/components/ui/button";
 import { CONTACT_PHONE, type ServiceCardData } from "./services-data";
 
 interface ServiceCardProps {
@@ -24,8 +26,7 @@ export function ServiceCard({ service, index = 0, priority = false }: ServiceCar
 
   const title = t(service.titleKey);
   const href = `/${locale}/services/${service.slug}`;
-  const waMessage = `${tWhats("message")} — ${title}`;
-  const waUrl = `https://wa.me/${CONTACT_PHONE}?text=${encodeURIComponent(waMessage)}`;
+  const waUrl = `https://wa.me/${CONTACT_PHONE}?text=${encodeURIComponent(`${tWhats("message")} — ${title}`)}`;
 
   return (
     <motion.div
@@ -33,80 +34,61 @@ export function ServiceCard({ service, index = 0, priority = false }: ServiceCar
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}
       transition={{ duration: 0.35, delay: index * 0.06 }}
-      className={cn(
-        "group flex flex-col overflow-hidden",
-        "bg-surface-white rounded-md-xl border border-outline",
-        "shadow-elevation-1 hover:shadow-elevation-3",
-        "transition-shadow duration-300"
-      )}
     >
-      {/* Product image + spec chips */}
-      <Link href={href} className="relative block aspect-[16/10] overflow-hidden">
-        <Image
-          src={service.image}
-          alt={title}
-          fill
-          priority={priority}
-          sizes="(max-width: 640px) 100vw, 50vw"
-          className="object-cover transition-transform duration-500 group-hover:scale-105"
-        />
-        <div className="absolute inset-0 bg-gradient-to-t from-secondary/45 via-transparent to-transparent" />
-        <div className="absolute bottom-3 start-3 end-3 flex flex-wrap gap-1.5">
-          {service.specs.map((spec) => (
-            <span
-              key={spec}
-              className="rounded-full bg-white/90 px-2.5 py-1 text-[11px] font-semibold text-secondary backdrop-blur-sm latin-numerals"
+      <Card interactive className="group flex h-full flex-col overflow-hidden">
+        {/* Product image + spec chips */}
+        <Link href={href} className="relative block aspect-[16/10] overflow-hidden bg-steel">
+          <Image
+            src={service.image}
+            alt={title}
+            fill
+            priority={priority}
+            sizes="(max-width: 640px) 100vw, 50vw"
+            className="object-cover transition-transform duration-500 group-hover:scale-105"
+          />
+          <div className="absolute inset-x-3 bottom-3 flex flex-wrap gap-1.5">
+            {service.specs.map((spec) => (
+              <span
+                key={spec}
+                className="num rounded bg-white/90 px-2 py-1 text-[11px] font-semibold text-ink backdrop-blur-sm"
+              >
+                {spec}
+              </span>
+            ))}
+          </div>
+        </Link>
+
+        {/* Body */}
+        <div className="flex flex-1 flex-col p-5 sm:p-6">
+          <h3 className="text-xl font-bold text-ink">
+            <Link href={href} className="transition-colors hover:text-steel">
+              {title}
+            </Link>
+          </h3>
+          <p className="mb-5 mt-2 text-ink-2 line-clamp-3">{t(service.descKey)}</p>
+
+          <div className="mt-auto flex items-center gap-3">
+            <a
+              href={waUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={buttonClassName("steel", "md", "flex-1")}
             >
-              {spec}
-            </span>
-          ))}
+              <MessageCircle className="h-5 w-5" />
+              {tCta("cta.button")}
+            </a>
+            <Link href={href} className={cn(buttonClassName("ghost", "md"), "group/btn")}>
+              {tCommon("buttons.learnMore")}
+              <ArrowRight
+                className={cn(
+                  "h-4 w-4 transition-transform group-hover/btn:translate-x-0.5",
+                  isRTL && "rotate-180 group-hover/btn:-translate-x-0.5",
+                )}
+              />
+            </Link>
+          </div>
         </div>
-      </Link>
-
-      {/* Body */}
-      <div className="flex flex-1 flex-col p-5 sm:p-6">
-        <h3 className="text-title-lg font-heading font-bold text-text-primary">
-          <Link href={href} className="hover:text-primary transition-colors">
-            {title}
-          </Link>
-        </h3>
-        <p className="mt-2 mb-5 text-body-md text-text-secondary line-clamp-3">
-          {t(service.descKey)}
-        </p>
-
-        <div className="mt-auto flex items-center gap-3">
-          <a
-            href={waUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className={cn(
-              "inline-flex min-h-[48px] flex-1 items-center justify-center gap-2",
-              "rounded-md-full bg-primary px-4 text-label-lg font-semibold text-white",
-              "hover:bg-primary-hover transition-colors"
-            )}
-          >
-            <MessageCircle className="h-5 w-5" />
-            {tCta("cta.button")}
-          </a>
-          <Link
-            href={href}
-            className={cn(
-              "group/btn inline-flex min-h-[48px] items-center justify-center gap-1.5",
-              "rounded-md-full border border-outline px-4 text-label-lg font-semibold text-text-primary",
-              "hover:border-primary hover:text-primary transition-colors"
-            )}
-          >
-            {tCommon("buttons.learnMore")}
-            <ArrowRight
-              className={cn(
-                "h-4 w-4 transition-transform",
-                "group-hover/btn:translate-x-0.5",
-                isRTL && "rotate-180 group-hover/btn:-translate-x-0.5"
-              )}
-            />
-          </Link>
-        </div>
-      </div>
+      </Card>
     </motion.div>
   );
 }

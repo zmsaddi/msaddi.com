@@ -2,8 +2,8 @@
 
 import { useTranslations } from "next-intl";
 import { motion } from "@/components/ui/motion";
-import { ArrowRight } from "lucide-react";
-import { cn } from "@/lib/utils";
+import { SectionHeading } from "@/components/ui/section-heading";
+import { Card } from "@/components/ui/card";
 import { useLocale } from "next-intl";
 
 interface ServiceDetailProcessProps {
@@ -63,77 +63,43 @@ export function ServiceDetailProcess({ serviceKey }: ServiceDetailProcessProps) 
   };
 
   return (
-    <section className="py-16 lg:py-24 bg-surface">
-      <div className="container-custom">
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
-          className="text-center mb-4"
-        >
-          <h2 className="text-responsive-3xl font-heading font-bold text-text-primary mb-4">
-            {t("process.title")}
-          </h2>
-          <p className="text-responsive-base text-text-secondary max-w-2xl mx-auto">
-            {t("process.description")}
-          </p>
-        </motion.div>
+    <section className="bg-canvas py-16 md:py-24 lg:py-28">
+      <div className="mx-auto w-full max-w-[1400px] px-4 sm:px-6 md:px-8 lg:px-12">
+        <SectionHeading
+          align="center"
+          title={t("process.title")}
+          subtitle={t("process.description")}
+          className="mb-12"
+        />
 
-        <motion.div
+        <motion.ol
           variants={containerVariants}
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true }}
-          className="max-w-4xl mx-auto mt-12"
+          className="mx-auto max-w-4xl space-y-4"
         >
           {availableSteps.map((stepKey, index) => (
-            <motion.div
-              key={stepKey}
-              variants={itemVariants}
-              className="relative"
-            >
-              {/* Step Card */}
-              <div className={cn(
-                "flex gap-6 items-start p-6 rounded-2xl mb-6",
-                "bg-surface-white border border-outline",
-                "hover:shadow-elevation-3 hover:border-primary/30",
-                "transition-all duration-300"
-              )}>
-                {/* Step Number */}
-                <div className={cn(
-                  "flex-shrink-0 w-12 h-12 rounded-xl",
-                  "bg-gradient-to-br from-primary to-secondary",
-                  "flex items-center justify-center",
-                  "text-white font-heading font-bold text-lg",
-                  "shadow-elevation-2"
-                )}>
+            <motion.li key={stepKey} variants={itemVariants}>
+              <Card className="flex items-start gap-5 p-6">
+                {/* Step number */}
+                <span className="num flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-[8px] bg-steel text-lg font-bold text-white">
                   {index + 1}
-                </div>
+                </span>
 
-                {/* Step Content */}
-                <div className="flex-1 pt-1">
-                  <h3 className="text-responsive-xl font-heading font-semibold text-text-primary mb-2">
+                {/* Step content */}
+                <div className="flex-1 pt-0.5">
+                  <h3 className="mb-1.5 text-lg font-bold text-ink">
                     {t(`process.steps.${stepKey}.title`)}
                   </h3>
-                  <p className="text-responsive-base text-text-secondary leading-relaxed">
+                  <p className="leading-relaxed text-ink-2">
                     {t(`process.steps.${stepKey}.description`)}
                   </p>
                 </div>
-              </div>
-
-              {/* Connecting Arrow (not on last item) */}
-              {index < availableSteps.length - 1 && (
-                <div className={cn(
-                  "flex justify-center mb-6",
-                  isRTL && "rotate-180"
-                )}>
-                  <ArrowRight className="w-6 h-6 text-primary/40" />
-                </div>
-              )}
-            </motion.div>
+              </Card>
+            </motion.li>
           ))}
-        </motion.div>
+        </motion.ol>
       </div>
     </section>
   );

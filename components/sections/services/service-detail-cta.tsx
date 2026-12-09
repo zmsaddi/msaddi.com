@@ -4,6 +4,7 @@ import { useTranslations, useLocale } from "next-intl";
 import { motion } from "@/components/ui/motion";
 import Link from "next/link";
 import { ArrowRight, Mail, Phone } from "lucide-react";
+import { buttonClassName } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
 interface ServiceDetailCTAProps {
@@ -17,105 +18,59 @@ export function ServiceDetailCTA({ serviceKey }: ServiceDetailCTAProps) {
   const isRTL = locale === "ar";
 
   return (
-    <section className="py-16 lg:py-24 bg-gradient-to-br from-primary/5 via-secondary/5 to-primary/5">
-      <div className="container-custom">
+    <section className="grid-hairline bg-steel-dark py-16 md:py-24 lg:py-28">
+      <div className="mx-auto w-full max-w-[1400px] px-4 sm:px-6 md:px-8 lg:px-12">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className={cn(
-            "relative overflow-hidden rounded-3xl",
-            "bg-gradient-to-br from-primary to-secondary",
-            "shadow-elevation-3",
-            "p-8 lg:p-12"
-          )}
+          className="mx-auto max-w-3xl text-center"
         >
-          {/* Decorative elements */}
-          <div className="absolute top-0 right-0 w-64 h-64 bg-white/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2" />
-          <div className="absolute bottom-0 left-0 w-64 h-64 bg-white/5 rounded-full blur-3xl translate-y-1/2 -translate-x-1/2" />
+          <h2 className="text-3xl font-extrabold tracking-tight text-white sm:text-4xl md:text-5xl">
+            {t("title")}
+          </h2>
+          <p className="mt-4 text-lg leading-relaxed text-steel-light">{t("description")}</p>
 
-          <div className="relative z-10 max-w-3xl mx-auto text-center">
-            <motion.h2
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.6, delay: 0.1 }}
-              className="text-responsive-3xl font-heading font-bold text-white mb-4"
+          <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
+            {/* Primary CTA */}
+            <Link
+              href={`/${locale}/contact`}
+              className={cn(buttonClassName("steel", "lg"), "group bg-white text-ink hover:bg-steel-light")}
             >
-              {t("title")}
-            </motion.h2>
-
-            <motion.p
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.6, delay: 0.2 }}
-              className="text-responsive-lg text-white/90 mb-8"
-            >
-              {t("description")}
-            </motion.p>
-
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.6, delay: 0.3 }}
-              className="flex flex-col sm:flex-row items-center justify-center gap-4"
-            >
-              {/* Primary CTA Button */}
-              <Link
-                href={`/${locale}/contact`}
+              {t("button")}
+              <ArrowRight
                 className={cn(
-                  "group inline-flex items-center gap-2 px-8 py-4",
-                  "bg-white text-primary rounded-xl",
-                  "font-heading font-semibold text-responsive-base",
-                  "hover:bg-white/95 hover:shadow-elevation-3",
-                  "transition-all duration-300",
-                  "shadow-elevation-2"
+                  "h-5 w-5 transition-transform group-hover:translate-x-0.5",
+                  isRTL && "rotate-180 group-hover:-translate-x-0.5",
                 )}
+              />
+            </Link>
+
+            {/* Secondary contact options */}
+            <div className="flex items-center gap-3">
+              <a
+                href={`tel:${tContact("phone")}`}
+                className="inline-flex min-h-[44px] items-center gap-2 rounded border border-white/25 px-5 py-3 text-[15px] font-bold text-white transition-colors hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/60"
+                aria-label={tContact("phone")}
               >
-                {t("button")}
-                <ArrowRight className={cn(
-                  "w-5 h-5 transition-transform duration-300",
-                  "group-hover:translate-x-1",
-                  isRTL && "rotate-180 group-hover:-translate-x-1"
-                )} />
-              </Link>
+                <Phone className="h-4 w-4" />
+                <span className="num hidden sm:inline" dir="ltr">
+                  {tContact("phone")}
+                </span>
+              </a>
 
-              {/* Secondary Contact Options */}
-              <div className="flex items-center gap-4">
-                <a
-                  href={`tel:${tContact("phone")}`}
-                  className={cn(
-                    "group inline-flex items-center gap-2 px-6 py-4",
-                    "bg-white/10 text-white rounded-xl border border-white/20",
-                    "font-medium text-responsive-sm",
-                    "hover:bg-white/20 hover:border-white/30",
-                    "transition-all duration-300"
-                  )}
-                  aria-label={tContact("phone")}
-                >
-                  <Phone className="w-4 h-4" />
-                  <span className="hidden sm:inline">{tContact("phone")}</span>
-                </a>
-
-                <a
-                  href={`mailto:${tContact("email")}`}
-                  className={cn(
-                    "group inline-flex items-center gap-2 px-6 py-4",
-                    "bg-white/10 text-white rounded-xl border border-white/20",
-                    "font-medium text-responsive-sm",
-                    "hover:bg-white/20 hover:border-white/30",
-                    "transition-all duration-300"
-                  )}
-                  aria-label={tContact("email")}
-                >
-                  <Mail className="w-4 h-4" />
-                  <span className="hidden sm:inline">{tContact("email")}</span>
-                </a>
-              </div>
-            </motion.div>
+              <a
+                href={`mailto:${tContact("email")}`}
+                className="inline-flex min-h-[44px] items-center gap-2 rounded border border-white/25 px-5 py-3 text-[15px] font-bold text-white transition-colors hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/60"
+                aria-label={tContact("email")}
+              >
+                <Mail className="h-4 w-4" />
+                <span className="hidden sm:inline" dir="ltr">
+                  {tContact("email")}
+                </span>
+              </a>
+            </div>
           </div>
         </motion.div>
       </div>

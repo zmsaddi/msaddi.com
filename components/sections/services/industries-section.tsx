@@ -3,51 +3,49 @@
 import { useTranslations } from "next-intl";
 import { motion } from "@/components/ui/motion";
 import { Factory, Building2, Tractor, Truck, Cpu, Zap } from "lucide-react";
+import { Card } from "@/components/ui/card";
 
 export function IndustriesSection() {
   const t = useTranslations("services.industries");
 
   const industries = [
-    { icon: Factory, name: t("list.0"), color: "from-amber-500 to-orange-500" },
-    { icon: Building2, name: t("list.1"), color: "from-gray-500 to-slate-500" },
-    { icon: Tractor, name: t("list.2"), color: "from-green-500 to-emerald-500" },
-    { icon: Truck, name: t("list.3"), color: "from-blue-500 to-indigo-500" },
-    { icon: Cpu, name: t("list.4"), color: "from-purple-500 to-violet-500" },
-    { icon: Zap, name: t("list.5"), color: "from-yellow-500 to-red-500" },
+    { icon: Factory, name: t("list.0") },
+    { icon: Building2, name: t("list.1") },
+    { icon: Tractor, name: t("list.2") },
+    { icon: Truck, name: t("list.3") },
+    { icon: Cpu, name: t("list.4") },
+    { icon: Zap, name: t("list.5") },
   ];
 
   return (
-    <section className="section-padding">
-      <div className="container-custom">
-        <motion.div
+    <section className="bg-canvas py-16 md:py-24 lg:py-28">
+      <div className="mx-auto w-full max-w-[1400px] px-4 sm:px-6 md:px-8 lg:px-12">
+        <motion.h2
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="text-center mb-12"
+          className="mb-12 text-center text-3xl font-extrabold tracking-tight text-ink sm:text-4xl"
         >
-          <h2 className="text-responsive-3xl font-heading font-bold mb-4">
-            {t("title")}
-          </h2>
-        </motion.div>
+          {t("title")}
+        </motion.h2>
 
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6">
+        <div className="grid grid-cols-2 gap-5 md:grid-cols-3 lg:grid-cols-6">
           {industries.map((industry, index) => {
             const Icon = industry.icon;
             return (
               <motion.div
                 key={industry.name}
-                initial={{ opacity: 0, scale: 0.8 }}
+                initial={{ opacity: 0, scale: 0.9 }}
                 whileInView={{ opacity: 1, scale: 1 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.4, delay: index * 0.05 }}
-                className="group cursor-pointer"
               >
-                <div className="bg-white dark:bg-metal-gray/10 rounded-lg p-6 text-center hover:shadow-xl transition-all duration-300 h-full">
-                  <div className={`bg-gradient-to-r ${industry.color} w-16 h-16 rounded-lg flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform`}>
-                    <Icon className="h-8 w-8 text-white" />
+                <Card interactive className="flex h-full flex-col items-center p-6 text-center">
+                  <div className="mb-4 flex h-14 w-14 items-center justify-center rounded-lg bg-steel-soft">
+                    <Icon className="h-7 w-7 text-steel" />
                   </div>
-                  <h3 className="font-semibold text-sm">{industry.name}</h3>
-                </div>
+                  <h3 className="text-sm font-bold text-ink">{industry.name}</h3>
+                </Card>
               </motion.div>
             );
           })}

@@ -3,7 +3,8 @@
 import { useTranslations } from "next-intl";
 import { motion } from "@/components/ui/motion";
 import { Zap, Gauge, Settings, Package } from "lucide-react";
-import { cn } from "@/lib/utils";
+import { SectionHeading } from "@/components/ui/section-heading";
+import { Card } from "@/components/ui/card";
 
 interface ServiceDetailFeaturesProps {
   serviceKey: "laserCutting" | "cncBending" | "flangingDishing" | "customFabrication";
@@ -63,67 +64,33 @@ export function ServiceDetailFeatures({ serviceKey }: ServiceDetailFeaturesProps
   };
 
   return (
-    <section className="py-16 lg:py-24 bg-surface">
-      <div className="container-custom">
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
-          className="text-center mb-12"
-        >
-          <h2 className="text-responsive-3xl font-heading font-bold text-text-primary mb-4">
-            {t("title")}
-          </h2>
-        </motion.div>
+    <section className="bg-canvas py-16 md:py-24 lg:py-28">
+      <div className="mx-auto w-full max-w-[1400px] px-4 sm:px-6 md:px-8 lg:px-12">
+        <SectionHeading align="center" title={t("title")} className="mb-12" />
 
         <motion.div
           variants={containerVariants}
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true }}
-          className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6"
+          className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-4"
         >
           {featureKeys.map((featureKey) => {
             const IconComponent = featureIcons[featureKey as keyof typeof featureIcons] || Package;
 
             return (
-              <motion.div
-                key={featureKey}
-                variants={itemVariants}
-                className={cn(
-                  "group relative p-6 rounded-2xl",
-                  "bg-surface-white border border-outline",
-                  "hover:shadow-elevation-3 hover:border-primary/30",
-                  "transition-all duration-300"
-                )}
-              >
-                {/* Icon with gradient background */}
-                <div className={cn(
-                  "w-12 h-12 rounded-xl mb-4",
-                  "bg-gradient-to-br from-primary/10 to-secondary/10",
-                  "flex items-center justify-center",
-                  "group-hover:from-primary/20 group-hover:to-secondary/20",
-                  "transition-colors duration-300"
-                )}>
-                  <IconComponent className="w-6 h-6 text-primary" />
-                </div>
-
-                {/* Content */}
-                <h3 className="text-responsive-lg font-heading font-semibold text-text-primary mb-2">
-                  {t(`items.${featureKey}.title`)}
-                </h3>
-                <p className="text-responsive-sm text-text-secondary leading-relaxed">
-                  {t(`items.${featureKey}.description`)}
-                </p>
-
-                {/* Subtle hover effect line */}
-                <div className={cn(
-                  "absolute bottom-0 left-6 right-6 h-0.5",
-                  "bg-gradient-to-r from-primary/0 via-primary/50 to-primary/0",
-                  "opacity-0 group-hover:opacity-100",
-                  "transition-opacity duration-300"
-                )} />
+              <motion.div key={featureKey} variants={itemVariants}>
+                <Card interactive className="h-full p-6">
+                  <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-[8px] bg-steel-soft">
+                    <IconComponent className="h-6 w-6 text-steel" />
+                  </div>
+                  <h3 className="mb-2 text-lg font-bold text-ink">
+                    {t(`items.${featureKey}.title`)}
+                  </h3>
+                  <p className="text-sm leading-relaxed text-ink-2">
+                    {t(`items.${featureKey}.description`)}
+                  </p>
+                </Card>
               </motion.div>
             );
           })}

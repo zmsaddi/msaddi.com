@@ -2,8 +2,10 @@
 
 import { useTranslations } from "next-intl";
 import { motion } from "@/components/ui/motion";
-import { CheckCircle2 } from "lucide-react";
+import { Check } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { SectionHeading } from "@/components/ui/section-heading";
+import { Card } from "@/components/ui/card";
 
 interface ServiceDetailSpecsProps {
   serviceKey: "laserCutting" | "cncBending" | "flangingDishing" | "customFabrication";
@@ -58,10 +60,10 @@ export function ServiceDetailSpecs({ serviceKey }: ServiceDetailSpecsProps) {
   };
 
   const itemVariants = {
-    hidden: { opacity: 0, x: -20 },
+    hidden: { opacity: 0, y: 12 },
     visible: {
       opacity: 1,
-      x: 0,
+      y: 0,
       transition: {
         duration: 0.4,
       },
@@ -69,81 +71,64 @@ export function ServiceDetailSpecs({ serviceKey }: ServiceDetailSpecsProps) {
   };
 
   return (
-    <section className="py-16 lg:py-24 bg-surface-white">
-      <div className="container-custom">
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
-          className="text-center mb-12"
-        >
-          <h2 className="text-responsive-3xl font-heading font-bold text-text-primary mb-4">
-            {t("title")}
-          </h2>
-        </motion.div>
+    <section className="bg-canvas-2 py-16 md:py-24 lg:py-28">
+      <div className="mx-auto w-full max-w-[1400px] px-4 sm:px-6 md:px-8 lg:px-12">
+        <SectionHeading align="center" title={t("title")} className="mb-12" />
 
-        <div className="max-w-4xl mx-auto">
+        <div className="mx-auto max-w-4xl">
           {isCustomFab ? (
-            // Custom Fabrication: List of services with checkmarks
+            // Custom Fabrication: list of services with checkmarks
             <motion.div
               variants={containerVariants}
               initial="hidden"
               whileInView="visible"
               viewport={{ once: true }}
-              className="grid grid-cols-1 md:grid-cols-2 gap-4"
+              className="grid grid-cols-1 gap-4 md:grid-cols-2"
             >
               {specs.map((spec, index) => (
-                <motion.div
-                  key={index}
-                  variants={itemVariants}
-                  className={cn(
-                    "flex items-center gap-3 p-5 rounded-xl",
-                    "bg-surface border border-outline",
-                    "hover:border-primary/30 hover:shadow-elevation-2",
-                    "transition-all duration-300"
-                  )}
-                >
-                  <CheckCircle2 className="w-5 h-5 text-primary flex-shrink-0" />
-                  <span className="text-responsive-base text-text-primary font-medium">
-                    {t(spec.labelKey)}
-                  </span>
+                <motion.div key={index} variants={itemVariants}>
+                  <Card className="flex items-center gap-3 p-5">
+                    <span className="flex h-7 w-7 flex-shrink-0 items-center justify-center rounded-full bg-steel-soft">
+                      <Check className="h-4 w-4 text-steel" />
+                    </span>
+                    <span className="font-bold text-ink">{t(spec.labelKey)}</span>
+                  </Card>
                 </motion.div>
               ))}
             </motion.div>
           ) : (
-            // Other Services: Key-Value specifications table
-            <motion.div
-              variants={containerVariants}
-              initial="hidden"
-              whileInView="visible"
-              viewport={{ once: true }}
-              className={cn(
-                "rounded-2xl overflow-hidden",
-                "bg-surface border border-outline",
-                "shadow-elevation-2"
-              )}
-            >
-              {specs.map((spec, index) => (
-                <motion.div
-                  key={index}
-                  variants={itemVariants}
-                  className={cn(
-                    "grid grid-cols-1 md:grid-cols-2 gap-4",
-                    "p-6",
-                    index !== specs.length - 1 && "border-b border-divider",
-                    "hover:bg-primary/5 transition-colors duration-300"
-                  )}
-                >
-                  <div className="font-heading font-semibold text-responsive-base text-text-primary">
-                    {t(spec.labelKey)}
-                  </div>
-                  <div className="text-responsive-base text-text-secondary md:text-end">
-                    {'valueKey' in spec && t(spec.valueKey)}
-                  </div>
-                </motion.div>
-              ))}
-            </motion.div>
+            // Other services: key-value specifications table
+            <Card className="overflow-hidden">
+              <motion.div
+                variants={containerVariants}
+                initial="hidden"
+                whileInView="visible"
+                viewport={{ once: true }}
+              >
+                {specs.map((spec, index) => (
+                  <motion.div
+                    key={index}
+                    variants={itemVariants}
+                    className={cn(
+                      "grid grid-cols-1 gap-2 p-6 md:grid-cols-2 md:gap-4",
+                      index !== specs.length - 1 && "border-b border-line",
+                    )}
+                  >
+                    <div className="font-bold text-ink">{t(spec.labelKey)}</div>
+                    <div
+                      className={cn(
+                        "text-ink-2 md:text-end",
+                        // Mono/LTR only for numeric measurements — never the
+                        // materials list, which is prose (Arabic names).
+                        spec.labelKey !== "materials" && "num",
+                      )}
+                    >
+                      {"valueKey" in spec && t(spec.valueKey)}
+                    </div>
+                  </motion.div>
+                ))}
+              </motion.div>
+            </Card>
           )}
         </div>
       </div>
