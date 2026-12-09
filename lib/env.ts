@@ -119,6 +119,9 @@ export const envServer = {
 // Legacy export for backward compatibility (server-side only)
 export const env = {
   ...envServer,
+  // Dedicated inbox for online estimate/order requests (separate from the
+  // general contact inbox). Defaults to the owner's orders address.
+  ORDERS_EMAIL_TO: process.env.ORDERS_EMAIL_TO || 'orders@imprexus.es',
   // Public vars also available in server code
   NEXT_PUBLIC_RECAPTCHA_SITE_KEY: process.env.NEXT_PUBLIC_RECAPTCHA_SITE_KEY!,
   NEXT_PUBLIC_GA_MEASUREMENT_ID: process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || 'G-9F1ZWNTMF2',

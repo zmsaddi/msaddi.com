@@ -44,8 +44,8 @@ export function HeroSection() {
               </h1>
               <p className="mt-5 max-w-xl text-lg leading-relaxed text-ink-2">{t("description")}</p>
               <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-                <Link href={`/${locale}#estimate`} className={buttonClassName("primary", "lg")}>
-                  {t("cta1")}
+                <Link href={`/${locale}/services`} className={buttonClassName("ghost", "lg")}>
+                  {t("cta2")}
                 </Link>
                 <a
                   href={whatsappUrl}

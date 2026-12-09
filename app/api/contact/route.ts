@@ -82,31 +82,45 @@ export async function POST(request: NextRequest) {
       locale: (formData.get('locale') as string) || 'en',
     };
 
-    // Extract file if present
-    const attachmentFile = formData.get('attachment') as File | null;
+    // Extract files if present (multiple attachments supported).
+    const MAX_ATTACHMENTS = 10;
+    const MAX_TOTAL_BYTES = 40 * 1024 * 1024; // 40 MB across all files
+    const attachmentFiles = formData
+      .getAll('attachments')
+      .filter((f): f is File => f instanceof File && f.size > 0);
 
-    // 🔒 SECURITY: Validate file using Magic Byte detection
-    // This prevents malicious files disguised with safe extensions
-    if (attachmentFile && attachmentFile.size > 0) {
-      const fileValidation = await validateFile(attachmentFile);
+    if (attachmentFiles.length > MAX_ATTACHMENTS) {
+      return NextResponse.json(
+        { error: `A maximum of ${MAX_ATTACHMENTS} files is allowed.` },
+        { status: 400 }
+      );
+    }
 
-      if (!fileValidation.valid) {
-        console.warn(`File validation failed for ${attachmentFile.name}: ${fileValidation.error}`);
+    // 🔒 SECURITY: Validate every file using Magic Byte detection.
+    // This prevents malicious files disguised with safe extensions.
+    let totalBytes = 0;
+    for (const file of attachmentFiles) {
+      totalBytes += file.size;
+      if (totalBytes > MAX_TOTAL_BYTES) {
         return NextResponse.json(
-          {
-            error: fileValidation.error || "Invalid file",
-            details: {
-              filename: attachmentFile.name,
-              size: attachmentFile.size,
-            },
-          },
+          { error: "Total file size exceeds the 40 MB limit." },
           { status: 400 }
         );
       }
 
-      // Log successful file validation
+      const fileValidation = await validateFile(file);
+      if (!fileValidation.valid) {
+        console.warn(`File validation failed for ${file.name}: ${fileValidation.error}`);
+        return NextResponse.json(
+          {
+            error: fileValidation.error || "Invalid file",
+            details: { filename: file.name, size: file.size },
+          },
+          { status: 400 }
+        );
+      }
       // eslint-disable-next-line no-console
-      console.log(`File validated: ${attachmentFile.name} (${fileValidation.mimeType}, ${fileValidation.size} bytes)`);
+      console.log(`File validated: ${file.name} (${fileValidation.mimeType}, ${fileValidation.size} bytes)`);
     }
 
     // Validate input
@@ -185,17 +199,13 @@ export async function POST(request: NextRequest) {
     const safeSubject = he.encode(validatedData.subject);
     const safeMessage = he.encode(validatedData.message);
 
-    // Process attachment if present
-    let attachments: Array<{ filename: string; content: Buffer }> = [];
-    if (attachmentFile && attachmentFile.size > 0) {
-      const arrayBuffer = await attachmentFile.arrayBuffer();
-      const buffer = Buffer.from(arrayBuffer);
-
-      attachments = [{
-        filename: attachmentFile.name,
-        content: buffer,
-      }];
-    }
+    // Process attachments if present
+    const attachments: Array<{ filename: string; content: Buffer }> = await Promise.all(
+      attachmentFiles.map(async (file) => ({
+        filename: file.name,
+        content: Buffer.from(await file.arrayBuffer()),
+      }))
+    );
 
     // Generate company notification email using template
     // Map locale to supported email template language (en, ar, tr)

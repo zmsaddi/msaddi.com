@@ -25,11 +25,19 @@ export function StatBar({ items, className }: StatBarProps) {
       )}
     >
       {items.map((item, i) => (
-        <div key={i} className="bg-steel-dark px-6 py-8 text-center">
-          <dt className="num text-3xl font-semibold text-white md:text-4xl">
+        <div key={i} className="relative bg-steel-dark px-6 py-8 text-start">
+          <span
+            className="num absolute end-6 top-6 text-xs font-medium text-white/25"
+            aria-hidden="true"
+          >
+            {String(i + 1).padStart(2, "0")}
+          </span>
+          <dt className="num text-4xl font-semibold tracking-tight text-white md:text-5xl">
             {item.value}
           </dt>
-          <dd className="mt-2 text-sm text-steel-light">{item.label}</dd>
+          <dd className="mt-4 border-t border-white/10 pt-3 text-sm text-steel-light">
+            {item.label}
+          </dd>
         </div>
       ))}
     </dl>

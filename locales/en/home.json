@@ -15,8 +15,8 @@
       "bendingForceLabel": "Bending Force",
       "satisfaction": "Priority",
       "satisfactionLabel": "Client Satisfaction",
-      "projects": "Hundreds",
-      "projectsLabel": "Completed Projects"
+      "projects": "40mm",
+      "projectsLabel": "Max Cut Thickness"
     }
   },
   "about": {
@@ -79,8 +79,11 @@
     "phonePlaceholder": "A number to reach you",
     "note": "Note (optional)",
     "notePlaceholder": "Material, thickness, quantity…",
-    "uploadTitle": "Upload design file",
-    "uploadHint": "Click to choose · up to 20 MB",
+    "uploadTitle": "Upload design files",
+    "uploadHint": "Click to choose one or more · up to 20 MB each",
+    "addMore": "Add more files",
+    "tooManyFiles": "Maximum of 10 files.",
+    "totalTooLarge": "Total file size exceeds 40 MB.",
     "supported": "Supported: DXF · DWG · STEP · STL · PDF",
     "disclaimer": "Instant pricing is coming soon — for now we send you our estimate quickly, with no automated number.",
     "submit": "Send request to us",

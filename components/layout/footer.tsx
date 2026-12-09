@@ -82,7 +82,14 @@ export function Footer() {
               </li>
               <li className="flex items-start gap-3">
                 <MapPin className="mt-0.5 h-5 w-5 flex-shrink-0 text-steel" />
-                <span className="text-ink-2">{t("location")}</span>
+                <a
+                  href="https://maps.app.goo.gl/fJug9ePVizwekFcJA"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-ink-2 transition-colors duration-200 hover:text-steel"
+                >
+                  {t("location")}
+                </a>
               </li>
             </ul>
           </div>
@@ -90,21 +97,19 @@ export function Footer() {
           {/* Business Hours */}
           <div>
             <h3 className="mb-6 text-lg font-bold text-ink">{t("businessHours")}</h3>
-            <ul className="space-y-3">
-              <li className="flex items-center gap-3">
-                <Clock className="h-5 w-5 flex-shrink-0 text-steel" />
-                <span className="text-ink-2">
-                  {tHours("days.weekdays")}:
-                  <span className="num font-medium text-ink" dir="ltr"> {tHours("times.weekdays")}</span>
-                </span>
-              </li>
-              <li className="flex items-center gap-3">
-                <Clock className="h-5 w-5 flex-shrink-0 text-steel" />
-                <span className="text-ink-2">
-                  {tHours("days.weekend")}: <span className="font-medium text-ink">{tHours("times.weekend")}</span>
-                </span>
-              </li>
-            </ul>
+            <div className="flex gap-3">
+              <Clock className="mt-0.5 h-5 w-5 flex-shrink-0 text-steel" />
+              <dl className="space-y-3 text-sm">
+                <div>
+                  <dt className="text-ink-2">{tHours("days.weekdays")}</dt>
+                  <dd className="mt-0.5 font-medium text-ink">{tHours("times.weekdays")}</dd>
+                </div>
+                <div>
+                  <dt className="text-ink-2">{tHours("days.weekend")}</dt>
+                  <dd className="mt-0.5 font-medium text-ink">{tHours("times.weekend")}</dd>
+                </div>
+              </dl>
+            </div>
           </div>
         </div>
 

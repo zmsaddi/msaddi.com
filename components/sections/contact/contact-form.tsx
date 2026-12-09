@@ -20,6 +20,10 @@ const inputClass =
 const labelClass = "mb-2 block text-sm font-bold text-ink";
 const fieldErrorClass = "mt-1 text-sm text-red-600";
 
+const MAX_FILE_SIZE = 20 * 1024 * 1024; // 20 MB per file
+const MAX_TOTAL_SIZE = 40 * 1024 * 1024; // 40 MB across all files
+const MAX_FILES = 10;
+
 type FormData = {
   name: string;
   email: string;
@@ -33,7 +37,7 @@ function ContactFormContent() {
   const locale = useLocale();
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitStatus, setSubmitStatus] = useState<"idle" | "success" | "error">("idle");
-  const [attachedFile, setAttachedFile] = useState<File | null>(null);
+  const [attachedFiles, setAttachedFiles] = useState<File[]>([]);
   const [fileError, setFileError] = useState<string>("");
   const { executeRecaptcha} = useGoogleReCaptcha();
 
@@ -60,24 +64,7 @@ function ContactFormContent() {
     resolver: zodResolver(formSchema),
   });
 
-  const handleFileChange = (e: React.ChangeEvent<HTMLInputElement>) => {
-    const file = e.target.files?.[0];
-    setFileError("");
-
-    if (!file) {
-      setAttachedFile(null);
-      return;
-    }
-
-    // Validate file size (max 20MB)
-    const maxSize = 20 * 1024 * 1024; // 20MB in bytes
-    if (file.size > maxSize) {
-      setFileError(t("attachment.errorSize"));
-      setAttachedFile(null);
-      e.target.value = "";
-      return;
-    }
-
+  const isAllowed = (file: File) => {
     // Validate file type - accept all common engineering and document files
     const allowedTypes = [
       // Images
@@ -125,19 +112,49 @@ function ContactFormContent() {
       'stl', 'x_t', 'x_b', 'sat'
     ];
 
-    if (!allowedTypes.includes(file.type) && !allowedExtensions.includes(fileExtension || '')) {
-      setFileError(t("attachment.errorType"));
-      setAttachedFile(null);
-      e.target.value = "";
-      return;
-    }
-
-    setAttachedFile(file);
+    return allowedTypes.includes(file.type) || allowedExtensions.includes(fileExtension || '');
   };
 
-  const removeFile = () => {
-    setAttachedFile(null);
+  const addFiles = (incoming: FileList | null) => {
     setFileError("");
+    setSubmitStatus("idle");
+    if (!incoming || incoming.length === 0) return;
+
+    const next = [...attachedFiles];
+    let err = "";
+    for (const file of Array.from(incoming)) {
+      if (next.length >= MAX_FILES) {
+        err = t("attachment.errorTooMany");
+        break;
+      }
+      if (next.some((x) => x.name === file.name && x.size === file.size)) continue;
+      if (file.size > MAX_FILE_SIZE) {
+        err = t("attachment.errorSize");
+        continue;
+      }
+      if (!isAllowed(file)) {
+        err = t("attachment.errorType");
+        continue;
+      }
+      const total = next.reduce((s, x) => s + x.size, 0) + file.size;
+      if (total > MAX_TOTAL_SIZE) {
+        err = t("attachment.errorTotalSize");
+        continue;
+      }
+      next.push(file);
+    }
+    setAttachedFiles(next);
+    if (err) setFileError(err);
+  };
+
+  const handleFileChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+    addFiles(e.target.files);
+    e.target.value = ""; // allow re-picking the same file after removal
+  };
+
+  const removeFile = (index: number) => {
+    setFileError("");
+    setAttachedFiles((prev) => prev.filter((_, i) => i !== index));
   };
 
   const onSubmit = async (data: FormData) => {
@@ -162,9 +179,7 @@ function ContactFormContent() {
       formData.append('recaptchaToken', token);
       formData.append('locale', locale);
 
-      if (attachedFile) {
-        formData.append('attachment', attachedFile);
-      }
+      attachedFiles.forEach((file) => formData.append('attachments', file));
 
       const response = await fetch("/api/contact", {
         method: "POST",
@@ -174,7 +189,7 @@ function ContactFormContent() {
       if (response.ok) {
         setSubmitStatus("success");
         reset();
-        setAttachedFile(null);
+        setAttachedFiles([]);
         // Track successful form submission
         trackFormSubmission("contact", true);
         trackQuoteRequest(data.subject);
@@ -286,40 +301,51 @@ function ContactFormContent() {
             {t("attachment.label")}
           </label>
           <div className="space-y-2">
-            {!attachedFile ? (
-              <div className="relative">
-                <input
-                  type="file"
-                  id="file-upload"
-                  onChange={handleFileChange}
-                  className="hidden"
-                  accept=".pdf,.doc,.docx,.xls,.xlsx,.csv,.jpg,.jpeg,.png,.gif,.webp,.bmp,.tiff,.svg,.zip,.rar,.7z,.txt,.dwg,.dxf,.dwf,.sldprt,.sldasm,.slddrw,.ipt,.iam,.idw,.step,.stp,.iges,.igs,.stl,.x_t,.x_b,.sat"
-                />
-                <label
-                  htmlFor="file-upload"
-                  className="flex cursor-pointer items-center justify-center gap-2 rounded-[8px] border-2 border-dashed border-line-2 px-4 py-3 transition-colors hover:border-steel hover:bg-steel-soft"
-                >
-                  <Paperclip className="h-5 w-5 text-ink-3" />
-                  <span className="text-sm text-ink-2">{t("attachment.upload")}</span>
-                </label>
-              </div>
-            ) : (
-              <div className="flex items-center gap-2 rounded-[8px] border border-line bg-canvas-2 p-3">
-                <Paperclip className="h-5 w-5 text-steel" />
-                <span className="flex-1 truncate text-sm text-ink">{attachedFile.name}</span>
-                <span className="num text-xs text-ink-3">
-                  {(attachedFile.size / (1024 * 1024)).toFixed(2)} MB
+            <input
+              type="file"
+              id="file-upload"
+              multiple
+              onChange={handleFileChange}
+              className="hidden"
+              accept=".pdf,.doc,.docx,.xls,.xlsx,.csv,.jpg,.jpeg,.png,.gif,.webp,.bmp,.tiff,.svg,.zip,.rar,.7z,.txt,.dwg,.dxf,.dwf,.sldprt,.sldasm,.slddrw,.ipt,.iam,.idw,.step,.stp,.iges,.igs,.stl,.x_t,.x_b,.sat"
+            />
+            {attachedFiles.length < MAX_FILES ? (
+              <label
+                htmlFor="file-upload"
+                className="flex cursor-pointer items-center justify-center gap-2 rounded-[8px] border-2 border-dashed border-line-2 px-4 py-3 transition-colors hover:border-steel hover:bg-steel-soft"
+              >
+                <Paperclip className="h-5 w-5 text-ink-3" />
+                <span className="text-sm text-ink-2">
+                  {attachedFiles.length === 0 ? t("attachment.upload") : t("attachment.addMore")}
                 </span>
-                <button
-                  type="button"
-                  onClick={removeFile}
-                  aria-label={t("attachment.remove")}
-                  className="text-ink-3 transition-colors hover:text-red-600"
-                >
-                  <X className="h-5 w-5" />
-                </button>
-              </div>
-            )}
+              </label>
+            ) : null}
+
+            {attachedFiles.length > 0 ? (
+              <ul className="space-y-2">
+                {attachedFiles.map((file, i) => (
+                  <li
+                    key={`${file.name}-${file.size}-${i}`}
+                    className="flex items-center gap-2 rounded-[8px] border border-line bg-canvas-2 p-3"
+                  >
+                    <Paperclip className="h-5 w-5 text-steel" />
+                    <span className="flex-1 truncate text-sm text-ink">{file.name}</span>
+                    <span className="num text-xs text-ink-3">
+                      {(file.size / (1024 * 1024)).toFixed(2)} MB
+                    </span>
+                    <button
+                      type="button"
+                      onClick={() => removeFile(i)}
+                      aria-label={t("attachment.remove")}
+                      className="text-ink-3 transition-colors hover:text-red-600"
+                    >
+                      <X className="h-5 w-5" />
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            ) : null}
+
             {fileError && <p role="alert" className={fieldErrorClass}>{fileError}</p>}
             <p className="text-xs text-ink-3">{t("attachment.supported")}</p>
           </div>

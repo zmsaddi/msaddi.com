@@ -15,8 +15,8 @@
       "bendingForceLabel": "قوة الثني",
       "satisfaction": "أولوية",
       "satisfactionLabel": "رضا العملاء",
-      "projects": "مئات",
-      "projectsLabel": "مشاريع منجزة"
+      "projects": "40mm",
+      "projectsLabel": "أقصى سماكة قص"
     }
   },
   "about": {
@@ -79,8 +79,11 @@
     "phonePlaceholder": "رقم للتواصل",
     "note": "ملاحظة (اختياري)",
     "notePlaceholder": "المادة، السماكة، الكمية…",
-    "uploadTitle": "ارفع ملف التصميم",
-    "uploadHint": "انقر للاختيار · حتى 20 ميغابايت",
+    "uploadTitle": "ارفع ملفات التصميم",
+    "uploadHint": "انقر لاختيار ملف أو أكثر · حتى 20 ميغابايت للملف",
+    "addMore": "إضافة ملفات أخرى",
+    "tooManyFiles": "الحد الأقصى 10 ملفات.",
+    "totalTooLarge": "إجمالي حجم الملفات يتجاوز 40 ميغابايت.",
     "supported": "الصيغ المدعومة: DXF · DWG · STEP · STL · PDF",
     "disclaimer": "السعر الفوري قيد التفعيل — حاليًّا نرسل إليك تقديرنا بأسرع وقت، دون رقم تلقائي.",
     "submit": "أرسل الطلب إلينا",

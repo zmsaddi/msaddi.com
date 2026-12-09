@@ -21,7 +21,9 @@ import { validateFile } from "@/lib/file-validator";
  * estimate. Until then this returns no price — it only relays the request.
  */
 
-const MAX_FILE_BYTES = 20 * 1024 * 1024; // 20 MB — matches the shared validateFile() hard cap.
+const MAX_FILE_BYTES = 20 * 1024 * 1024; // 20 MB per file — matches the shared validateFile() hard cap.
+const MAX_TOTAL_BYTES = 40 * 1024 * 1024; // 40 MB across all attachments.
+const MAX_FILES = 10; // cap the number of attachments per request.
 
 // Text/binary CAD formats carry no reliable magic bytes, so file-type cannot
 // verify them; they are the core input here, so we accept them by extension +
@@ -76,31 +78,47 @@ export async function POST(request: NextRequest) {
       locale: (formData.get("locale") as string) || "en",
     };
 
-    // The design file is required for an estimate.
-    const file = formData.get("file") as File | null;
-    if (!file || file.size === 0) {
+    // At least one design file is required for an estimate.
+    const files = formData
+      .getAll("files")
+      .filter((f): f is File => f instanceof File && f.size > 0);
+    if (files.length === 0) {
       return NextResponse.json({ error: "A design file is required." }, { status: 400 });
     }
-    if (file.size > MAX_FILE_BYTES) {
-      return NextResponse.json({ error: "File exceeds the 20 MB limit." }, { status: 400 });
+    if (files.length > MAX_FILES) {
+      return NextResponse.json({ error: `A maximum of ${MAX_FILES} files is allowed.` }, { status: 400 });
     }
 
-    // 🔒 Allowlist by extension, then magic-byte validate everything except CAD
-    // (which has no detectable magic bytes). This blocks executables/scripts and
-    // disguised PDFs/images while still accepting real engineering files.
-    const ext = (file.name.split(".").pop() ?? "").toLowerCase();
-    const isCad = CAD_EXTENSIONS.includes(ext);
-    let detectedMime = isCad ? `application/cad (.${ext})` : "";
-    if (!isCad) {
-      if (ext !== "pdf") {
-        return NextResponse.json({ error: "Unsupported file type." }, { status: 400 });
+    // 🔒 Validate each file: allowlist by extension, then magic-byte validate
+    // everything except CAD (which has no detectable magic bytes). This blocks
+    // executables/scripts and disguised PDFs/images while still accepting real
+    // engineering files. Enforce per-file and total size caps.
+    let totalBytes = 0;
+    const validated: { file: File; mime: string }[] = [];
+    for (const file of files) {
+      if (file.size > MAX_FILE_BYTES) {
+        return NextResponse.json({ error: "A file exceeds the 20 MB limit." }, { status: 400 });
       }
-      const fileValidation = await validateFile(file); // magic-byte check for PDF
-      if (!fileValidation.valid) {
-        console.warn(`Estimate file validation failed for ${file.name}: ${fileValidation.error}`);
-        return NextResponse.json({ error: fileValidation.error || "Invalid file" }, { status: 400 });
+      totalBytes += file.size;
+      if (totalBytes > MAX_TOTAL_BYTES) {
+        return NextResponse.json({ error: "Total file size exceeds the 40 MB limit." }, { status: 400 });
       }
-      detectedMime = fileValidation.mimeType ?? "application/pdf";
+
+      const ext = (file.name.split(".").pop() ?? "").toLowerCase();
+      const isCad = CAD_EXTENSIONS.includes(ext);
+      let detectedMime = isCad ? `application/cad (.${ext})` : "";
+      if (!isCad) {
+        if (ext !== "pdf") {
+          return NextResponse.json({ error: "Unsupported file type." }, { status: 400 });
+        }
+        const fileValidation = await validateFile(file); // magic-byte check for PDF
+        if (!fileValidation.valid) {
+          console.warn(`Estimate file validation failed for ${file.name}: ${fileValidation.error}`);
+          return NextResponse.json({ error: fileValidation.error || "Invalid file" }, { status: 400 });
+        }
+        detectedMime = fileValidation.mimeType ?? "application/pdf";
+      }
+      validated.push({ file, mime: detectedMime });
     }
 
     const data = estimateSchema.parse(body);
@@ -127,7 +145,19 @@ export async function POST(request: NextRequest) {
     const safePhone = he.encode(data.phone);
     const safeNote = he.encode(data.note);
 
-    const buffer = Buffer.from(await file.arrayBuffer());
+    const attachments = await Promise.all(
+      validated.map(async ({ file }) => ({
+        filename: file.name,
+        content: Buffer.from(await file.arrayBuffer()),
+      })),
+    );
+
+    const filesHtml = validated
+      .map(
+        ({ file, mime }) =>
+          `<li>${he.encode(file.name)} (${he.encode(mime)}, ${file.size} bytes)</li>`,
+      )
+      .join("");
 
     const html = `
       <h2>New estimate request — MSADDI.EST</h2>
@@ -136,15 +166,16 @@ export async function POST(request: NextRequest) {
       <p><strong>Phone:</strong> ${safePhone}</p>
       <p><strong>Locale:</strong> ${he.encode(data.locale)}</p>
       <p><strong>Note:</strong><br/>${safeNote.replace(/\n/g, "<br/>") || "—"}</p>
-      <p><strong>File:</strong> ${he.encode(file.name)} (${he.encode(detectedMime)}, ${file.size} bytes)</p>
+      <p><strong>Files (${validated.length}):</strong></p>
+      <ul>${filesHtml}</ul>
     `;
 
     const result = await resend.emails.send({
       from: env.EMAIL_FROM,
-      to: env.EMAIL_TO,
+      to: env.ORDERS_EMAIL_TO,
       subject: `Estimate request — ${safeName}`,
       html,
-      attachments: [{ filename: file.name, content: buffer }],
+      attachments,
     });
 
     if (result.error) {

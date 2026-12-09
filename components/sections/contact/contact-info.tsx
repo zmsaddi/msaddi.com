@@ -96,9 +96,7 @@ export function ContactInfo() {
         <div className="space-y-2">
           <div className="flex justify-between gap-4">
             <span className="font-bold text-ink">{tHours("days.weekdays")}</span>
-            <span className="num text-ink-2" dir="ltr">
-              {tHours("times.weekdays")}
-            </span>
+            <span className="text-ink-2">{tHours("times.weekdays")}</span>
           </div>
           <div className="flex justify-between gap-4">
             <span className="font-bold text-ink">{tHours("days.weekend")}</span>

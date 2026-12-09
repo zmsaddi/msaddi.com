@@ -11,7 +11,9 @@ import { envPublic } from "@/lib/env-public";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 
-const MAX_SIZE = 20 * 1024 * 1024; // 20 MB — matches server validateFile() cap
+const MAX_SIZE = 20 * 1024 * 1024; // 20 MB per file — matches server cap
+const MAX_TOTAL_SIZE = 40 * 1024 * 1024; // 40 MB across all files — matches server cap
+const MAX_FILES = 10; // matches server cap
 const ACCEPT = ".dxf,.dwg,.step,.stp,.stl,.pdf";
 const ALLOWED_EXT = ["dxf", "dwg", "step", "stp", "stl", "pdf"];
 
@@ -28,7 +30,7 @@ function EstimateCardContent() {
   const locale = useLocale();
   const { executeRecaptcha } = useGoogleReCaptcha();
 
-  const [file, setFile] = useState<File | null>(null);
+  const [files, setFiles] = useState<File[]>([]);
   const [fileError, setFileError] = useState("");
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [status, setStatus] = useState<"idle" | "success" | "error">("idle");
@@ -51,31 +53,52 @@ function EstimateCardContent() {
     formState: { errors },
   } = useForm<EstimateFields>({ resolver: zodResolver(schema) });
 
-  const onFileChange = (e: React.ChangeEvent<HTMLInputElement>) => {
-    const f = e.target.files?.[0];
+  const addFiles = (incoming: FileList | null) => {
     setFileError("");
-    if (!f) {
-      setFile(null);
-      return;
+    setStatus("idle");
+    if (!incoming || incoming.length === 0) return;
+
+    const next = [...files];
+    let err = "";
+    for (const f of Array.from(incoming)) {
+      if (next.length >= MAX_FILES) {
+        err = t("tooManyFiles");
+        break;
+      }
+      // Skip duplicates already picked (same name + size).
+      if (next.some((x) => x.name === f.name && x.size === f.size)) continue;
+      const ext = f.name.split(".").pop()?.toLowerCase() ?? "";
+      if (!ALLOWED_EXT.includes(ext)) {
+        err = t("fileType");
+        continue;
+      }
+      if (f.size > MAX_SIZE) {
+        err = t("fileTooLarge");
+        continue;
+      }
+      const total = next.reduce((s, x) => s + x.size, 0) + f.size;
+      if (total > MAX_TOTAL_SIZE) {
+        err = t("totalTooLarge");
+        continue;
+      }
+      next.push(f);
     }
-    if (f.size > MAX_SIZE) {
-      setFileError(t("fileTooLarge"));
-      e.target.value = "";
-      setFile(null);
-      return;
-    }
-    const ext = f.name.split(".").pop()?.toLowerCase() ?? "";
-    if (!ALLOWED_EXT.includes(ext)) {
-      setFileError(t("fileType"));
-      e.target.value = "";
-      setFile(null);
-      return;
-    }
-    setFile(f);
+    setFiles(next);
+    if (err) setFileError(err);
+  };
+
+  const onFileChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+    addFiles(e.target.files);
+    e.target.value = ""; // allow re-picking the same file after removal
+  };
+
+  const removeFile = (index: number) => {
+    setFileError("");
+    setFiles((prev) => prev.filter((_, i) => i !== index));
   };
 
   const onSubmit = async (data: EstimateFields) => {
-    if (!file) {
+    if (files.length === 0) {
       setFileError(t("fileRequired"));
       return;
     }
@@ -92,13 +115,13 @@ function EstimateCardContent() {
       fd.append("note", data.note ?? "");
       fd.append("recaptchaToken", token);
       fd.append("locale", locale);
-      fd.append("file", file);
+      files.forEach((f) => fd.append("files", f));
 
       const res = await fetch("/api/estimate", { method: "POST", body: fd });
       if (res.ok) {
         setStatus("success");
         reset();
-        setFile(null);
+        setFiles([]);
       } else {
         setStatus("error");
       }
@@ -132,41 +155,54 @@ function EstimateCardContent() {
       <p className="mt-1 text-ink-2">{t("subtitle")}</p>
 
       <form onSubmit={handleSubmit(onSubmit)} className="mt-6 space-y-4" noValidate>
-        {/* Upload dropzone */}
+        {/* Upload dropzone — multiple files, add/remove */}
         <div>
-          {!file ? (
-            <>
-              <input
-                id="estimate-file"
-                type="file"
-                accept={ACCEPT}
-                onChange={onFileChange}
-                className="sr-only"
-              />
-              <label
-                htmlFor="estimate-file"
-                className="flex cursor-pointer flex-col items-center justify-center gap-2 rounded-lg border-2 border-dashed border-line-2 bg-canvas px-4 py-8 text-center transition-colors hover:border-steel hover:bg-steel-soft"
-              >
-                <UploadCloud className="h-7 w-7 text-steel" />
-                <span className="font-bold text-ink">{t("uploadTitle")}</span>
-                <span className="text-sm text-ink-3">{t("uploadHint")}</span>
-              </label>
-            </>
-          ) : (
-            <div className="flex items-center gap-3 rounded-lg border border-line-2 bg-canvas p-3">
-              <FileCheck2 className="h-5 w-5 flex-shrink-0 text-ok" />
-              <span className="flex-1 truncate text-sm text-ink">{file.name}</span>
-              <span className="num text-xs text-ink-3">{(file.size / (1024 * 1024)).toFixed(2)} MB</span>
-              <button
-                type="button"
-                onClick={() => setFile(null)}
-                aria-label={tBtn("close")}
-                className="text-ink-3 transition-colors hover:text-ink"
-              >
-                <X className="h-5 w-5" />
-              </button>
-            </div>
-          )}
+          <input
+            id="estimate-file"
+            type="file"
+            accept={ACCEPT}
+            multiple
+            onChange={onFileChange}
+            className="sr-only"
+          />
+          {files.length < MAX_FILES ? (
+            <label
+              htmlFor="estimate-file"
+              className="flex cursor-pointer flex-col items-center justify-center gap-2 rounded-lg border-2 border-dashed border-line-2 bg-canvas px-4 py-8 text-center transition-colors hover:border-steel hover:bg-steel-soft"
+            >
+              <UploadCloud className="h-7 w-7 text-steel" />
+              <span className="font-bold text-ink">
+                {files.length === 0 ? t("uploadTitle") : t("addMore")}
+              </span>
+              <span className="text-sm text-ink-3">{t("uploadHint")}</span>
+            </label>
+          ) : null}
+
+          {files.length > 0 ? (
+            <ul className="mt-3 space-y-2">
+              {files.map((f, i) => (
+                <li
+                  key={`${f.name}-${f.size}-${i}`}
+                  className="flex items-center gap-3 rounded-lg border border-line-2 bg-canvas p-3"
+                >
+                  <FileCheck2 className="h-5 w-5 flex-shrink-0 text-ok" />
+                  <span className="flex-1 truncate text-sm text-ink">{f.name}</span>
+                  <span className="num text-xs text-ink-3">
+                    {(f.size / (1024 * 1024)).toFixed(2)} MB
+                  </span>
+                  <button
+                    type="button"
+                    onClick={() => removeFile(i)}
+                    aria-label={tBtn("close")}
+                    className="text-ink-3 transition-colors hover:text-ink"
+                  >
+                    <X className="h-5 w-5" />
+                  </button>
+                </li>
+              ))}
+            </ul>
+          ) : null}
+
           {fileError ? <p role="alert" className="mt-1.5 text-sm text-red-600">{fileError}</p> : null}
           <p className="mt-1.5 text-xs text-ink-3">{t("supported")}</p>
         </div>
