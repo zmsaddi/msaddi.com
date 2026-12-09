@@ -111,31 +111,31 @@ export default async function PrivacyPage({ params }: PrivacyPageProps) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }}
       />
 
-      <div className="pt-32 pb-16 min-h-screen">
-        <div className="container-custom">
-          <div className="max-w-4xl mx-auto">
-          <h1 className="text-4xl font-heading font-bold mb-8">
+      <div className="min-h-screen bg-canvas pb-16 pt-32">
+        <div className="mx-auto w-full max-w-[1400px] px-4 sm:px-6 md:px-8 lg:px-12">
+          <div className="mx-auto max-w-4xl">
+          <h1 className="mb-8 text-4xl font-extrabold leading-[1.1] tracking-tight text-ink sm:text-5xl">
             {t("page.title")}
           </h1>
 
-          <div className="prose prose-lg dark:prose-invert max-w-none">
-            <p className="text-lg text-metal-gray dark:text-silver-accent mb-8">
+          <div className="prose prose-slate prose-lg max-w-none dark:prose-invert prose-headings:text-ink prose-a:text-steel prose-strong:text-ink">
+            <p className="mb-8 text-lg text-ink-2">
               {t("page.lastUpdated")}: {new Date().toLocaleDateString(params.locale)}
             </p>
 
             <section className="mb-8">
-              <h2 className="text-2xl font-heading font-semibold mb-4">
+              <h2 className="mb-4 text-2xl font-bold text-ink">
                 {t("sections.introduction.title")}
               </h2>
               <p>{t("sections.introduction.content")}</p>
             </section>
 
             <section className="mb-8">
-              <h2 className="text-2xl font-heading font-semibold mb-4">
+              <h2 className="mb-4 text-2xl font-bold text-ink">
                 {t("sections.dataCollection.title")}
               </h2>
               <p>{t("sections.dataCollection.content")}</p>
-              <ul className="list-disc pl-6 mt-4">
+              <ul className="mt-4 list-disc ps-6">
                 <li>{t("sections.dataCollection.items.name")}</li>
                 <li>{t("sections.dataCollection.items.email")}</li>
                 <li>{t("sections.dataCollection.items.phone")}</li>
@@ -144,27 +144,30 @@ export default async function PrivacyPage({ params }: PrivacyPageProps) {
             </section>
 
             <section className="mb-8">
-              <h2 className="text-2xl font-heading font-semibold mb-4">
+              <h2 className="mb-4 text-2xl font-bold text-ink">
                 {t("sections.dataUse.title")}
               </h2>
               <p>{t("sections.dataUse.content")}</p>
             </section>
 
             <section className="mb-8">
-              <h2 className="text-2xl font-heading font-semibold mb-4">
+              <h2 className="mb-4 text-2xl font-bold text-ink">
                 {t("sections.dataProtection.title")}
               </h2>
               <p>{t("sections.dataProtection.content")}</p>
             </section>
 
             <section className="mb-8">
-              <h2 className="text-2xl font-heading font-semibold mb-4">
+              <h2 className="mb-4 text-2xl font-bold text-ink">
                 {t("sections.contact.title")}
               </h2>
               <p>{t("sections.contact.content")}</p>
               <p className="mt-4">
-                <strong>{t("sections.contact.email")}:</strong> info@msaddi.com<br />
-                <strong>{t("sections.contact.phone")}:</strong> +963 944 244 604
+                <strong>{t("sections.contact.email")}:</strong>{" "}
+                <span className="num" dir="ltr">info@msaddi.com</span>
+                <br />
+                <strong>{t("sections.contact.phone")}:</strong>{" "}
+                <span className="num" dir="ltr">+963 944 244 604</span>
               </p>
             </section>
           </div>

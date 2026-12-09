@@ -111,31 +111,31 @@ export default async function TermsPage({ params }: TermsPageProps) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }}
       />
 
-      <div className="pt-32 pb-16 min-h-screen">
-        <div className="container-custom">
-          <div className="max-w-4xl mx-auto">
-          <h1 className="text-4xl font-heading font-bold mb-8">
+      <div className="min-h-screen bg-canvas pb-16 pt-32">
+        <div className="mx-auto w-full max-w-[1400px] px-4 sm:px-6 md:px-8 lg:px-12">
+          <div className="mx-auto max-w-4xl">
+          <h1 className="mb-8 text-4xl font-extrabold leading-[1.1] tracking-tight text-ink sm:text-5xl">
             {t("page.title")}
           </h1>
 
-          <div className="prose prose-lg dark:prose-invert max-w-none">
-            <p className="text-lg text-metal-gray dark:text-silver-accent mb-8">
+          <div className="prose prose-slate prose-lg max-w-none dark:prose-invert prose-headings:text-ink prose-a:text-steel prose-strong:text-ink">
+            <p className="mb-8 text-lg text-ink-2">
               {t("page.lastUpdated")}: {new Date().toLocaleDateString(params.locale)}
             </p>
 
             <section className="mb-8">
-              <h2 className="text-2xl font-heading font-semibold mb-4">
+              <h2 className="mb-4 text-2xl font-bold text-ink">
                 {t("sections.acceptance.title")}
               </h2>
               <p>{t("sections.acceptance.content")}</p>
             </section>
 
             <section className="mb-8">
-              <h2 className="text-2xl font-heading font-semibold mb-4">
+              <h2 className="mb-4 text-2xl font-bold text-ink">
                 {t("sections.services.title")}
               </h2>
               <p>{t("sections.services.content")}</p>
-              <ul className="list-disc pl-6 mt-4">
+              <ul className="mt-4 list-disc ps-6">
                 <li>{t("sections.services.items.laser")}</li>
                 <li>{t("sections.services.items.bending")}</li>
                 <li>{t("sections.services.items.flanging")}</li>
@@ -144,43 +144,48 @@ export default async function TermsPage({ params }: TermsPageProps) {
             </section>
 
             <section className="mb-8">
-              <h2 className="text-2xl font-heading font-semibold mb-4">
+              <h2 className="mb-4 text-2xl font-bold text-ink">
                 {t("sections.ordering.title")}
               </h2>
               <p>{t("sections.ordering.content")}</p>
             </section>
 
             <section className="mb-8">
-              <h2 className="text-2xl font-heading font-semibold mb-4">
+              <h2 className="mb-4 text-2xl font-bold text-ink">
                 {t("sections.pricing.title")}
               </h2>
               <p>{t("sections.pricing.content")}</p>
             </section>
 
             <section className="mb-8">
-              <h2 className="text-2xl font-heading font-semibold mb-4">
+              <h2 className="mb-4 text-2xl font-bold text-ink">
                 {t("sections.warranty.title")}
               </h2>
               <p>{t("sections.warranty.content")}</p>
             </section>
 
             <section className="mb-8">
-              <h2 className="text-2xl font-heading font-semibold mb-4">
+              <h2 className="mb-4 text-2xl font-bold text-ink">
                 {t("sections.liability.title")}
               </h2>
               <p>{t("sections.liability.content")}</p>
             </section>
 
             <section className="mb-8">
-              <h2 className="text-2xl font-heading font-semibold mb-4">
+              <h2 className="mb-4 text-2xl font-bold text-ink">
                 {t("sections.contact.title")}
               </h2>
               <p>{t("sections.contact.content")}</p>
               <p className="mt-4">
-                <strong>MSADDI.EST</strong><br />
-                Aleppo, Syria<br />
-                {t("sections.contact.email")}: info@msaddi.com<br />
-                {t("sections.contact.phone")}: +963 944 244 604
+                <strong>MSADDI.EST</strong>
+                <br />
+                Aleppo, Syria
+                <br />
+                {t("sections.contact.email")}:{" "}
+                <span className="num" dir="ltr">info@msaddi.com</span>
+                <br />
+                {t("sections.contact.phone")}:{" "}
+                <span className="num" dir="ltr">+963 944 244 604</span>
               </p>
             </section>
           </div>
