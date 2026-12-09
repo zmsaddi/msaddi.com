@@ -3,60 +3,50 @@
 import { useTranslations } from "next-intl";
 import { motion } from "@/components/ui/motion";
 import { Target, Eye } from "lucide-react";
+import { Card } from "@/components/ui/card";
 
 export function MissionVision() {
   const t = useTranslations("about");
 
+  const blocks = [
+    { icon: Target, title: t("mission.title"), description: t("mission.description") },
+    { icon: Eye, title: t("vision.title"), description: t("vision.description") },
+  ];
+
   return (
-    <section className="section-padding">
-      <div className="container-custom">
+    <section className="bg-canvas py-16 md:py-24 lg:py-28">
+      <div className="mx-auto w-full max-w-[1400px] px-4 sm:px-6 md:px-8 lg:px-12">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="max-w-5xl mx-auto mb-16"
+          className="mx-auto mb-14 max-w-3xl text-center"
         >
-          <h2 className="text-responsive-3xl font-heading font-bold text-center mb-4 text-text-primary">
-            {t("intro.title")}
-          </h2>
-          <p className="text-responsive-base text-text-secondary text-center">
-            {t("intro.description")}
-          </p>
+          <h2 className="text-3xl font-extrabold tracking-tight text-ink sm:text-4xl">{t("intro.title")}</h2>
+          <p className="mt-4 leading-relaxed text-ink-2">{t("intro.description")}</p>
         </motion.div>
 
-        {/* MD3 Two-column layout with 20px/32px gap */}
-        <div className="grid md:grid-cols-2 gap-5 md:gap-8">
-          <motion.div
-            initial={{ opacity: 0, x: -30 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.5 }}
-            className="card-md3 p-8"
-          >
-            <div className="bg-primary w-16 h-16 rounded-md-lg flex items-center justify-center mb-6">
-              <Target className="h-8 w-8 text-white" />
-            </div>
-            <h3 className="text-headline-md font-heading font-bold mb-4 text-text-primary">{t("mission.title")}</h3>
-            <p className="text-body-lg text-text-secondary">
-              {t("mission.description")}
-            </p>
-          </motion.div>
-
-          <motion.div
-            initial={{ opacity: 0, x: 30 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.5 }}
-            className="card-md3 p-8"
-          >
-            <div className="bg-accent w-16 h-16 rounded-md-lg flex items-center justify-center mb-6">
-              <Eye className="h-8 w-8 text-white" />
-            </div>
-            <h3 className="text-headline-md font-heading font-bold mb-4 text-text-primary">{t("vision.title")}</h3>
-            <p className="text-body-lg text-text-secondary">
-              {t("vision.description")}
-            </p>
-          </motion.div>
+        <div className="grid gap-6 md:grid-cols-2">
+          {blocks.map((block, index) => {
+            const Icon = block.icon;
+            return (
+              <motion.div
+                key={block.title}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.5, delay: index * 0.1 }}
+              >
+                <Card className="h-full p-8">
+                  <div className="mb-6 flex h-14 w-14 items-center justify-center rounded-lg bg-steel">
+                    <Icon className="h-7 w-7 text-white" />
+                  </div>
+                  <h3 className="text-2xl font-bold text-ink">{block.title}</h3>
+                  <p className="mt-3 leading-relaxed text-ink-2">{block.description}</p>
+                </Card>
+              </motion.div>
+            );
+          })}
         </div>
       </div>
     </section>
