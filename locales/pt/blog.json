@@ -8,13 +8,15 @@
     "subtitle": "Guias simples e com fontes que explicam corte, dobragem, conformação e escolha do metal em linguagem clara — com ligações a fontes fiáveis para quem quiser aprofundar.",
     "readArticle": "Ler artigo",
     "allArticles": "Todos os artigos",
-    "downloadLabel": "Descarregar o guia completo (PDF)",
+    "downloadLabel": "Baixe o guia completo grátis (PDF)",
     "minRead": "min de leitura",
     "ctaTitle": "Tem um projeto em metal?",
     "ctaText": "Envie-nos o desenho, o material, a espessura e a quantidade e estudaremos a melhor forma de o fabricar.",
     "ctaButton": "Pedir orçamento",
     "rightsNotice": "© {year} MSADDI.EST — Todos os direitos reservados. São bem-vindas citações curtas com link para esta página.",
     "copyLabel": "© MSADDI.EST — Fonte:",
-    "copyPdfLabel": "— Guia completo em PDF em:"
+    "copyPdfLabel": "— Guia PDF grátis em:",
+    "pdfBadge": "Guia PDF grátis",
+    "downloadHint": "Guarde e consulte na hora de comprar — sem cadastro."
   }
 }

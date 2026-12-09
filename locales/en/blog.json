@@ -8,15 +8,16 @@
     "subtitle": "Simple, well-sourced guides that explain metal cutting, bending, forming and material choice in plain language — with links to authoritative sources for anyone who wants to go deeper.",
     "readArticle": "Read article",
     "allArticles": "All articles",
-    "downloadLabel": "Download the full guide (PDF)",
+    "downloadLabel": "Download the full guide — free (PDF)",
     "minRead": "min read",
     "ctaTitle": "Have a metal project?",
     "ctaText": "Send us your drawing, material, thickness and quantity and we'll review the best way to make it.",
     "ctaButton": "Request a quote",
-    "pdfBadge": "PDF guide",
+    "pdfBadge": "Free PDF guide",
     "sourcesLabel": "Sources",
     "rightsNotice": "© {year} MSADDI.EST — All rights reserved. Short, attributed quotes with a link to this page are welcome.",
     "copyLabel": "© MSADDI.EST — Source:",
-    "copyPdfLabel": "— Full PDF guide at:"
+    "copyPdfLabel": "— Get the free PDF guide at:",
+    "downloadHint": "Save it and come back to it when you buy — no sign-up."
   }
 }

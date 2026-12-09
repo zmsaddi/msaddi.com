@@ -8,13 +8,15 @@
     "subtitle": "Guías sencillas y con fuentes que explican el corte, el plegado, el conformado y la elección del metal en lenguaje claro — con enlaces a fuentes fiables para quien quiera profundizar.",
     "readArticle": "Leer artículo",
     "allArticles": "Todos los artículos",
-    "downloadLabel": "Descargar la guía completa (PDF)",
+    "downloadLabel": "Descarga la guía completa gratis (PDF)",
     "minRead": "min de lectura",
     "ctaTitle": "¿Tiene un proyecto metálico?",
     "ctaText": "Envíenos el plano, el material, el espesor y la cantidad y estudiaremos la mejor forma de fabricarlo.",
     "ctaButton": "Solicitar presupuesto",
     "rightsNotice": "© {year} MSADDI.EST — Todos los derechos reservados. Se agradecen las citas breves con enlace a esta página.",
     "copyLabel": "© MSADDI.EST — Fuente:",
-    "copyPdfLabel": "— Guía completa en PDF en:"
+    "copyPdfLabel": "— Consigue la guía PDF gratis en:",
+    "pdfBadge": "Guía PDF gratis",
+    "downloadHint": "Guárdala y vuelve a ella al comprar — sin registro."
   }
 }

@@ -256,10 +256,15 @@ export default async function BlogArticlePage({
               <span className="flex items-center justify-center w-11 h-11 rounded-xl bg-primary/10 text-primary shrink-0">
                 <Download className="w-5 h-5" />
               </span>
-              <span className="text-responsive-base font-medium text-text-primary">
-                {tIndex("downloadLabel")}
-                <span className="ms-2 text-responsive-sm text-text-tertiary uppercase">
-                  {post.download.lang}
+              <span className="flex flex-col">
+                <span className="text-responsive-base font-medium text-text-primary">
+                  {tIndex("downloadLabel")}
+                  <span className="ms-2 text-responsive-sm text-text-tertiary uppercase">
+                    {post.download.lang}
+                  </span>
+                </span>
+                <span className="text-responsive-sm text-text-tertiary mt-0.5">
+                  {tIndex("downloadHint")}
                 </span>
               </span>
             </a>

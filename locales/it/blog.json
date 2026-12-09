@@ -8,13 +8,15 @@
     "subtitle": "Guide semplici e documentate che spiegano taglio, piegatura, formatura e scelta del metallo in linguaggio chiaro — con link a fonti affidabili per chi vuole approfondire.",
     "readArticle": "Leggi l'articolo",
     "allArticles": "Tutti gli articoli",
-    "downloadLabel": "Scarica la guida completa (PDF)",
+    "downloadLabel": "Scarica la guida completa gratis (PDF)",
     "minRead": "min di lettura",
     "ctaTitle": "Hai un progetto in metallo?",
     "ctaText": "Inviaci disegno, materiale, spessore e quantità e valuteremo il modo migliore per realizzarlo.",
     "ctaButton": "Richiedi un preventivo",
     "rightsNotice": "© {year} MSADDI.EST — Tutti i diritti riservati. Sono benvenute brevi citazioni con link a questa pagina.",
     "copyLabel": "© MSADDI.EST — Fonte:",
-    "copyPdfLabel": "— Guida PDF completa su:"
+    "copyPdfLabel": "— Guida PDF gratis su:",
+    "pdfBadge": "Guida PDF gratis",
+    "downloadHint": "Salvala e riprendila al momento dell’acquisto — senza registrazione."
   }
 }

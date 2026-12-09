@@ -8,13 +8,15 @@
     "subtitle": "Eenvoudige, goed onderbouwde gidsen die snijden, buigen, vormen en materiaalkeuze in gewone taal uitleggen — met links naar betrouwbare bronnen voor wie dieper wil gaan.",
     "readArticle": "Artikel lezen",
     "allArticles": "Alle artikelen",
-    "downloadLabel": "Download de volledige gids (PDF)",
+    "downloadLabel": "Download de volledige gids gratis (PDF)",
     "minRead": "min lezen",
     "ctaTitle": "Heeft u een metaalproject?",
     "ctaText": "Stuur ons de tekening, het materiaal, de dikte en het aantal, en wij bekijken de beste manier om het te maken.",
     "ctaButton": "Offerte aanvragen",
     "rightsNotice": "© {year} MSADDI.EST — Alle rechten voorbehouden. Korte citaten met een link naar deze pagina zijn welkom.",
     "copyLabel": "© MSADDI.EST — Bron:",
-    "copyPdfLabel": "— Volledige PDF-gids op:"
+    "copyPdfLabel": "— Gratis PDF-gids op:",
+    "pdfBadge": "Gratis PDF-gids",
+    "downloadHint": "Bewaar het en raadpleeg het bij aankoop — geen aanmelding."
   }
 }

@@ -8,13 +8,15 @@
     "subtitle": "Einfache, belegte Ratgeber, die Schneiden, Biegen, Umformen und Materialwahl in klarer Sprache erklären — mit Links zu verlässlichen Quellen für alle, die tiefer einsteigen wollen.",
     "readArticle": "Artikel lesen",
     "allArticles": "Alle Artikel",
-    "downloadLabel": "Vollständigen Ratgeber herunterladen (PDF)",
+    "downloadLabel": "Vollständigen Leitfaden gratis herunterladen (PDF)",
     "minRead": "Min. Lesezeit",
     "ctaTitle": "Haben Sie ein Metallprojekt?",
     "ctaText": "Senden Sie uns Zeichnung, Material, Dicke und Menge, und wir prüfen den besten Weg der Fertigung.",
     "ctaButton": "Angebot anfordern",
     "rightsNotice": "© {year} MSADDI.EST — Alle Rechte vorbehalten. Kurze Zitate mit Link zu dieser Seite sind willkommen.",
     "copyLabel": "© MSADDI.EST — Quelle:",
-    "copyPdfLabel": "— Vollständiger PDF-Leitfaden unter:"
+    "copyPdfLabel": "— Gratis PDF-Leitfaden unter:",
+    "pdfBadge": "Gratis PDF-Leitfaden",
+    "downloadHint": "Speichern und beim Kauf wieder nutzen – ohne Anmeldung."
   }
 }

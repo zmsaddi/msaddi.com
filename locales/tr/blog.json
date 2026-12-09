@@ -8,15 +8,16 @@
     "subtitle": "Metal kesme, bükme, şekillendirme ve malzeme seçimini sade bir dille anlatan, kaynaklı rehberler — derinleşmek isteyenler için güvenilir kaynak bağlantılarıyla.",
     "readArticle": "Makaleyi oku",
     "allArticles": "Tüm makaleler",
-    "downloadLabel": "Tam rehberi indir (PDF)",
+    "downloadLabel": "Tam kılavuzu ücretsiz indir (PDF)",
     "minRead": "dk okuma",
     "ctaTitle": "Metal projeniz mi var?",
     "ctaText": "Çizim, malzeme, kalınlık ve adedi gönderin, en iyi üretim yolunu değerlendirelim.",
     "ctaButton": "Teklif iste",
-    "pdfBadge": "PDF rehber",
+    "pdfBadge": "Ücretsiz PDF kılavuz",
     "sourcesLabel": "Kaynaklar",
     "rightsNotice": "© {year} MSADDI.EST — Tüm hakları saklıdır. Bu sayfaya bağlantı verilen kısa alıntılar memnuniyetle karşılanır.",
     "copyLabel": "© MSADDI.EST — Kaynak:",
-    "copyPdfLabel": "— Tam PDF kılavuzu:"
+    "copyPdfLabel": "— Ücretsiz PDF kılavuzu:",
+    "downloadHint": "Kaydedin, alırken tekrar bakın — kayıt yok."
   }
 }
