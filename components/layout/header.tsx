@@ -6,6 +6,7 @@ import { usePathname } from "next/navigation";
 import Link from "next/link";
 import Image from "next/image";
 import { LanguageSwitcher } from "@/components/ui/language-switcher";
+import { buttonClassName } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
 export function Header() {
@@ -29,7 +30,6 @@ export function Header() {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 50);
     };
-
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
@@ -58,63 +58,46 @@ export function Header() {
   return (
     <header
       className={cn(
-        "fixed top-0 left-0 right-0 z-50 transition-all duration-300",
-        "bg-surface-white border-b border-outline",
-        // ⚡ MOBILE-OPTIMIZED: Smaller header on mobile devices
-        // Mobile: 56px normal, 52px scrolled
-        // Tablet: 64px normal, 60px scrolled
-        // Desktop: 88px normal, 76px scrolled
+        "fixed left-0 right-0 top-0 z-50 border-b transition-all duration-300",
+        "backdrop-blur-md supports-[backdrop-filter]:bg-canvas/70",
         isScrolled
-          ? "h-[52px] sm:h-[60px] lg:h-[76px] shadow-elevation-2"
-          : "h-[56px] sm:h-[64px] lg:h-[88px] shadow-elevation-1"
+          ? "h-[52px] border-line bg-card/90 shadow-[0_1px_0_rgba(22,25,29,0.04),0_8px_24px_-16px_rgba(22,25,29,0.3)] sm:h-[60px] lg:h-[76px]"
+          : "h-[56px] border-line/70 bg-canvas/80 sm:h-[64px] lg:h-[88px]",
       )}
     >
-      <nav className="h-full container-custom flex items-center justify-between">
-        {/* Logo Container with Safe Area */}
+      <nav className="container-custom flex h-full items-center justify-between">
+        {/* Logo */}
         <Link
-          className={cn(
-            "flex items-center",
-            // Ensure proper spacing from edges
-            isRTL ? "ml-4 lg:ml-6" : "mr-4 lg:mr-6"
-          )}
+          className={cn("flex items-center", isRTL ? "ml-4 lg:ml-6" : "mr-4 lg:mr-6")}
           href={`/${locale}`}
         >
-          <div className={cn(
-            "relative flex items-center justify-center",
-            // Safe area padding: Desktop 20px, Mobile 16px
-            "py-4 lg:py-5"
-          )}>
-            {/* ⚡ MOBILE-OPTIMIZED: Smaller logo on mobile devices */}
+          <div className="relative flex items-center justify-center py-4 lg:py-5">
             <Image
               src="/logo.png"
               alt={tCommon("companyLogo")}
               width={260}
-              height={94}  // Maintaining aspect ratio: 260/94 = 2.77
+              height={94}
               className={cn(
                 "object-contain transition-all duration-300",
-                // ⚡ Mobile: 110px normal, 100px scrolled (smaller)
-                // Tablet: 140px normal, 130px scrolled
-                // Desktop: 260px normal, 220px scrolled
                 isScrolled
-                  ? "w-[100px] h-[36px] sm:w-[130px] sm:h-[47px] lg:w-[220px] lg:h-[79px]"
-                  : "w-[110px] h-[40px] sm:w-[140px] sm:h-[51px] lg:w-[260px] lg:h-[94px]"
+                  ? "h-[36px] w-[100px] sm:h-[47px] sm:w-[130px] lg:h-[79px] lg:w-[220px]"
+                  : "h-[40px] w-[110px] sm:h-[51px] sm:w-[140px] lg:h-[94px] lg:w-[260px]",
               )}
             />
           </div>
         </Link>
 
         {/* Desktop Navigation */}
-        <div className="hidden lg:flex items-center gap-6">
+        <div className="hidden items-center gap-6 lg:flex">
           <ul className="flex items-center gap-1">
             {navItems.map((item) => (
               <li key={item.href}>
                 <Link
                   className={cn(
-                    "px-5 py-2.5 rounded-xl text-sm font-medium",
-                    "transition-all duration-200",
+                    "rounded px-4 py-2.5 text-sm font-medium transition-colors duration-200",
                     pathname === item.href
-                      ? "bg-primary text-white shadow-elevation-2"
-                      : "text-text-primary hover:bg-primary/10 hover:text-primary"
+                      ? "font-bold text-steel"
+                      : "text-ink-2 hover:text-ink",
                   )}
                   href={item.href}
                   aria-current={pathname === item.href ? "page" : undefined}
@@ -127,15 +110,18 @@ export function Header() {
 
           <div className="flex items-center gap-3">
             <LanguageSwitcher />
+            <Link href={`/${locale}#estimate`} className={buttonClassName("primary", "md")}>
+              {t("estimate")}
+            </Link>
           </div>
         </div>
 
-        {/* ⚡ MOBILE-OPTIMIZED: Larger touch targets and inline SVG icons for instant loading */}
+        {/* Mobile menu toggle */}
         <button
+          type="button"
           className={cn(
-            "lg:hidden p-3 rounded-lg min-h-[44px] min-w-[44px]",
-            "hover:bg-surface transition-colors",
-            "flex items-center justify-center"
+            "flex min-h-[44px] min-w-[44px] items-center justify-center rounded-lg p-3 lg:hidden",
+            "text-ink transition-colors hover:bg-steel-soft",
           )}
           onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
           aria-label={tCommon("toggleMenu")}
@@ -143,57 +129,32 @@ export function Header() {
           aria-controls="mobile-menu"
         >
           {isMobileMenuOpen ? (
-            // X (Close) Icon - Inline SVG
-            <svg
-              className="h-6 w-6 text-text-primary"
-              fill="none"
-              stroke="currentColor"
-              viewBox="0 0 24 24"
-              xmlns="http://www.w3.org/2000/svg"
-            >
-              <path
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                strokeWidth={2}
-                d="M6 18L18 6M6 6l12 12"
-              />
+            <svg className="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
             </svg>
           ) : (
-            // Menu (Hamburger) Icon - Inline SVG
-            <svg
-              className="h-6 w-6 text-text-primary"
-              fill="none"
-              stroke="currentColor"
-              viewBox="0 0 24 24"
-              xmlns="http://www.w3.org/2000/svg"
-            >
-              <path
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                strokeWidth={2}
-                d="M4 6h16M4 12h16M4 18h16"
-              />
+            <svg className="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />
             </svg>
           )}
         </button>
       </nav>
 
-      {/* ⚡ MOBILE-OPTIMIZED: Faster animations and better touch targets */}
+      {/* Mobile menu panel */}
       <div
         id="mobile-menu"
         className={cn(
-          "lg:hidden fixed left-0 right-0 bg-surface-white border-t border-outline",
-          "transition-all duration-200 shadow-elevation-3",
+          "fixed left-0 right-0 border-t border-line bg-card lg:hidden",
+          "shadow-[0_16px_40px_-16px_rgba(22,25,29,0.3)] transition-all duration-200",
           isMobileMenuOpen
             ? cn(
-                // Updated for new header heights: 52px/60px scrolled, 56px/64px normal
                 isScrolled ? "top-[52px] sm:top-[60px]" : "top-[56px] sm:top-[64px]",
-                "opacity-100 visible"
+                "visible opacity-100",
               )
             : cn(
                 isScrolled ? "top-[44px] sm:top-[52px]" : "top-[48px] sm:top-[56px]",
-                "opacity-0 invisible"
-              )
+                "invisible opacity-0",
+              ),
         )}
       >
         <div className="px-4 py-4 sm:px-6">
@@ -202,13 +163,10 @@ export function Header() {
               <li key={item.href}>
                 <Link
                   className={cn(
-                    // ⚡ Larger touch targets: min 56px height
-                    "block px-4 py-4 rounded-lg text-base font-medium",
-                    "transition-all duration-200 min-h-[56px]",
-                    "flex items-center",
+                    "flex min-h-[56px] items-center rounded-lg px-4 py-4 text-base font-medium transition-colors duration-200",
                     pathname === item.href
-                      ? "bg-primary text-white shadow-elevation-1"
-                      : "text-text-primary hover:bg-primary/10 hover:text-primary"
+                      ? "bg-steel-soft font-bold text-steel"
+                      : "text-ink-2 hover:bg-steel-soft hover:text-ink",
                   )}
                   href={item.href}
                   aria-current={pathname === item.href ? "page" : undefined}
@@ -220,7 +178,15 @@ export function Header() {
             ))}
           </ul>
 
-          <div className="mt-4 pt-4 border-t border-divider">
+          <Link
+            href={`/${locale}#estimate`}
+            className={buttonClassName("primary", "lg", "mt-4 w-full")}
+            onClick={() => setIsMobileMenuOpen(false)}
+          >
+            {t("estimate")}
+          </Link>
+
+          <div className="mt-4 border-t border-line pt-4">
             <LanguageSwitcher />
           </div>
         </div>

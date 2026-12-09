@@ -13,7 +13,6 @@ export function Footer() {
   const tHours = useTranslations("contact.hours");
   const locale = useLocale();
   const currentYear = new Date().getFullYear();
-  const _isRTL = locale === "ar";
 
   const quickLinks = [
     { href: `/${locale}`, label: tNav("home") },
@@ -23,36 +22,32 @@ export function Footer() {
   ];
 
   return (
-    <footer className="bg-surface-footer border-t border-divider">
-      <div className="container-custom py-16 lg:py-20">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12">
+    <footer className="border-t border-line bg-canvas-2">
+      <div className="mx-auto w-full max-w-[1400px] px-4 py-16 sm:px-6 md:px-8 lg:px-12 lg:py-20">
+        <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4 lg:gap-12">
           {/* Company Info */}
           <div className="space-y-5">
-            <Link href={`/${locale}`} className="inline-block hover:opacity-90 transition-opacity">
+            <Link href={`/${locale}`} className="inline-block transition-opacity hover:opacity-80">
               <Image
                 src="/logo.png"
                 alt={tCommon("companyLogo")}
                 width={160}
                 height={58}
-                className="w-[160px] h-[58px] object-contain"
+                className="h-[58px] w-[160px] object-contain"
               />
             </Link>
-            <p className="text-base text-text-secondary leading-relaxed">
-              {t("companyDescription")}
-            </p>
+            <p className="leading-relaxed text-ink-2">{t("companyDescription")}</p>
           </div>
 
           {/* Quick Links */}
           <div>
-            <h3 className="font-semibold text-lg mb-6 text-text-primary">
-              {t("quickLinks")}
-            </h3>
+            <h3 className="mb-6 text-lg font-bold text-ink">{t("quickLinks")}</h3>
             <ul className="space-y-3">
               {quickLinks.map((link) => (
                 <li key={link.href}>
                   <Link
                     href={link.href}
-                    className="text-base text-text-secondary hover:text-primary transition-colors duration-200 block py-1"
+                    className="block py-1 text-ink-2 transition-colors duration-200 hover:text-steel"
                   >
                     {link.label}
                   </Link>
@@ -63,76 +58,74 @@ export function Footer() {
 
           {/* Contact Info */}
           <div>
-            <h3 className="font-semibold text-lg mb-6 text-text-primary">
-              {t("contactInfo")}
-            </h3>
+            <h3 className="mb-6 text-lg font-bold text-ink">{t("contactInfo")}</h3>
             <ul className="space-y-4">
               <li className="flex items-center gap-3">
-                <Mail className="h-5 w-5 text-primary flex-shrink-0" />
+                <Mail className="h-5 w-5 flex-shrink-0 text-steel" />
                 <a
                   href={`mailto:${tContact("items.email.value")}`}
-                  className="text-base text-text-secondary hover:text-primary transition-colors duration-200"
+                  className="text-ink-2 transition-colors duration-200 hover:text-steel"
                   dir="ltr"
                 >
                   {tContact("items.email.value")}
                 </a>
               </li>
               <li className="flex items-center gap-3">
-                <Phone className="h-5 w-5 text-primary flex-shrink-0" />
+                <Phone className="h-5 w-5 flex-shrink-0 text-steel" />
                 <a
-                  href={`tel:${tContact("items.phone.value").replace(/\s/g, '')}`}
-                  className="text-base text-text-secondary hover:text-primary transition-colors duration-200 latin-numerals"
+                  href={`tel:${tContact("items.phone.value").replace(/\s/g, "")}`}
+                  className="num text-ink-2 transition-colors duration-200 hover:text-steel"
                   dir="ltr"
                 >
                   {tContact("items.phone.value")}
                 </a>
               </li>
               <li className="flex items-start gap-3">
-                <MapPin className="h-5 w-5 text-primary mt-0.5 flex-shrink-0" />
-                <span className="text-base text-text-secondary">{t("location")}</span>
+                <MapPin className="mt-0.5 h-5 w-5 flex-shrink-0 text-steel" />
+                <span className="text-ink-2">{t("location")}</span>
               </li>
             </ul>
           </div>
 
-          {/* Business Hours - Fully Translated */}
+          {/* Business Hours */}
           <div>
-            <h3 className="font-semibold text-lg mb-6 text-text-primary">
-              {t("businessHours")}
-            </h3>
+            <h3 className="mb-6 text-lg font-bold text-ink">{t("businessHours")}</h3>
             <ul className="space-y-3">
               <li className="flex items-center gap-3">
-                <Clock className="h-5 w-5 text-primary flex-shrink-0" />
-                <span className="text-base text-text-secondary">
+                <Clock className="h-5 w-5 flex-shrink-0 text-steel" />
+                <span className="text-ink-2">
                   {tHours("days.weekdays")}:
-                  <span className="latin-numerals font-medium text-text-primary" dir="ltr"> {tHours("times.weekdays")}</span>
+                  <span className="num font-medium text-ink" dir="ltr"> {tHours("times.weekdays")}</span>
                 </span>
               </li>
               <li className="flex items-center gap-3">
-                <Clock className="h-5 w-5 text-primary flex-shrink-0" />
-                <span className="text-base text-text-secondary">
-                  {tHours("days.weekend")}: <span className="text-text-primary font-medium">{tHours("times.weekend")}</span>
+                <Clock className="h-5 w-5 flex-shrink-0 text-steel" />
+                <span className="text-ink-2">
+                  {tHours("days.weekend")}: <span className="font-medium text-ink">{tHours("times.weekend")}</span>
                 </span>
               </li>
             </ul>
           </div>
         </div>
 
-        {/* Bottom Bar */}
-        <div className="mt-12 pt-6 border-t border-divider">
-          <div className="flex flex-col md:flex-row justify-between items-center gap-4">
-            <p className="text-sm text-text-secondary">
-              © <span className="latin-numerals" dir="ltr">{currentYear}</span> {t("companyName")} – {t("allRightsReserved")}
+        {/* Bottom Bar — copyright + developer (owner's required line) */}
+        <div className="mt-12 border-t border-line pt-6">
+          <div className="flex flex-col items-center justify-between gap-4 md:flex-row">
+            <p className="text-sm text-ink-2">
+              © <span className="num" dir="ltr">{currentYear}</span> {t("copyright")}
+              <span className="px-2 text-ink-3" aria-hidden="true">·</span>
+              {t("developer")}
             </p>
             <div className="flex gap-6">
               <Link
                 href={`/${locale}/privacy`}
-                className="text-sm text-text-secondary hover:text-primary transition-colors duration-200"
+                className="text-sm text-ink-2 transition-colors duration-200 hover:text-steel"
               >
                 {t("privacyPolicy")}
               </Link>
               <Link
                 href={`/${locale}/terms`}
-                className="text-sm text-text-secondary hover:text-primary transition-colors duration-200"
+                className="text-sm text-ink-2 transition-colors duration-200 hover:text-steel"
               >
                 {t("termsOfService")}
               </Link>

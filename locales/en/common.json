@@ -6,6 +6,7 @@
     "blog": "Articles",
     "contact": "Contact",
     "requestQuote": "Request Quote",
+    "estimate": "Estimate your price",
     "darkMode": "Dark Mode",
     "lightMode": "Light Mode",
     "language": "Language"
@@ -21,6 +22,8 @@
     "closed": "Closed",
     "followUs": "Follow Us",
     "allRightsReserved": "All rights reserved",
+    "copyright": "MSADDI.EST — All rights reserved",
+    "developer": "Design & development by Imprexus.es",
     "privacyPolicy": "Privacy Policy",
     "termsOfService": "Terms of Service",
     "email": "Email",
