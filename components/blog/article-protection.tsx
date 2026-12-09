@@ -16,7 +16,14 @@ import { useEffect } from "react";
  * AI search crawlers are intentionally unaffected — this runs only in the
  * browser and never changes the server-rendered HTML that search engines read.
  */
-export default function ArticleProtection({ copyLabel }: { copyLabel: string }) {
+export default function ArticleProtection({
+  copyLabel,
+  pdfLabel,
+}: {
+  copyLabel: string;
+  /** When set (article has a downloadable guide), copied text also points to the on-page #download anchor, so the reader lands on the article to get the PDF. */
+  pdfLabel?: string;
+}) {
   useEffect(() => {
     const root = document.querySelector<HTMLElement>(".article-body");
     if (!root) return;
@@ -29,7 +36,9 @@ export default function ArticleProtection({ copyLabel }: { copyLabel: string }) 
       if (!el || !root.contains(el)) return;
       const text = sel.toString();
       if (!text.trim()) return;
-      const attribution = `\n\n— ${copyLabel} ${window.location.href}`;
+      const pageUrl = window.location.origin + window.location.pathname;
+      let attribution = `\n\n— ${copyLabel} ${pageUrl}`;
+      if (pdfLabel) attribution += `\n${pdfLabel} ${pageUrl}#download`;
       e.clipboardData?.setData("text/plain", text + attribution);
       e.preventDefault();
     };
@@ -46,7 +55,7 @@ export default function ArticleProtection({ copyLabel }: { copyLabel: string }) 
       root.removeEventListener("contextmenu", blockImage);
       root.removeEventListener("dragstart", blockImage);
     };
-  }, [copyLabel]);
+  }, [copyLabel, pdfLabel]);
 
   return null;
 }

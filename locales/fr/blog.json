@@ -14,6 +14,7 @@
     "ctaText": "Envoyez-nous le plan, la matière, l'épaisseur et la quantité, et nous étudierons la meilleure façon de le réaliser.",
     "ctaButton": "Demander un devis",
     "rightsNotice": "© {year} MSADDI.EST — Tous droits réservés. Les courtes citations avec un lien vers cette page sont les bienvenues.",
-    "copyLabel": "© MSADDI.EST — Source :"
+    "copyLabel": "© MSADDI.EST — Source :",
+    "copyPdfLabel": "— Guide PDF complet sur:"
   }
 }

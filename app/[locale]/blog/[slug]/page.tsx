@@ -188,7 +188,10 @@ export default async function BlogArticlePage({
             />
           </div>
 
-          <ArticleProtection copyLabel={tIndex("copyLabel")} />
+          <ArticleProtection
+            copyLabel={tIndex("copyLabel")}
+            pdfLabel={post.download ? tIndex("copyPdfLabel") : undefined}
+          />
           <div className="article-body prose prose-slate lg:prose-lg max-w-none dark:prose-invert prose-headings:font-heading prose-a:text-primary prose-th:text-start">
             <ReactMarkdown
               remarkPlugins={[remarkGfm]}

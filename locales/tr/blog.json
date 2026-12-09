@@ -16,6 +16,7 @@
     "pdfBadge": "PDF rehber",
     "sourcesLabel": "Kaynaklar",
     "rightsNotice": "© {year} MSADDI.EST — Tüm hakları saklıdır. Bu sayfaya bağlantı verilen kısa alıntılar memnuniyetle karşılanır.",
-    "copyLabel": "© MSADDI.EST — Kaynak:"
+    "copyLabel": "© MSADDI.EST — Kaynak:",
+    "copyPdfLabel": "— Tam PDF kılavuzu:"
   }
 }

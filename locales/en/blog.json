@@ -16,6 +16,7 @@
     "pdfBadge": "PDF guide",
     "sourcesLabel": "Sources",
     "rightsNotice": "© {year} MSADDI.EST — All rights reserved. Short, attributed quotes with a link to this page are welcome.",
-    "copyLabel": "© MSADDI.EST — Source:"
+    "copyLabel": "© MSADDI.EST — Source:",
+    "copyPdfLabel": "— Full PDF guide at:"
   }
 }

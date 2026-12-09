@@ -14,6 +14,7 @@
     "ctaText": "Envíenos el plano, el material, el espesor y la cantidad y estudiaremos la mejor forma de fabricarlo.",
     "ctaButton": "Solicitar presupuesto",
     "rightsNotice": "© {year} MSADDI.EST — Todos los derechos reservados. Se agradecen las citas breves con enlace a esta página.",
-    "copyLabel": "© MSADDI.EST — Fuente:"
+    "copyLabel": "© MSADDI.EST — Fuente:",
+    "copyPdfLabel": "— Guía completa en PDF en:"
   }
 }
