@@ -202,12 +202,12 @@ export default async function BlogArticlePage({
                 footnoteLabelProperties: {},
               }}
               components={{
-                table: ({ node, ...props }) => (
+                table: ({ node: _node, ...props }) => (
                   <div className="overflow-x-auto">
                     <table {...props} />
                   </div>
                 ),
-                img: ({ node, src, alt, ...props }) => {
+                img: ({ node: _node, src, alt, ...props }) => {
                   const href = typeof src === "string" ? src : undefined;
                   return (
                     <a
@@ -221,7 +221,7 @@ export default async function BlogArticlePage({
                     </a>
                   );
                 },
-                a: ({ node, href, children, ...props }) => {
+                a: ({ node: _node, href, children, ...props }) => {
                   const isExternal =
                     typeof href === "string" &&
                     /^https?:\/\//.test(href) &&
