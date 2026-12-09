@@ -13,10 +13,14 @@
       "subtitle": "Précision jusqu'à ±0.1mm",
       "description": "Découpe laser de pointe pour acier jusqu'à 40mm, aluminium 20mm, cuivre et laiton 12mm. Surface de travail maximale 6000×2500mm.",
       "features": {
-        "precision": "Précision ±0.1mm",
-        "thickness": "Jusqu'à 40mm acier",
-        "size": "6000×2500mm max",
-        "materials": "Acier, aluminium, cuivre"
+        "workSize": "Grand format : découpe laser 6000×2500mm",
+        "materials": "Matériaux : acier inoxydable, acier au carbone, aluminium, cuivre, laiton",
+        "thickness": {
+          "title": "Épaisseur de coupe maximale :",
+          "steel": "40mm - acier inoxydable et acier au carbone",
+          "aluminum": "20mm - tôles d'aluminium",
+          "copper": "12mm - cuivre et laiton"
+        }
       }
     },
     "bending": {

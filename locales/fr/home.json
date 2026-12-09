@@ -14,22 +14,10 @@
     "subtitle": "Leader de la découpe laser et du pliage CNC en Syrie et au Moyen-Orient",
     "description": "MSADDI.EST est votre partenaire de confiance pour la découpe laser de précision, le pliage CNC et la fabrication métallique sur mesure. Avec plus de 60 ans d'expertise, nous servons des clients en Syrie, Turquie, et dans toute l'Europe avec des solutions métalliques de haute qualité.",
     "features": {
-      "experience": {
-        "title": "60+ Ans d'Expérience",
-        "description": "Expertise établie dans la fabrication de précision"
-      },
-      "technology": {
-        "title": "Technologie Avancée",
-        "description": "Équipement de découpe laser et CNC de pointe"
-      },
-      "quality": {
-        "title": "Qualité Certifiée",
-        "description": "Normes ISO et contrôle qualité rigoureux"
-      },
-      "support": {
-        "title": "Support Expert",
-        "description": "Équipe technique professionnelle dédiée"
-      }
+      "quality": "Fabrication métallique de qualité premium",
+      "technology": "Technologie de découpe laser 40mm",
+      "team": "Experts en fabrication métallique",
+      "delivery": "Délais courts et livraison rapide"
     }
   },
   "services": {
