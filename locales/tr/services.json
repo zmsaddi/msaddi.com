@@ -97,5 +97,44 @@
     "title": "Özel Bir Çözüme mi İhtiyacınız Var?",
     "subtitle": "Proje gereksinimlerinizi görüşmek için uzmanlarımızla iletişime geçin",
     "button": "Teklif İste"
+  },
+  "capabilities": {
+    "title": "Üretim Kapasiteleri",
+    "subtitle": "Maksimum lazer kesim kalınlığı ve temel makine özellikleri. Değerler bilgilendirme amaçlıdır; malzeme türüne ve durumuna göre değişir.",
+    "materialHeader": "Malzeme",
+    "thicknessHeader": "Maks. lazer kesim kalınlığı",
+    "materials": [
+      {
+        "name": "Paslanmaz çelik",
+        "max": "40 mm'ye kadar"
+      },
+      {
+        "name": "Siyah (karbon) çelik",
+        "max": "40 mm'ye kadar"
+      },
+      {
+        "name": "Alüminyum",
+        "max": "20 mm'ye kadar"
+      },
+      {
+        "name": "Bakır / pirinç",
+        "max": "12 mm'ye kadar"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Kesim alanı",
+        "value": "6000 × 2500 mm"
+      },
+      {
+        "label": "CNC bükme gücü",
+        "value": "135 T / 3200 mm"
+      },
+      {
+        "label": "Kesim hassasiyeti",
+        "value": "±0.1 mm"
+      }
+    ],
+    "note": "Projeniz için uygunluğu ve doğru kalınlığı teyit etmek üzere çiziminizi veya ölçülerinizi gönderin."
   }
 }

@@ -150,9 +150,19 @@ const nextConfig = {
   },
   // ⚡ AUTO-DETECT: Redirects handled by middleware based on browser language
   // next-intl middleware will automatically redirect '/' to the user's preferred locale
-  // Falls back to 'en' if browser language is not supported
+  // Falls back to 'ar' if browser language is not supported
   async redirects() {
     return [];
+  },
+  // Serve the sitemap at the conventional /sitemap.xml path (crawlers and audit
+  // tools look here first). It rewrites to the existing sitemap-index route,
+  // which points to the nine per-language sitemaps. /robots.txt is already
+  // served statically from /public.
+  async rewrites() {
+    return [
+      { source: '/sitemap.xml', destination: '/api/sitemap-index' },
+      { source: '/sitemap-index.xml', destination: '/api/sitemap-index' },
+    ];
   },
 };
 

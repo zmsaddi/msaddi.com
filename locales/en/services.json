@@ -97,5 +97,44 @@
     "title": "Need Custom Metal Fabrication in Syria?",
     "subtitle": "Get professional laser cutting and sheet metal fabrication quotes from MSADDI.EST",
     "button": "Get Free Quote"
+  },
+  "capabilities": {
+    "title": "Manufacturing Capabilities",
+    "subtitle": "Maximum laser cutting thickness and key machine specs. Values are indicative and vary with the material type and condition.",
+    "materialHeader": "Material",
+    "thicknessHeader": "Max laser cutting thickness",
+    "materials": [
+      {
+        "name": "Stainless steel",
+        "max": "up to 40 mm"
+      },
+      {
+        "name": "Mild (carbon) steel",
+        "max": "up to 40 mm"
+      },
+      {
+        "name": "Aluminum",
+        "max": "up to 20 mm"
+      },
+      {
+        "name": "Copper / brass",
+        "max": "up to 12 mm"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Cutting area",
+        "value": "6000 × 2500 mm"
+      },
+      {
+        "label": "CNC bending force",
+        "value": "135 T / 3200 mm"
+      },
+      {
+        "label": "Cutting precision",
+        "value": "±0.1 mm"
+      }
+    ],
+    "note": "Send us your drawing or dimensions to confirm feasibility and the right thickness for your project."
   }
 }

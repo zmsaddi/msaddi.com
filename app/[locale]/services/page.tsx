@@ -2,6 +2,7 @@ import dynamic from "next/dynamic";
 import { unstable_setRequestLocale } from "next-intl/server";
 import { ServiceHero } from "@/components/sections/services/service-hero";
 import { ServiceGrid } from "@/components/sections/services/service-grid";
+import { CapabilitiesTable } from "@/components/sections/services/capabilities-table";
 import { StructuredData } from "@/components/seo/structured-data";
 import { generatePageMetadata } from "@/components/seo/seo-meta";
 
@@ -35,6 +36,7 @@ export default function ServicesPage({ params }: ServicesPageProps) {
       <StructuredData page="services" locale={params.locale} />
       <ServiceHero />
       <ServiceGrid />
+      <CapabilitiesTable />
       <IndustriesSection />
       <ServiceCTA />
     </>
