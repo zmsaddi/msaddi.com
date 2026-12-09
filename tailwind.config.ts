@@ -15,7 +15,7 @@ const config: Config = {
         //    Task 9 once every page had migrated.
         ink: "#16191D",       // primary text (charcoal)
         "ink-2": "#565D65",   // secondary text
-        "ink-3": "#969DA5",   // muted text
+        "ink-3": "#676E77",   // muted text — WCAG AA (4.7:1 on canvas, 5.2:1 on card)
         line: "#E3E6EA",      // hairline borders
         "line-2": "#D3D8DE",  // stronger borders
         card: "#FFFFFF",      // card surface
