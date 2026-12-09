@@ -5,26 +5,6 @@
   },
   "form": {
     "title": "Demande de Devis",
-    "name": {
-      "label": "Nom",
-      "placeholder": "Votre nom"
-    },
-    "email": {
-      "label": "Email",
-      "placeholder": "votre@email.com"
-    },
-    "phone": {
-      "label": "Téléphone",
-      "placeholder": "+33..."
-    },
-    "subject": {
-      "label": "Sujet",
-      "placeholder": "Objet de votre demande"
-    },
-    "message": {
-      "label": "Message",
-      "placeholder": "Décrivez votre projet..."
-    },
     "submit": "Envoyer",
     "attachment": {
       "label": "Pièce jointe (facultatif)",
