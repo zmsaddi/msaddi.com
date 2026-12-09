@@ -166,6 +166,15 @@ export default async function BlogArticlePage({
               <Clock className="w-4 h-4" />
               {article.readTime} {tIndex("minRead")}
             </span>
+            {post.download && (
+              <a
+                href="#download"
+                className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary/10 text-primary font-medium hover:bg-primary/15 transition-colors"
+              >
+                <Download className="w-4 h-4" />
+                {tIndex("pdfBadge")}
+              </a>
+            )}
           </div>
 
           <div className="relative w-full aspect-[16/9] rounded-2xl overflow-hidden mb-10">
@@ -183,12 +192,30 @@ export default async function BlogArticlePage({
           <div className="article-body prose prose-slate lg:prose-lg max-w-none dark:prose-invert prose-headings:font-heading prose-a:text-primary prose-th:text-start">
             <ReactMarkdown
               remarkPlugins={[remarkGfm]}
+              remarkRehypeOptions={{
+                footnoteLabel: tIndex("sourcesLabel"),
+                footnoteLabelProperties: {},
+              }}
               components={{
                 table: ({ node, ...props }) => (
                   <div className="overflow-x-auto">
                     <table {...props} />
                   </div>
                 ),
+                img: ({ node, src, alt, ...props }) => {
+                  const href = typeof src === "string" ? src : undefined;
+                  return (
+                    <a
+                      className="diagram-link"
+                      href={href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img src={href} alt={alt ?? ""} loading="lazy" {...props} />
+                    </a>
+                  );
+                },
                 a: ({ node, href, children, ...props }) => {
                   const isExternal =
                     typeof href === "string" &&
@@ -218,9 +245,10 @@ export default async function BlogArticlePage({
 
           {post.download && (
             <a
+              id="download"
               href={post.download.file}
               download
-              className="mt-10 flex items-center gap-3 p-5 rounded-2xl bg-surface border border-outline hover:border-primary/40 hover:shadow-elevation-2 transition-all"
+              className="scroll-mt-28 mt-10 flex items-center gap-3 p-5 rounded-2xl bg-primary/5 border-2 border-primary/30 hover:border-primary hover:shadow-elevation-2 transition-all"
             >
               <span className="flex items-center justify-center w-11 h-11 rounded-xl bg-primary/10 text-primary shrink-0">
                 <Download className="w-5 h-5" />

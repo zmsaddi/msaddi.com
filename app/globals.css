@@ -494,3 +494,75 @@
 .skip-to-content:focus {
   top: 0.5rem;
 }
+
+/* ============================================================
+   Blog article body — readable technical diagrams + clickable sources
+   ============================================================ */
+
+/* Diagrams: fill the column on mobile (never tiny), and break out WIDER
+   than the narrow reading column on desktop so the fine technical labels
+   stay legible. Centering uses the physical left/translate trick, which is
+   direction-agnostic (safe in RTL Arabic). */
+.article-body a.diagram-link {
+  display: block;
+  text-decoration: none;
+  border: 0;
+  margin-block: 1.75rem;
+}
+.article-body a.diagram-link img,
+.article-body > p > img,
+.article-body img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-inline: auto;
+  border-radius: 0.75rem;
+  background: #fff;
+}
+.article-body a.diagram-link:hover img {
+  box-shadow: 0 0 0 2px var(--primary);
+}
+.article-body a.diagram-link::after {
+  /* subtle "tap to enlarge" affordance */
+  content: "⤢";
+  display: inline-block;
+  margin-top: 0.35rem;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+@media (min-width: 1024px) {
+  .article-body a.diagram-link,
+  .article-body > p > img {
+    width: min(1080px, 92vw);
+    max-width: none;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+/* Citations [n] -> clickable footnote markers that jump to the source list. */
+.article-body sup a[data-footnote-ref] {
+  text-decoration: none;
+  font-weight: 700;
+  padding: 0 0.15em;
+  color: var(--primary);
+}
+.article-body sup a[data-footnote-ref]::before { content: "["; }
+.article-body sup a[data-footnote-ref]::after { content: "]"; }
+
+/* Sources list (GFM footnotes), localized heading, RTL-friendly. */
+.article-body .footnotes {
+  margin-top: 2.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--divider);
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+.article-body .footnotes h2 {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+  color: var(--text-primary);
+}
+.article-body .footnotes a { word-break: break-word; }
+.article-body .footnotes li { margin-block: 0.25rem; }
