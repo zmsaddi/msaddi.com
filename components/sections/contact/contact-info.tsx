@@ -3,6 +3,8 @@
 import { useTranslations } from "next-intl";
 import { Phone, Mail, MapPin, Clock, MessageCircle } from "lucide-react";
 import { trackContactClick } from "@/lib/gtag";
+import { cn } from "@/lib/utils";
+import { Card } from "@/components/ui/card";
 
 export function ContactInfo() {
   const t = useTranslations("contact.info");
@@ -16,6 +18,7 @@ export function ContactInfo() {
       value: "info@msaddi.com",
       href: "mailto:info@msaddi.com",
       trackingType: "email" as const,
+      mono: true,
     },
     {
       icon: Phone,
@@ -23,6 +26,7 @@ export function ContactInfo() {
       value: "+963 944 244 604",
       href: "tel:+963944244604",
       trackingType: "phone" as const,
+      mono: true,
     },
     {
       icon: MessageCircle,
@@ -30,6 +34,7 @@ export function ContactInfo() {
       value: "+963 944 244 604",
       href: `https://wa.me/963944244604?text=${encodeURIComponent(tCommon("message"))}`,
       trackingType: "whatsapp" as const,
+      mono: true,
     },
     {
       icon: MapPin,
@@ -37,15 +42,16 @@ export function ContactInfo() {
       value: t("items.address.value"),
       href: "https://maps.app.goo.gl/fJug9ePVizwekFcJA",
       trackingType: null,
+      mono: false,
     },
   ];
 
   return (
-    <div className="space-y-8">
-      {/* Contact Info */}
-      <div className="card-md3 p-8">
-        <h3 className="text-headline-md font-heading font-bold mb-6 text-text-primary">{t("title")}</h3>
-        <div className="space-y-4">
+    <div className="space-y-6">
+      {/* Contact info */}
+      <Card className="p-8">
+        <h3 className="mb-6 text-xl font-bold text-ink">{t("title")}</h3>
+        <div className="space-y-2">
           {contactItems.map((item) => {
             const Icon = item.icon;
             return (
@@ -59,54 +65,59 @@ export function ContactInfo() {
                     trackContactClick(item.trackingType);
                   }
                 }}
-                className="flex items-start gap-4 p-3 rounded-md-md hover:bg-surface transition-colors"
+                className="flex items-start gap-4 rounded-[8px] p-3 transition-colors hover:bg-steel-soft"
               >
-                <div className="bg-primary/10 p-2 rounded-md-sm">
-                  <Icon className="h-5 w-5 text-primary" />
-                </div>
+                <span className="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-[8px] bg-steel-soft">
+                  <Icon className="h-5 w-5 text-steel" />
+                </span>
                 <div>
-                  <p className="text-label-lg text-text-secondary">{item.label}</p>
-                  <p className="font-medium text-text-primary latin-numerals" dir="ltr">{item.value}</p>
+                  <p className="text-sm text-ink-3">{item.label}</p>
+                  <p
+                    className={cn("font-bold text-ink", item.mono && "num")}
+                    dir={item.mono ? "ltr" : undefined}
+                  >
+                    {item.value}
+                  </p>
                 </div>
               </a>
             );
           })}
         </div>
-      </div>
+      </Card>
 
-      {/* Business Hours */}
-      <div className="bg-gradient-to-br from-primary/10 to-accent/5 rounded-md-lg p-8 border border-outline">
-        <div className="flex items-center gap-3 mb-4">
-          <Clock className="h-6 w-6 text-primary" />
-          <h3 className="text-title-lg font-heading font-bold text-text-primary">{tHours("title")}</h3>
+      {/* Business hours */}
+      <Card className="p-8">
+        <div className="mb-4 flex items-center gap-3">
+          <span className="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-[8px] bg-steel-soft">
+            <Clock className="h-5 w-5 text-steel" />
+          </span>
+          <h3 className="text-lg font-bold text-ink">{tHours("title")}</h3>
         </div>
         <div className="space-y-2">
-          <div className="flex justify-between">
-            <span className="font-medium text-text-primary">{tHours("days.weekdays")}</span>
-            <span className="text-text-secondary latin-numerals" dir="ltr">
+          <div className="flex justify-between gap-4">
+            <span className="font-bold text-ink">{tHours("days.weekdays")}</span>
+            <span className="num text-ink-2" dir="ltr">
               {tHours("times.weekdays")}
             </span>
           </div>
-          <div className="flex justify-between">
-            <span className="font-medium text-text-primary">{tHours("days.weekend")}</span>
-            <span className="text-text-secondary">
-              {tHours("times.weekend")}
-            </span>
+          <div className="flex justify-between gap-4">
+            <span className="font-bold text-ink">{tHours("days.weekend")}</span>
+            <span className="text-ink-2">{tHours("times.weekend")}</span>
           </div>
         </div>
-      </div>
+      </Card>
 
       {/* WhatsApp CTA */}
-      <div className="bg-gradient-to-r from-green-500 to-green-600 rounded-xl p-6 text-white text-center">
-        <MessageCircle className="h-12 w-12 mx-auto mb-3" />
-        <h4 className="font-heading font-semibold mb-2">{tCommon("label")}</h4>
-        <p className="text-sm mb-4">{tCommon("quickResponse")}</p>
+      <div className="grid-hairline rounded-[10px] bg-steel-dark p-6 text-center text-white">
+        <MessageCircle className="mx-auto mb-3 h-10 w-10 text-steel-light" />
+        <h4 className="mb-1 font-bold">{tCommon("label")}</h4>
+        <p className="mb-4 text-sm text-steel-light">{tCommon("quickResponse")}</p>
         <a
           href={`https://wa.me/963944244604?text=${encodeURIComponent(tCommon("message"))}`}
           target="_blank"
           rel="noopener noreferrer"
           onClick={() => trackContactClick("whatsapp")}
-          className="inline-flex items-center gap-2 bg-white text-green-600 px-6 py-2 rounded-md font-semibold hover:shadow-lg transition-all"
+          className="inline-flex min-h-[44px] items-center gap-2 rounded bg-white px-6 py-3 text-[15px] font-bold text-ink transition-colors hover:bg-steel-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/60"
         >
           {tCommon("chatNow")}
         </a>

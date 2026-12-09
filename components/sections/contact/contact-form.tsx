@@ -10,6 +10,15 @@ import { Send, Loader2, Paperclip, X } from "lucide-react";
 import { GoogleReCaptchaProvider, useGoogleReCaptcha } from "react-google-recaptcha-v3";
 import { envPublic } from "@/lib/env-public";
 import { trackFormSubmission, trackQuoteRequest } from "@/lib/gtag";
+import { cn } from "@/lib/utils";
+import { buttonClassName } from "@/components/ui/button";
+import { Card } from "@/components/ui/card";
+
+// Shared field styling for the redesign — hairline border, steel focus ring.
+const inputClass =
+  "w-full rounded-[8px] border border-line-2 bg-card px-4 py-3 text-ink placeholder:text-ink-3 transition-colors focus:border-steel focus:outline-none focus:ring-2 focus:ring-steel/25";
+const labelClass = "mb-2 block text-sm font-bold text-ink";
+const fieldErrorClass = "mt-1 text-sm text-red-600";
 
 type FormData = {
   name: string;
@@ -183,96 +192,97 @@ function ContactFormContent() {
   };
 
   return (
-    <div className="card-md3 p-8">
-      <h3 className="text-headline-md font-heading font-bold mb-2 text-text-primary">{t("title")}</h3>
-      <p className="text-body-lg text-text-secondary mb-6">{t("subtitle")}</p>
+    <Card className="p-8">
+      <h3 className="mb-2 text-2xl font-bold text-ink">{t("title")}</h3>
+      <p className="mb-6 leading-relaxed text-ink-2">{t("subtitle")}</p>
 
       <form onSubmit={handleSubmit(onSubmit)} className="space-y-6">
         <div className="grid md:grid-cols-2 gap-6">
           <div>
-            <label htmlFor="contact-name" className="block text-sm font-medium mb-2">{t("fields.name.label")}</label>
+            <label htmlFor="contact-name" className={labelClass}>{t("fields.name.label")}</label>
             <input
               {...register("name")}
               id="contact-name"
               aria-invalid={errors.name ? "true" : undefined}
               aria-describedby={errors.name ? "contact-name-error" : undefined}
-              className="input-field"
+              className={inputClass}
               placeholder={t("fields.name.placeholder")}
             />
             {errors.name && (
-              <p id="contact-name-error" role="alert" className="text-red-500 text-sm mt-1">{errors.name.message}</p>
+              <p id="contact-name-error" role="alert" className={fieldErrorClass}>{errors.name.message}</p>
             )}
           </div>
 
           <div>
-            <label htmlFor="contact-email" className="block text-sm font-medium mb-2">{t("fields.email.label")}</label>
+            <label htmlFor="contact-email" className={labelClass}>{t("fields.email.label")}</label>
             <input
               {...register("email")}
               id="contact-email"
               type="email"
               aria-invalid={errors.email ? "true" : undefined}
               aria-describedby={errors.email ? "contact-email-error" : undefined}
-              className="input-field"
+              className={inputClass}
               placeholder={t("fields.email.placeholder")}
             />
             {errors.email && (
-              <p id="contact-email-error" role="alert" className="text-red-500 text-sm mt-1">{errors.email.message}</p>
+              <p id="contact-email-error" role="alert" className={fieldErrorClass}>{errors.email.message}</p>
             )}
           </div>
         </div>
 
         <div className="grid md:grid-cols-2 gap-6">
           <div>
-            <label htmlFor="contact-phone" className="block text-sm font-medium mb-2">{t("fields.phone.label")}</label>
+            <label htmlFor="contact-phone" className={labelClass}>{t("fields.phone.label")}</label>
             <input
               {...register("phone")}
               id="contact-phone"
               type="tel"
+              dir="ltr"
               aria-invalid={errors.phone ? "true" : undefined}
               aria-describedby={errors.phone ? "contact-phone-error" : undefined}
-              className="input-field"
+              className={cn(inputClass, "num text-start")}
               placeholder={t("fields.phone.placeholder")}
             />
             {errors.phone && (
-              <p id="contact-phone-error" role="alert" className="text-red-500 text-sm mt-1">{errors.phone.message}</p>
+              <p id="contact-phone-error" role="alert" className={fieldErrorClass}>{errors.phone.message}</p>
             )}
           </div>
 
           <div>
-            <label htmlFor="contact-subject" className="block text-sm font-medium mb-2">{t("fields.subject.label")}</label>
+            <label htmlFor="contact-subject" className={labelClass}>{t("fields.subject.label")}</label>
             <input
               {...register("subject")}
               id="contact-subject"
               aria-invalid={errors.subject ? "true" : undefined}
               aria-describedby={errors.subject ? "contact-subject-error" : undefined}
-              className="input-field"
+              className={inputClass}
               placeholder={t("fields.subject.placeholder")}
             />
             {errors.subject && (
-              <p id="contact-subject-error" role="alert" className="text-red-500 text-sm mt-1">{errors.subject.message}</p>
+              <p id="contact-subject-error" role="alert" className={fieldErrorClass}>{errors.subject.message}</p>
             )}
           </div>
         </div>
 
         <div>
-          <label htmlFor="contact-message" className="block text-sm font-medium mb-2">{t("fields.message.label")}</label>
+          <label htmlFor="contact-message" className={labelClass}>{t("fields.message.label")}</label>
           <textarea
             {...register("message")}
             id="contact-message"
             rows={5}
             aria-invalid={errors.message ? "true" : undefined}
             aria-describedby={errors.message ? "contact-message-error" : undefined}
-            className="input-field resize-none"
+            className={cn(inputClass, "resize-none")}
             placeholder={t("fields.message.placeholder")}
           />
           {errors.message && (
-            <p id="contact-message-error" role="alert" className="text-red-500 text-sm mt-1">{errors.message.message}</p>
+            <p id="contact-message-error" role="alert" className={fieldErrorClass}>{errors.message.message}</p>
           )}
         </div>
 
         <div>
-          <label className="block text-sm font-medium mb-2">
-            <Paperclip className="inline h-4 w-4 mr-1" />
+          <label className={labelClass}>
+            <Paperclip className="mr-1 inline h-4 w-4" />
             {t("attachment.label")}
           </label>
           <div className="space-y-2">
@@ -287,36 +297,31 @@ function ContactFormContent() {
                 />
                 <label
                   htmlFor="file-upload"
-                  className="flex items-center justify-center gap-2 px-4 py-3 border-2 border-dashed border-gray-300 dark:border-gray-600 rounded-lg cursor-pointer hover:border-primary hover:bg-surface-hover transition-colors"
+                  className="flex cursor-pointer items-center justify-center gap-2 rounded-[8px] border-2 border-dashed border-line-2 px-4 py-3 transition-colors hover:border-steel hover:bg-steel-soft"
                 >
-                  <Paperclip className="h-5 w-5 text-gray-500" />
-                  <span className="text-sm text-gray-600 dark:text-gray-400">
-                    {t("attachment.upload")}
-                  </span>
+                  <Paperclip className="h-5 w-5 text-ink-3" />
+                  <span className="text-sm text-ink-2">{t("attachment.upload")}</span>
                 </label>
               </div>
             ) : (
-              <div className="flex items-center gap-2 p-3 bg-surface-light dark:bg-gray-800 rounded-lg border border-gray-200 dark:border-gray-700">
-                <Paperclip className="h-5 w-5 text-primary" />
-                <span className="flex-1 text-sm truncate">{attachedFile.name}</span>
-                <span className="text-xs text-gray-500">
+              <div className="flex items-center gap-2 rounded-[8px] border border-line bg-canvas-2 p-3">
+                <Paperclip className="h-5 w-5 text-steel" />
+                <span className="flex-1 truncate text-sm text-ink">{attachedFile.name}</span>
+                <span className="num text-xs text-ink-3">
                   {(attachedFile.size / (1024 * 1024)).toFixed(2)} MB
                 </span>
                 <button
                   type="button"
                   onClick={removeFile}
-                  className="text-red-500 hover:text-red-700 transition-colors"
+                  aria-label={t("attachment.remove")}
+                  className="text-ink-3 transition-colors hover:text-red-600"
                 >
                   <X className="h-5 w-5" />
                 </button>
               </div>
             )}
-            {fileError && (
-              <p className="text-red-500 text-sm">{fileError}</p>
-            )}
-            <p className="text-xs text-gray-500">
-              {t("attachment.supported")}
-            </p>
+            {fileError && <p role="alert" className={fieldErrorClass}>{fileError}</p>}
+            <p className="text-xs text-ink-3">{t("attachment.supported")}</p>
           </div>
         </div>
 
@@ -347,7 +352,7 @@ function ContactFormContent() {
         <button
           type="submit"
           disabled={isSubmitting}
-          className="btn-primary w-full flex items-center justify-center gap-2"
+          className={cn(buttonClassName("primary", "lg"), "w-full disabled:opacity-60")}
         >
           {isSubmitting ? (
             <>
@@ -362,7 +367,7 @@ function ContactFormContent() {
           )}
         </button>
       </form>
-    </div>
+    </Card>
   );
 }
 

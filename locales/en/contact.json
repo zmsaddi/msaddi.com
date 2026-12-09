@@ -50,7 +50,8 @@
       "upload": "Click to upload a file (max 20 MB)",
       "supported": "Supported: images, PDF, Word, Excel, CSV, CAD files (AutoCAD, SolidWorks, Inventor, STEP, IGES, STL), archives — max 20 MB",
       "errorSize": "File size must be less than 20 MB",
-      "errorType": "File type not supported. Please upload images, PDF, documents, CAD files, or compressed archives."
+      "errorType": "File type not supported. Please upload images, PDF, documents, CAD files, or compressed archives.",
+      "remove": "Remove file"
     }
   },
   "info": {
