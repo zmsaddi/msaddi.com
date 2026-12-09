@@ -50,7 +50,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     slug: "welding-vs-bolts",
     date: "2026-09-23",
     service: "custom-fabrication",
-    image: "/images/demo/service-custom-fabrication-demo.webp",
+    image: "/images/blog/covers/welding-vs-bolts.webp",
   },
   {
     slug: "why-bent-parts-differ",
