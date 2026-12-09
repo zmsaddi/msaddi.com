@@ -14,14 +14,14 @@ Hold an ordinary sheet of paper from one edge and it droops easily. Fold it into
 
 Instead of a flat panel, you can raise one or two edges to form a U-shaped section. The height of the section usually increases resistance to bending in a direction suited to the load.
 
-![A: a flat section of thickness t. B: a U-shaped section of similar thickness and height h; the arrow F shows the direction of the load, not a calculated resistance value.](/images/blog/assets/16-01-section-stiffness.svg)
+![A: a flat section of thickness t. B: a U-shaped section of similar thickness and height h; the arrow F shows the direction of the load, not a calculated resistance value.](/images/blog/assets/en/16-01-section-stiffness.svg)
 
 
 ## 2. Add a Stiffening Rib
 
 A raised rib (bead) is a shape pressed into the sheet metal, not necessarily a welded-on piece. It changes the geometry of the panel and may increase resistance to buckling or bending in a suitable direction. It requires an appropriate forming tool.
 
-![A: a flat section. B: a raised rib formed within the panel. It requires a tool, and the thickness may change locally during forming.](/images/blog/assets/16-02-rib-profile.svg)
+![A: a flat section. B: a raised rib formed within the panel. It requires a tool, and the thickness may change locally during forming.](/images/blog/assets/en/16-02-rib-profile.svg)
 
 
 ## 3. Make the Section Deeper When Space Allows
@@ -32,7 +32,7 @@ A deep channel or box shape may be more suitable than a flat panel, depending on
 
 A long, unsupported panel usually bends more than a panel that has extra support. You can change the fixing points without changing the thickness of the panel itself.
 
-![A: an unsupported span L. B: a support in the middle that divides it into two shorter spans; the curves are exaggerated for illustration.](/images/blog/assets/16-03-span.svg)
+![A: an unsupported span L. B: a support in the middle that divides it into two shorter spans; the curves are exaggerated for illustration.](/images/blog/assets/en/16-03-span.svg)
 
 
 ## 5. Orient the Stiffening Toward the Load

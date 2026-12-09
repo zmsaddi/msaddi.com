@@ -7,7 +7,7 @@ lang: en
 series: From Design to the Shop Floor
 level: Beginner
 article_number: 11
-cover_image: /images/blog/assets/11-01-press-brake.svg
+cover_image: /images/blog/assets/en/11-01-press-brake.svg
 ---
 
 # From Design to the Shop Floor: Why Can't Everything You Draw Be Manufactured?
@@ -18,22 +18,22 @@ On a computer, you can draw an angle or a closed box in seconds. But on the shop
 
 The press brake has an upper tool called the punch and a lower tool called the die. In air bending, the punch comes down and pushes the sheet metal into the opening of the die. The material bends rather than being cut.
 
-![Sheet metal before and during bending: three contact points, with clearance above the bottom of the die.](/images/blog/assets/11-01-press-brake.svg)
+![Sheet metal before and during bending: three contact points, with clearance above the bottom of the die.](/images/blog/assets/en/11-01-press-brake.svg)
 
 Not all bending punches have the same shape. A straight punch suits many shapes, while a gooseneck punch provides room for previously bent edges. A sharp punch, with a suitable die, allows smaller internal angles to be formed. Every tool has a load limit and a clamping system that must be reviewed.
 
-![Typical profiles of straight, sharp, and gooseneck punches.](/images/blog/assets/11-03-punch-profiles.svg)
+![Typical profiles of straight, sharp, and gooseneck punches.](/images/blog/assets/en/11-03-punch-profiles.svg)
 
 As for the lower die, it may carry a single V opening, two openings side by side, or openings on several faces. The width of the V opening affects bendability, the radius, and the force required.
 
-![1V, 2V, and 4V dies.](/images/blog/assets/11-04-die-profiles.svg)
+![1V, 2V, and 4V dies.](/images/blog/assets/en/11-04-die-profiles.svg)
 
 
 ## 2. The Tool Needs Room
 
 A return flange may look nice in the model, but it can block the punch from entering. The solution may be to modify the shape, choose a different tool, or change the bending sequence, after consulting the shop.
 
-![The same part: the return flange collides with the straight punch, while a gooseneck can provide more clearance.](/images/blog/assets/11-02-tool-access.svg)
+![The same part: the return flange collides with the straight punch, while a gooseneck can provide more clearance.](/images/blog/assets/en/11-02-tool-access.svg)
 
 It is not enough for the angle to be geometrically possible; the entire shape of the part must pass alongside the tool and its holder without collision, and it must be possible to remove it after bending.
 

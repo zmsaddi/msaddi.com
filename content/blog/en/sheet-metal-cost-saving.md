@@ -7,7 +7,7 @@ lang: en
 series: From Design to Factory
 level: Beginner
 article_number: 9
-cover_image: /images/blog/assets/09-01-nesting.svg
+cover_image: /images/blog/assets/en/09-01-nesting.svg
 ---
 
 # 10 Ways to Reduce Sheet Metal Fabrication Cost Without Sacrificing Quality
@@ -26,7 +26,7 @@ A nearby thickness may be available in stock, but do not change it until you hav
 
 Shapes can be arranged on the sheet to reduce waste. This is called nesting. The rolling direction and safe spacing may rule out some arrangements.
 
-![A: Five parts laid out at random. B: The same number arranged so the leftover areas combine into a larger usable piece, if the cutting conditions allow.](/images/blog/assets/09-01-nesting.svg)
+![A: Five parts laid out at random. B: The same number arranged so the leftover areas combine into a larger usable piece, if the cutting conditions allow.](/images/blog/assets/en/09-01-nesting.svg)
 
 
 ## 4. Remove Non-Functional Holes
@@ -41,7 +41,7 @@ A bracket may be made from a single piece instead of two plates that need weldin
 
 If the bends can be made with a single tool while preserving performance, the need to change tools is reduced.
 
-![A: Two different radii, R1 and R2. B: A single standard radius R when the design allows.](/images/blog/assets/09-02-tooling.svg)
+![A: Two different radii, R1 and R2. B: A single standard radius R when the design allows.](/images/blog/assets/en/09-02-tooling.svg)
 
 
 ## 7. Do Not Ask for Excess Precision

@@ -7,7 +7,7 @@ lang: en
 series: From Design to Workshop
 level: Beginner
 article_number: 17
-cover_image: /images/blog/assets/17-01-weld-shrinkage.svg
+cover_image: /images/blog/assets/en/17-01-weld-shrinkage.svg
 ---
 
 # 7 Causes of Sheet Metal Distortion
@@ -18,7 +18,7 @@ You might cut a flat sheet and then notice that it has bowed, or weld a box and 
 
 A small area heats up, then cools and shrinks, while other parts stay cooler. This can produce bowing or angular distortion. Discuss the weld length, its sequence, and the right procedure with a specialist.
 
-![A: a weld zone heats up, then shrinks toward the joint. B: an example of angular distortion after cooling; the shape is exaggerated.](/images/blog/assets/17-01-weld-shrinkage.svg)
+![A: a weld zone heats up, then shrinks toward the joint. B: an example of angular distortion after cooling; the shape is exaggerated.](/images/blog/assets/en/17-01-weld-shrinkage.svg)
 
 
 ## 2. Cutting Heat
@@ -41,7 +41,7 @@ The angle changes slightly after the tool is lifted, because part of the bend wa
 
 Thin sheet can warp if you carry it or press on it the wrong way. Use proper support suited to the shape of the part.
 
-![A: a flat sheet. B: an exaggerated depiction of a warped sheet; not a measure of flatness.](/images/blog/assets/17-02-bow-twist.svg)
+![A: a flat sheet. B: an exaggerated depiction of a warped sheet; not a measure of flatness.](/images/blog/assets/en/17-02-bow-twist.svg)
 
 
 ## 7. A Design That Combines Weak Zones or Many Joints

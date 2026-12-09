@@ -7,7 +7,7 @@ lang: en
 series: From Design to Factory
 level: Beginner
 article_number: 12
-cover_image: /images/blog/assets/12-01-one-bend.svg
+cover_image: /images/blog/assets/en/12-01-one-bend.svg
 ---
 
 # Simplifying Sheet Metal Design Is Not a Luxury: 5 Decisions That Make a Difference
@@ -18,14 +18,14 @@ The most complex design is not always the most engineered. A simple shape may re
 
 An angle bracket made from two plates can sometimes be designed from a single bent sheet metal piece. This can reduce assembly operations. Check the bracket's strength and fit before adopting the alternative.
 
-![A: Two plates meeting at a welded joint. B: A single bent plate; the bend radius is part of the final shape.](/images/blog/assets/12-01-one-bend.svg)
+![A: Two plates meeting at a welded joint. B: A single bent plate; the bend radius is part of the final shape.](/images/blog/assets/en/12-01-one-bend.svg)
 
 
 ## 2. Standardize the Fasteners
 
 If four bolts perform the same function, there is no need to use four different sizes for no reason. Standardization makes purchasing and installation easier and reduces errors.
 
-![A: Four holes of different sizes. B: Standardized holes if the required loads and fasteners allow.](/images/blog/assets/12-02-fasteners.svg)
+![A: Four holes of different sizes. B: Standardized holes if the required loads and fasteners allow.](/images/blog/assets/en/12-02-fasteners.svg)
 
 
 ## 3. Use the Factory's Available Tooling

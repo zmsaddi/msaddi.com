@@ -7,7 +7,7 @@ lang: en
 series: From Design to Factory
 level: Beginner
 article_number: 22
-cover_image: /images/blog/assets/22-01-views.svg
+cover_image: /images/blog/assets/en/22-01-views.svg
 ---
 
 # How Do You Read a Simple Engineering Drawing?
@@ -22,7 +22,7 @@ Look for the title block, usually located at the bottom of the drawing: the part
 
 A view is what you see when you look at the part from one side without perspective. The top view shows the sheet's length and width, and the front view may show its thickness. Pay attention to the projection system in use.
 
-![A: Top view of a sheet with two holes. B: Front view showing its thickness; the dashed lines represent hidden edges.](/images/blog/assets/22-01-views.svg)
+![A: Top view of a sheet with two holes. B: Front view showing its thickness; the dashed lines represent hidden edges.](/images/blog/assets/en/22-01-views.svg)
 
 
 ## 3. Read the Numbers, Not the Line Length
@@ -37,7 +37,7 @@ If 100 mm is written, that's what's required regardless of the image size on you
 
 100 ±0.5 means the allowed range for the dimension is from 99.5 to 100.5 mm, according to the specified measurement method.
 
-![A: Example drawing with a 100 ±0.5 dimension and two Ø10 holes. B: The green acceptance range, with a reading of 100.25 falling inside it.](/images/blog/assets/22-02-dimensions.svg)
+![A: Example drawing with a 100 ±0.5 dimension and two Ø10 holes. B: The green acceptance range, with a reading of 100.25 falling inside it.](/images/blog/assets/en/22-02-dimensions.svg)
 
 
 ## 6. Read the Notes Before You Start

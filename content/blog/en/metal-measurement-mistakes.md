@@ -7,7 +7,7 @@ lang: en
 series: From Design to Factory
 level: Beginner
 article_number: 15
-cover_image: /images/blog/assets/15-01-caliper.svg
+cover_image: /images/blog/assets/en/15-01-caliper.svg
 ---
 
 # 10 Common Mistakes When Measuring Metal Parts
@@ -26,7 +26,7 @@ Metal expands as its temperature rises. Let the part and the tool reach the prop
 
 Make sure the measuring jaws contact the two required surfaces squarely. Tilting may give a different reading.
 
-![A: The part is tilted relative to the measuring jaws. B: The jaws contact the two opposing surfaces squarely.](/images/blog/assets/15-01-caliper.svg)
+![A: The part is tilted relative to the measuring jaws. B: The jaws contact the two opposing surfaces squarely.](/images/blog/assets/en/15-01-caliper.svg)
 
 
 ## 4. Pressing Too Hard
@@ -41,7 +41,7 @@ An edge burr may add to the measurement. Choose the specified measuring surface 
 
 If the drawing calls for the distance from the end to the center of the hole, do not measure only to the edge of the hole. The center can be derived from the edge distance and the radius with suitable geometry.
 
-![A: Measuring to the edge of the hole. B: Measuring to the center, showing the hole diameter Ød. Use the datum the drawing specifies.](/images/blog/assets/15-02-hole-center.svg)
+![A: Measuring to the edge of the hole. B: Measuring to the center, showing the hole diameter Ød. Use the datum the drawing specifies.](/images/blog/assets/en/15-02-hole-center.svg)
 
 
 ## 7. Confusing Internal and External Measurement

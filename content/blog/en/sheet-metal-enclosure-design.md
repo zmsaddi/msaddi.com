@@ -7,7 +7,7 @@ lang: en
 series: From Design to Factory
 level: Beginner
 article_number: 19
-cover_image: /images/blog/assets/19-01-box-blank.svg
+cover_image: /images/blog/assets/en/19-01-box-blank.svg
 ---
 
 # How Do You Design a Metal Enclosure That Is Easy to Make and Assemble?
@@ -22,7 +22,7 @@ Measure the device or the items that will go in, and leave the space needed for 
 
 The flat pattern is the shape of the sheet before bending. An open box can start as a shape resembling a plus sign with the corners separated, and then the edges are bent up. The bends need to be calculated before cutting.
 
-![The flat pattern of an open box with the corners relieved and dashed bend lines, then a perspective view of the box after bending, before the corners are joined.](/images/blog/assets/19-01-box-blank.svg)
+![The flat pattern of an open box with the corners relieved and dashed bend lines, then a perspective view of the box after bending, before the corners are joined.](/images/blog/assets/en/19-01-box-blank.svg)
 
 
 ## 3. Leave Room for the Bending Tools
@@ -33,7 +33,7 @@ If the walls are tall or there is a lip that folds back inward, the punch may co
 
 Don't place a fastener so close to a wall that the screwdriver or wrench can't get in. Picture the size of the tool, not just the fastener.
 
-![A: an edge too close to the fastening tool's path. B: more clearance for reaching the fastener; the actual tool must be checked.](/images/blog/assets/19-02-tool-screw.svg)
+![A: an edge too close to the fastening tool's path. B: more clearance for reaching the fastener; the actual tool must be checked.](/images/blog/assets/en/19-02-tool-screw.svg)
 
 
 ## 5. Account for the Cover and Servicing

@@ -7,7 +7,7 @@ lang: en
 series: From Design to Shop
 level: Beginner
 article_number: 8
-cover_image: /images/blog/assets/08-02-scale.svg
+cover_image: /images/blog/assets/en/08-02-scale.svg
 ---
 
 # 10 Steps Before Sending Your Sheet Metal File to the Shop
@@ -22,7 +22,7 @@ State that the dimensions are in millimeters, or in whatever unit you have agree
 
 A cutting file needs the shape at its real size, even if the printed drawing is scaled down. Measure a known dimension after exporting.
 
-![A: Geometry scaled down to 30 mm for a part that is meant to be 300 mm long. B: Cutting file at the real size of 300 mm.](/images/blog/assets/08-02-scale.svg)
+![A: Geometry scaled down to 30 mm for a part that is meant to be 300 mm long. B: Cutting file at the real size of 300 mm.](/images/blog/assets/en/08-02-scale.svg)
 
 
 ## 3. Choose the Right File Format
@@ -33,7 +33,7 @@ DXF is a 2D geometry file used widely for cutting. STEP is a 3D model. PDF is a 
 
 The outline of the part and its holes must be closed contours if they are meant to be separated by cutting. A small gap can change the result.
 
-![A: An open contour between the two red points. B: A closed contour with a circular opening.](/images/blog/assets/08-01-closed-outline.svg)
+![A: An open contour between the two red points. B: A closed contour with a circular opening.](/images/blog/assets/en/08-01-closed-outline.svg)
 
 
 ## 5. Remove Duplicate Lines

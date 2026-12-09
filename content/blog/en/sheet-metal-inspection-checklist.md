@@ -7,7 +7,7 @@ lang: "en"
 series: "From Design to Workshop"
 level: "Beginner"
 article_number: 10
-cover_image: /images/blog/assets/10-01-dimension-check.svg
+cover_image: /images/blog/assets/en/10-01-dimension-check.svg
 ---
 
 # 10 Things to Check Before Accepting Metal Parts
@@ -30,7 +30,7 @@ Use a suitable measuring tool; pay attention to whether what is required is the 
 
 Compare the reading against the dimension and the tolerance. If the drawing calls for 100 ±0.5 mm, then the range is from 99.5 to 100.5 mm.
 
-![A: required dimension of 100 ±0.5 mm. B: an instructional reading of 100.3 mm that falls within the range if the measurement method is suitable.](/images/blog/assets/10-01-dimension-check.svg)
+![A: required dimension of 100 ±0.5 mm. B: an instructional reading of 100.3 mm that falls within the range if the measurement method is suitable.](/images/blog/assets/en/10-01-dimension-check.svg)
 
 
 ## 5. Holes
@@ -57,7 +57,7 @@ Compare the scratches, the coating, and the direction of the finish against the 
 
 Try the fit of the openings and the parts in an assembly model when possible. Do not force mismatched parts to fit together.
 
-![A: holes in the sheet metal. B: a mating fixture part placed over them to verify that the hole positions match.](/images/blog/assets/10-02-assembly-check.svg)
+![A: holes in the sheet metal. B: a mating fixture part placed over them to verify that the hole positions match.](/images/blog/assets/en/10-02-assembly-check.svg)
 
 
 ## Practical Takeaway

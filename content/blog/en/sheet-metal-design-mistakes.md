@@ -7,7 +7,7 @@ lang: en
 series: From Design to Factory
 level: Beginner
 article_number: 7
-cover_image: /images/blog/assets/07-01-hole-position.svg
+cover_image: /images/blog/assets/en/07-01-hole-position.svg
 ---
 
 # 10 Mistakes to Avoid When Designing Sheet Metal
@@ -18,28 +18,28 @@ Sheet metal is metal in the form of a plate that can be cut and bent to make a c
 
 During bending, the shape of the metal changes near the bend line. If the hole is inside this zone, it may become oval. Leave a sufficient hole-to-bend distance determined by the factory according to thickness and tooling.
 
-![A: a hole inside the colored bend zone. B: a hole outside it; d is the clearance distance to be reviewed with the factory.](/images/blog/assets/07-01-hole-position.svg)
+![A: a hole inside the colored bend zone. B: a hole outside it; d is the clearance distance to be reviewed with the factory.](/images/blog/assets/en/07-01-hole-position.svg)
 
 
 ## 2. The inside corner is perfectly sharp
 
 The press brake does not form an inside corner like the edge of a sheet of paper. The metal needs a small curve called the bend radius. If it is smaller than necessary, it may crack. Choose a bend radius suitable for the material.
 
-![A comparison between a sharp bend and a bend with an appropriate inside radius](/images/blog/assets/07-03-bend-radius.svg)
+![A comparison between a sharp bend and a bend with an appropriate inside radius](/images/blog/assets/en/07-03-bend-radius.svg)
 
 
 ## 3. The flange to be bent is too short
 
 The press brake needs an area for the sheet metal to rest on. A short flange may not sit properly on the die. Ask about the shortest flange that can be produced before finalizing the drawing.
 
-![A section showing the problem of a short flange that does not rest on the shoulder of the bending die](/images/blog/assets/07-04-short-flange.svg)
+![A section showing the problem of a short flange that does not rest on the shoulder of the bending die](/images/blog/assets/en/07-04-short-flange.svg)
 
 
 ## 4. Forgetting bend relief at the corners
 
 Where two bends meet, the metal may crowd together or tear. You can leave an appropriate opening or relief slot at the corner, as in the flat pattern of an open box.
 
-![A localized bend: insufficient cutting does not separate the bend zone, while extended relief openings allow the part to be bent to move independently.](/images/blog/assets/07-02-bend-relief.svg)
+![A localized bend: insufficient cutting does not separate the bend zone, while extended relief openings allow the part to be bent to move independently.](/images/blog/assets/en/07-02-bend-relief.svg)
 
 
 ## 5. Adding dimensions without accounting for the bend

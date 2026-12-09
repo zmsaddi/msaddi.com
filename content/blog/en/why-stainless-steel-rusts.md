@@ -7,7 +7,7 @@ lang: en
 series: From Design to Factory
 level: Beginner
 article_number: 18
-cover_image: /images/blog/assets/18-01-pitting.svg
+cover_image: /images/blog/assets/en/18-01-pitting.svg
 ---
 
 # Why Isn't Stainless Steel Always Rust-Resistant?
@@ -18,14 +18,14 @@ The name "stainless steel" means that it resists corrosion to varying degrees, n
 
 Chromium forms a thin oxide layer that helps protect the surface. When it breaks down at a small spot because of the environment, a corrosion pit can form.
 
-![A: A green protective layer in the presence of water and salts. B: A localized corrosion pit beneath an area where the layer has been damaged; the drawing is enlarged.](/images/blog/assets/18-01-pitting.svg)
+![A: A green protective layer in the presence of water and salts. B: A localized corrosion pit beneath an area where the layer has been damaged; the drawing is enlarged.](/images/blog/assets/en/18-01-pitting.svg)
 
 
 ## 2. Salts and Crevices Increase the Risk
 
 Salty water can collect in a narrow crevice between two plates and does not refresh easily. Grade 316 is more resistant than 304 in many cases, but it is not guaranteed in seawater.
 
-![A: Water trapped in a crevice between two plates. B: A wider gap that can make access and cleaning easier if the design allows it; not a guarantee against corrosion.](/images/blog/assets/18-02-crevice.svg)
+![A: Water trapped in a crevice between two plates. B: A wider gap that can make access and cleaning easier if the design allows it; not a guarantee against corrosion.](/images/blog/assets/en/18-02-crevice.svg)
 
 
 ## 3. Iron Can Contaminate the Stainless Steel

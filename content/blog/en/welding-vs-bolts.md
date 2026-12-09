@@ -14,7 +14,7 @@ When you want to join two pieces of sheet metal, you usually think of welding or
 
 If a cover opens for maintenance, bolts are a common choice. Welding is suitable when a permanent joint is wanted and the joint design and welding procedure are appropriate.
 
-![A: A corner joint with the weld shown in orange. B: A lap joint with a bolt and nut. The two figures are different concepts of joining, not a direct comparison of their strength.](/images/blog/assets/21-01-joint-types.svg)
+![A: A corner joint with the weld shown in orange. B: A lap joint with a bolt and nut. The two figures are different concepts of joining, not a direct comparison of their strength.](/images/blog/assets/en/21-01-joint-types.svg)
 
 
 ## 2. Is the Shape Sensitive to Heat?
@@ -25,7 +25,7 @@ Welding causes localized heating and shrinkage and may distort thin sheet metal.
 
 A bolt with an ordinary nut often needs access for tightening from both sides. A threaded fastener fixed into the sheet metal may allow installation from one side if it is suitable for the material and thickness.
 
-![A: A bolt and nut with access from both sides. B: A permanent threaded fastener in the panel allows the bolt to be fastened from the top after it is installed.](/images/blog/assets/21-02-access.svg)
+![A: A bolt and nut with access from both sides. B: A permanent threaded fastener in the panel allows the bolt to be fastened from the top after it is installed.](/images/blog/assets/en/21-02-access.svg)
 
 
 ## 4. Are There Vibrations or a Need to Prevent Leakage?

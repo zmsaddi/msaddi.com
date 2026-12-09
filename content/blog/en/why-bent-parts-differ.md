@@ -7,7 +7,7 @@ lang: "en"
 series: "From Design to Workshop"
 level: "Beginner"
 article_number: 20
-cover_image: /images/blog/assets/20-01-springback.svg
+cover_image: /images/blog/assets/en/20-01-springback.svg
 ---
 
 # Why Does a Bent Metal Part Differ From the Drawing?
@@ -18,14 +18,14 @@ You asked for a 90-degree angle, but the part came out at a slightly larger angl
 
 As the punch descends, the metal bends. After the tool is lifted, the metal recovers part of its shape, so the inside angle usually opens up a little. This is called springback.
 
-![A: inside angle α₁ under pressure. B: a larger angle α₂ after release, with the dashed line showing the shape before release.](/images/blog/assets/20-01-springback.svg)
+![A: inside angle α₁ under pressure. B: a larger angle α₂ after release, with the dashed line showing the shape before release.](/images/blog/assets/en/20-01-springback.svg)
 
 
 ## 2. The Flat Pattern Is Not the Sum of the Outside Lengths
 
 During bending, the outer surface stretches and the inner surface compresses. In the calculation, the length of the bent region depends on the bend radius, the thickness, and the rules for unfolding the sheet.
 
-![Worked example: outside dimensions of 60 and 40 mm, and a flat pattern length of 95.97 mm, assuming a thickness of 2 mm, an inside radius of 3 mm, a K-factor of 0.4, and a 90° angle.](/images/blog/assets/20-02-flat-length.svg)
+![Worked example: outside dimensions of 60 and 40 mm, and a flat pattern length of 95.97 mm, assuming a thickness of 2 mm, an inside radius of 3 mm, a K-factor of 0.4, and a 90° angle.](/images/blog/assets/en/20-02-flat-length.svg)
 
 In this example, the bend allowance is about 5.97 mm and the bend deduction is about 4.03 mm. These are instructional numbers, not fixed values for any given machine.
 

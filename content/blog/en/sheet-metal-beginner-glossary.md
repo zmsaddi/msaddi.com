@@ -7,7 +7,7 @@ slug: sheet-metal-beginner-glossary
 series: From Design to Factory
 level: Beginner
 article_number: 23
-cover_image: /images/blog/assets/23-02-flat-and-formed.svg
+cover_image: /images/blog/assets/en/23-02-flat-and-formed.svg
 ---
 
 # 10 Industrial Terms You Should Know
@@ -30,7 +30,7 @@ A machine that carries out programmed movements, such as the motion of the bendi
 
 The shape of the part before bending; it is the shape normally used to prepare the cutting operation.
 
-![A: The flat, unfolded pattern with a dashed bend line. B: A section of the part after bending.](/images/blog/assets/23-02-flat-and-formed.svg)
+![A: The flat, unfolded pattern with a dashed bend line. B: A section of the part after bending.](/images/blog/assets/en/23-02-flat-and-formed.svg)
 
 
 ## 5. Kerf
@@ -41,7 +41,7 @@ Cutting removes a narrow strip of metal rather than a geometric line with no wid
 
 The amount of curvature at the inside of the corner; it is not the bend angle itself. It depends on the material and the tool.
 
-![A: k, the width of the material removed in the cutting path. B: Ri, the inner radius of the bend.](/images/blog/assets/23-01-kerf.svg)
+![A: k, the width of the material removed in the cutting path. B: Ri, the inner radius of the bend.](/images/blog/assets/en/23-01-kerf.svg)
 
 
 ## 7. Flange

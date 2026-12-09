@@ -7,7 +7,7 @@ lang: "en"
 series: "From Design to Workshop"
 level: "Beginner"
 article_number: 14
-cover_image: /images/blog/assets/14-01-passive-film.svg
+cover_image: /images/blog/assets/en/14-01-passive-film.svg
 ---
 
 # 7 Things You Should Know About Stainless Steel
@@ -18,14 +18,14 @@ Stainless steel, or corrosion-resistant steel, is found in kitchens, factories a
 
 Stainless steel is a family of steel alloys containing at least 10.5% chromium, according to the common definition. The chromium helps form a very thin protective layer.
 
-![A: the green passive layer over the metal in the presence of oxygen O₂. B: possible localized damage in the presence of chloride Cl⁻; the drawing is greatly magnified.](/images/blog/assets/14-01-passive-film.svg)
+![A: the green passive layer over the metal in the presence of oxygen O₂. B: possible localized damage in the presence of chloride Cl⁻; the drawing is greatly magnified.](/images/blog/assets/en/14-01-passive-film.svg)
 
 
 ## 2. 304 and 316 Are Not the Same Material
 
 Grade 316 contains molybdenum, which usually improves resistance to some forms of localized corrosion compared with 304. This does not mean that 316 is suitable for every acid or for seawater.
 
-![A: 304; chromium and nickel are the main additions. B: 316; molybdenum Mo is added. The drawing is not a complete analysis of the composition.](/images/blog/assets/14-02-grade-choice.svg)
+![A: 304; chromium and nickel are the main additions. B: 316; molybdenum Mo is added. The drawing is not a complete analysis of the composition.](/images/blog/assets/en/14-02-grade-choice.svg)
 
 
 ## 3. A Magnet May Stick to It
