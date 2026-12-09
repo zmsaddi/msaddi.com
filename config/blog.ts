@@ -38,7 +38,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     slug: "how-to-choose-stainless-steel",
     date: "2026-12-09",
     service: "custom-fabrication",
-    image: "/images/demo/service-custom-fabrication-demo.webp",
+    image: "/images/blog/covers/how-to-choose-stainless-steel.webp",
     download: {
       file: "/downloads/msaddi-stainless-steel-guide-ar.pdf",
       lang: "ar",
@@ -120,13 +120,13 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     slug: "cad-to-real-sheet-metal",
     date: "2026-05-16",
     service: "cnc-bending",
-    image: "/images/demo/service-cnc-bending-demo.webp",
+    image: "/images/blog/covers/cad-to-real-sheet-metal.webp",
   },
   {
     slug: "sheet-metal-inspection-checklist",
     date: "2026-05-03",
     service: "custom-fabrication",
-    image: "/images/demo/service-custom-fabrication-demo.webp",
+    image: "/images/blog/covers/sheet-metal-inspection-checklist.webp",
   },
   {
     slug: "sheet-metal-cost-saving",
@@ -162,7 +162,7 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     slug: "cnc-metal-bending-basics",
     date: "2026-02-14",
     service: "cnc-bending",
-    image: "/images/demo/service-cnc-bending-demo.webp",
+    image: "/images/blog/covers/cnc-metal-bending-basics.webp",
   },
   {
     slug: "sheet-metal-thickness-guide",
