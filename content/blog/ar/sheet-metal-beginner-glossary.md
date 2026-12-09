@@ -1,5 +1,5 @@
 ---
-title: 10 مصطلحات صناعية يجب أن يعرفها كل مبتدئ
+title: 10 مصطلحات صناعية يجب معرفتها
 slug: sheet-metal-beginner-glossary
 description: معاني Sheet Metal وFlat Pattern وKerf وBend Radius وTolerance وغيرها.
 author: مسدّي للصناعات المعدنية
@@ -10,7 +10,7 @@ article_number: 23
 cover_image: /images/blog/assets/23-02-flat-and-formed.svg
 ---
 
-# 10 مصطلحات صناعية يجب أن يعرفها كل مبتدئ
+# 10 مصطلحات صناعية يجب معرفتها
 
 عند دخول مصنع لأول مرة قد تسمع كلمات إنجليزية أو رموزًا لا تعرفها. إليك عشرة مصطلحات تساعدك على فهم حديث المصمم والفني دون حاجة إلى دراسة متخصصة مسبقًا.
 
