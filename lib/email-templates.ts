@@ -251,7 +251,7 @@ export function getUserConfirmationEmail(
                 ${t.team}
               </p>
               <p style="color: #888; font-size: 14px; margin: 10px 0 0 0;">
-                ${isRTL ? 'التميز في تصنيع المعادن منذ 1990' : locale === 'tr' ? '1990\'dan beri Metal İşleme Mükemmelliği' : 'Metal Fabrication Excellence since 1990'}
+                ${isRTL ? 'التميز في تصنيع المعادن منذ 1960' : locale === 'tr' ? '1960\'dan beri Metal İşleme Mükemmelliği' : 'Metal Fabrication Excellence since 1960'}
               </p>
             </div>
           </div>

@@ -20,7 +20,11 @@ const intlMiddleware = createMiddleware({
  * @returns Detected locale code or defaultLocale
  */
 function detectLocaleFromHeader(acceptLanguage: string | null): string {
-  if (!acceptLanguage) return defaultLocale;
+  // Fallback for visitors whose language we cannot determine. Arabic is the
+  // home market, so an unknown/unsupported browser language lands on /ar
+  // (known languages are still matched below and routed to their own locale).
+  const unknownFallback = 'ar';
+  if (!acceptLanguage) return unknownFallback;
 
   // Extract language codes from Accept-Language header
   // Format: "ar-SA,ar;q=0.9,en-US;q=0.8,en;q=0.7,tr;q=0.6"
@@ -42,7 +46,7 @@ function detectLocaleFromHeader(acceptLanguage: string | null): string {
     }
   }
 
-  return defaultLocale;
+  return unknownFallback;
 }
 
 export default function middleware(request: NextRequest) {

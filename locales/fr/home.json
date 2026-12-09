@@ -46,12 +46,12 @@
         "label": "Années d'expérience"
       },
       "projects": {
-        "value": "500+",
+        "value": "Centaines",
         "label": "Projets réalisés"
       },
       "clients": {
-        "value": "100+",
-        "label": "Clients satisfaits"
+        "value": "Dizaines",
+        "label": "Clients"
       },
       "precision": {
         "value": "±0.1mm",

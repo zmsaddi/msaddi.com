@@ -116,6 +116,19 @@ export const seoConfig = {
       "خدمات ليزر حلب",
       "تصنيع معادن سوريا",
 
+      // Arabic - Local market search terms (how customers actually search)
+      "طعج صاج",
+      "طعج صاج حلب",
+      "طعج حديد",
+      "قص حديد ليزر",
+      "قص حديد ليزر حلب",
+      "تفصيل صاج حسب الطلب",
+      "تفصيل صاج حلب",
+      "تشكيل ولف الصاج",
+      "لف صاج حلب",
+      "تصنيع قطع معدنية حسب المخطط",
+      "ورشة طعج وقص صاج حلب",
+
       // Turkish - All Variations
       "metal işleme Halep Suriye",
       "lazer kesim Halep Suriye",
