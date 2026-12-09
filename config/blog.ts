@@ -38,13 +38,13 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     slug: "sheet-metal-beginner-glossary",
     date: "2026-10-19",
     service: "custom-fabrication",
-    image: "/images/demo/service-custom-fabrication-demo.webp",
+    image: "/images/blog/covers/sheet-metal-beginner-glossary.webp",
   },
   {
     slug: "read-simple-engineering-drawing",
     date: "2026-10-06",
     service: "custom-fabrication",
-    image: "/images/demo/service-custom-fabrication-demo.webp",
+    image: "/images/blog/covers/read-simple-engineering-drawing.webp",
   },
   {
     slug: "welding-vs-bolts",
