@@ -550,7 +550,7 @@
   background: #fff;
 }
 .article-body a.diagram-link:hover img {
-  box-shadow: 0 0 0 2px var(--primary);
+  box-shadow: 0 0 0 2px #4e5b68; /* steel */
 }
 .article-body a.diagram-link::after {
   /* subtle "tap to enlarge" affordance */
@@ -558,7 +558,7 @@
   display: inline-block;
   margin-top: 0.35rem;
   font-size: 0.8rem;
-  color: var(--text-secondary);
+  color: #565d65; /* ink-2 */
 }
 @media (min-width: 1024px) {
   .article-body a.diagram-link,
@@ -576,7 +576,7 @@
   text-decoration: none;
   font-weight: 700;
   padding: 0 0.15em;
-  color: var(--primary);
+  color: #4e5b68; /* steel */
 }
 .article-body sup a[data-footnote-ref]::before { content: "["; }
 .article-body sup a[data-footnote-ref]::after { content: "]"; }
@@ -585,14 +585,14 @@
 .article-body .footnotes {
   margin-top: 2.5rem;
   padding-top: 1rem;
-  border-top: 1px solid var(--divider);
+  border-top: 1px solid #e3e6ea; /* line */
   font-size: 0.875rem;
-  color: var(--text-secondary);
+  color: #565d65; /* ink-2 */
 }
 .article-body .footnotes h2 {
   font-size: 1rem;
   margin-bottom: 0.5rem;
-  color: var(--text-primary);
+  color: #16191d; /* ink */
 }
 .article-body .footnotes a { word-break: break-word; }
 .article-body .footnotes li { margin-block: 0.25rem; }

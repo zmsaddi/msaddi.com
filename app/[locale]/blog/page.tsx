@@ -113,25 +113,25 @@ export default async function BlogIndexPage({ params: { locale } }: BlogIndexPag
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
 
-      <section className="pt-24 lg:pt-32 pb-16 lg:pb-24">
-        <div className="container-custom">
-          <div className="max-w-3xl mb-12">
-            <h1 className="text-responsive-4xl font-heading font-bold text-text-primary mb-4">
+      <section className="bg-canvas pb-16 pt-28 md:pb-24 lg:pt-32">
+        <div className="mx-auto w-full max-w-[1400px] px-4 sm:px-6 md:px-8 lg:px-12">
+          <div className="mb-12 max-w-3xl">
+            <h1 className="mb-4 text-4xl font-extrabold leading-[1.1] tracking-tight text-ink sm:text-5xl md:text-6xl">
               {t("index.title")}
             </h1>
-            <p className="text-responsive-lg text-text-secondary leading-relaxed">
+            <p className="text-lg leading-relaxed text-ink-2">
               {t("index.subtitle")}
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
             {posts.map((post) => (
               <Link
                 key={post.slug}
                 href={`/${locale}/blog/${post.slug}`}
-                className="group flex flex-col rounded-2xl bg-surface-white border border-outline overflow-hidden hover:shadow-elevation-3 hover:border-primary/30 transition-all duration-300"
+                className="group flex flex-col overflow-hidden rounded-[10px] border border-line bg-card shadow-[0_1px_2px_rgba(22,25,29,0.04),0_8px_24px_-12px_rgba(22,25,29,0.12)] transition-[transform,box-shadow] duration-200 hover:-translate-y-0.5 hover:border-line-2 hover:shadow-[0_2px_4px_rgba(22,25,29,0.06),0_16px_40px_-16px_rgba(22,25,29,0.2)]"
               >
-                <div className="relative w-full aspect-[16/9] overflow-hidden">
+                <div className="relative aspect-[16/9] w-full overflow-hidden bg-steel">
                   <Image
                     src={post.image}
                     alt={post.article!.title}
@@ -140,23 +140,23 @@ export default async function BlogIndexPage({ params: { locale } }: BlogIndexPag
                     className="object-cover transition-transform duration-500 group-hover:scale-105"
                   />
                 </div>
-                <div className="flex flex-col flex-1 p-6">
-                  <div className="flex items-center gap-3 text-responsive-xs text-text-tertiary mb-3">
+                <div className="flex flex-1 flex-col p-6">
+                  <div className="mb-3 flex items-center gap-3 text-xs text-ink-3">
                     <span>{dateFormatter.format(new Date(post.date))}</span>
                     <span className="inline-flex items-center gap-1">
-                      <Clock className="w-3.5 h-3.5" />
-                      {post.article!.readTime} {t("index.minRead")}
+                      <Clock className="h-3.5 w-3.5" />
+                      <span className="num">{post.article!.readTime}</span> {t("index.minRead")}
                     </span>
                   </div>
-                  <h2 className="text-responsive-lg font-heading font-semibold text-text-primary mb-2 group-hover:text-primary transition-colors">
+                  <h2 className="mb-2 text-lg font-bold text-ink transition-colors group-hover:text-steel">
                     {post.article!.title}
                   </h2>
-                  <p className="text-responsive-sm text-text-secondary leading-relaxed mb-4 flex-1">
+                  <p className="mb-4 flex-1 text-sm leading-relaxed text-ink-2">
                     {post.article!.description}
                   </p>
-                  <span className="inline-flex items-center gap-2 text-responsive-sm font-medium text-primary">
+                  <span className="inline-flex items-center gap-2 text-sm font-bold text-steel">
                     {t("index.readArticle")}
-                    <ArrowRight className="w-4 h-4 rtl:rotate-180 transition-transform group-hover:translate-x-1 rtl:group-hover:-translate-x-1" />
+                    <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1 rtl:rotate-180 rtl:group-hover:-translate-x-1" />
                   </span>
                 </div>
               </Link>

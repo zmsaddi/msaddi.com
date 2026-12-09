@@ -10,6 +10,8 @@ import { locales, isValidLocale, getOgLocale } from "@/config/locales";
 import { BLOG_SLUGS, getBlogPost } from "@/config/blog";
 import { getArticle, isArticleAvailable, availableLocales } from "@/lib/blog";
 import ArticleProtection from "@/components/blog/article-protection";
+import { buttonClassName } from "@/components/ui/button";
+import { cn } from "@/lib/utils";
 import { generateBreadcrumbData } from "@/config/seo";
 import {
   generateAlternates,
@@ -144,40 +146,40 @@ export default async function BlogArticlePage({
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
 
-      <article className="pt-24 lg:pt-32 pb-16 lg:pb-24">
-        <div className="container-custom max-w-3xl">
+      <article className="bg-canvas pb-16 pt-28 md:pb-24 lg:pt-32">
+        <div className="mx-auto w-full max-w-3xl px-4 sm:px-6 md:px-8 lg:px-12">
           <Link
             href={`/${locale}/blog`}
-            className="inline-flex items-center gap-2 text-responsive-sm font-medium text-primary hover:underline mb-6"
+            className="mb-6 inline-flex items-center gap-2 text-sm font-bold text-steel hover:underline"
           >
-            <ArrowRight className="w-4 h-4 rotate-180 rtl:rotate-0" />
+            <ArrowRight className="h-4 w-4 rotate-180 rtl:rotate-0" />
             {tIndex("allArticles")}
           </Link>
 
-          <h1 className="text-responsive-4xl font-heading font-bold text-text-primary mb-4">
+          <h1 className="mb-4 text-4xl font-extrabold leading-[1.1] tracking-tight text-ink sm:text-5xl">
             {article.title}
           </h1>
-          <div className="flex flex-wrap items-center gap-4 text-responsive-sm text-text-tertiary mb-8">
+          <div className="mb-8 flex flex-wrap items-center gap-4 text-sm text-ink-3">
             <span className="inline-flex items-center gap-1.5">
-              <Calendar className="w-4 h-4" />
+              <Calendar className="h-4 w-4" />
               {formattedDate}
             </span>
             <span className="inline-flex items-center gap-1.5">
-              <Clock className="w-4 h-4" />
-              {article.readTime} {tIndex("minRead")}
+              <Clock className="h-4 w-4" />
+              <span className="num">{article.readTime}</span> {tIndex("minRead")}
             </span>
             {post.download && (
               <a
                 href="#download"
-                className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary/10 text-primary font-medium hover:bg-primary/15 transition-colors"
+                className="inline-flex items-center gap-1.5 rounded-full bg-steel-soft px-3 py-1 font-bold text-steel transition-colors hover:bg-steel/15"
               >
-                <Download className="w-4 h-4" />
+                <Download className="h-4 w-4" />
                 {tIndex("pdfBadge")}
               </a>
             )}
           </div>
 
-          <div className="relative w-full aspect-[16/9] rounded-2xl overflow-hidden mb-10">
+          <div className="relative mb-10 aspect-[16/9] w-full overflow-hidden rounded-xl bg-steel">
             <Image
               src={post.image}
               alt={article.title}
@@ -192,7 +194,7 @@ export default async function BlogArticlePage({
             copyLabel={tIndex("copyLabel")}
             pdfLabel={post.download ? tIndex("copyPdfLabel") : undefined}
           />
-          <div className="article-body prose prose-slate lg:prose-lg max-w-none dark:prose-invert prose-headings:font-heading prose-a:text-primary prose-th:text-start">
+          <div className="article-body prose prose-slate lg:prose-lg max-w-none dark:prose-invert prose-headings:text-ink prose-a:text-steel prose-a:font-bold prose-th:text-start">
             <ReactMarkdown
               remarkPlugins={[remarkGfm]}
               remarkRehypeOptions={{
@@ -242,7 +244,7 @@ export default async function BlogArticlePage({
             </ReactMarkdown>
           </div>
 
-          <p className="mt-10 pt-6 border-t border-outline text-responsive-xs text-text-tertiary">
+          <p className="mt-10 border-t border-line pt-6 text-xs text-ink-3">
             {tIndex("rightsNotice", { year: String(new Date(post.date).getFullYear()) })}
           </p>
 
@@ -251,38 +253,38 @@ export default async function BlogArticlePage({
               id="download"
               href={post.download.file}
               download
-              className="scroll-mt-28 mt-10 flex items-center gap-3 p-5 rounded-2xl bg-primary/5 border-2 border-primary/30 hover:border-primary hover:shadow-elevation-2 transition-all"
+              className="mt-10 flex scroll-mt-28 items-center gap-3 rounded-[10px] border border-line-2 bg-canvas-2 p-5 transition-[transform,box-shadow,border-color] duration-200 hover:-translate-y-0.5 hover:border-steel hover:shadow-[0_8px_24px_-12px_rgba(22,25,29,0.2)]"
             >
-              <span className="flex items-center justify-center w-11 h-11 rounded-xl bg-primary/10 text-primary shrink-0">
-                <Download className="w-5 h-5" />
+              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-[8px] bg-steel-soft text-steel">
+                <Download className="h-5 w-5" />
               </span>
               <span className="flex flex-col">
-                <span className="text-responsive-base font-medium text-text-primary">
+                <span className="font-bold text-ink">
                   {tIndex("downloadLabel")}
-                  <span className="ms-2 text-responsive-sm text-text-tertiary uppercase">
+                  <span className="num ms-2 text-sm uppercase text-ink-3">
                     {post.download.lang}
                   </span>
                 </span>
-                <span className="text-responsive-sm text-text-tertiary mt-0.5">
+                <span className="mt-0.5 text-sm text-ink-2">
                   {tIndex("downloadHint")}
                 </span>
               </span>
             </a>
           )}
 
-          <div className="mt-12 text-center p-8 rounded-2xl bg-gradient-to-br from-primary/5 to-secondary/5 border border-outline">
-            <h2 className="text-responsive-2xl font-heading font-bold text-text-primary mb-2">
+          <div className="grid-hairline mt-12 rounded-[12px] bg-steel-dark p-8 text-center">
+            <h2 className="mb-2 text-2xl font-extrabold tracking-tight text-white">
               {tIndex("ctaTitle")}
             </h2>
-            <p className="text-responsive-base text-text-secondary mb-5">
+            <p className="mb-6 text-steel-light">
               {tIndex("ctaText")}
             </p>
             <Link
               href={`/${locale}/contact`}
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-primary text-white font-medium hover:bg-primary/90 transition-colors shadow-elevation-2"
+              className={cn(buttonClassName("steel", "md"), "group bg-white text-ink hover:bg-steel-light")}
             >
               {tIndex("ctaButton")}
-              <ArrowRight className="w-4 h-4 rtl:rotate-180" />
+              <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 rtl:rotate-180 rtl:group-hover:-translate-x-0.5" />
             </Link>
           </div>
         </div>
