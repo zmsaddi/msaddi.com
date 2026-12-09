@@ -1,11 +1,11 @@
 "use client";
 
-import { useTranslations } from "next-intl";
+import { useTranslations, useLocale } from "next-intl";
 import Link from "next/link";
 import Image from "next/image";
-import { useLocale } from "next-intl";
 import { motion } from "@/components/ui/motion";
-import { CheckCircle } from "lucide-react";
+import { CheckCircle2 } from "lucide-react";
+import { buttonClassName } from "@/components/ui/button";
 
 export function AboutSection() {
   const t = useTranslations("home.about");
@@ -19,64 +19,48 @@ export function AboutSection() {
   ];
 
   return (
-    <section className="section-padding bg-light-neutral dark:bg-metal-gray/10">
-      <div className="container-custom">
-        <div className="grid lg:grid-cols-2 gap-12 items-center">
-          {/* Image Side */}
+    <section className="bg-canvas py-16 md:py-24 lg:py-28">
+      <div className="mx-auto w-full max-w-[1400px] px-4 sm:px-6 md:px-8 lg:px-12">
+        <div className="grid items-center gap-12 lg:grid-cols-2">
+          {/* Image side */}
           <motion.div
-            initial={{ opacity: 0, x: -50 }}
+            initial={{ opacity: 0, x: -40 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
-            className="relative"
+            className="relative aspect-[4/3] overflow-hidden rounded-xl border border-line bg-steel"
           >
-            <div className="relative aspect-video rounded-lg overflow-hidden shadow-elevation-2">
-              <Image
-                src="/images/hero-metal-workshop.jpg"
-                alt={t("title")}
-                fill
-                quality={70}
-                sizes="(max-width: 1024px) 100vw, 50vw"
-                className="object-cover object-center"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-secondary/40 to-transparent" />
-            </div>
+            <Image
+              src="/images/hero-metal-workshop.jpg"
+              alt={t("title")}
+              fill
+              quality={70}
+              sizes="(max-width: 1024px) 100vw, 50vw"
+              className="object-cover object-center"
+            />
           </motion.div>
 
-          {/* Content Side */}
+          {/* Content side */}
           <motion.div
-            initial={{ opacity: 0, x: 50 }}
+            initial={{ opacity: 0, x: 40 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
-            <h2 className="text-responsive-3xl font-heading font-bold mb-4">
-              {t("title")}
-            </h2>
-            <h3 className="text-responsive-lg text-primary mb-6">
-              {t("subtitle")}
-            </h3>
-            <p className="text-metal-gray dark:text-silver-accent mb-8">
-              {t("description")}
-            </p>
+            <h2 className="text-3xl font-extrabold tracking-tight text-ink sm:text-4xl">{t("title")}</h2>
+            <p className="mt-3 text-lg font-bold text-steel">{t("subtitle")}</p>
+            <p className="mt-5 leading-relaxed text-ink-2">{t("description")}</p>
 
-            <ul className="space-y-3 mb-8">
+            <ul className="mt-8 space-y-3">
               {features.map((feature, index) => (
-                <motion.li
-                  key={index}
-                  initial={{ opacity: 0, x: 20 }}
-                  whileInView={{ opacity: 1, x: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 0.4, delay: index * 0.1 }}
-                  className="flex items-center gap-3"
-                >
-                  <CheckCircle className="h-5 w-5 text-primary flex-shrink-0" />
-                  <span className="text-metal-gray dark:text-light-neutral">{feature}</span>
-                </motion.li>
+                <li key={index} className="flex items-center gap-3">
+                  <CheckCircle2 className="h-5 w-5 flex-shrink-0 text-steel" />
+                  <span className="text-ink">{feature}</span>
+                </li>
               ))}
             </ul>
 
-            <Link href={`/${locale}/about`} className="btn-primary inline-flex">
+            <Link href={`/${locale}/about`} className={buttonClassName("ghost", "md", "mt-8")}>
               {t("cta")}
             </Link>
           </motion.div>

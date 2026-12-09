@@ -49,5 +49,48 @@
     "title": "Start Your Metal Fabrication Project",
     "subtitle": "Get custom laser cutting and sheet metal fabrication quotes",
     "button": "Request Free Quote"
+  },
+  "how": {
+    "eyebrow": "How it works",
+    "title": "From file to price in three steps",
+    "subtitle": "Upload your design — our system handles the rest.",
+    "step1": {
+      "title": "Upload your file",
+      "desc": "Send your part drawing as DXF, DWG, STEP or STL."
+    },
+    "step2": {
+      "title": "The system nests & calculates",
+      "desc": "Our nesting system lays the parts on the sheet and computes utilization, sheet count and cost."
+    },
+    "step3": {
+      "title": "Get your estimate",
+      "desc": "You receive an estimated price — and if it works for you, your order reaches us directly."
+    }
+  },
+  "estimate": {
+    "eyebrow": "Quick estimate",
+    "title": "Estimate your part",
+    "subtitle": "Upload your design file and we'll send you our estimate.",
+    "name": "Name",
+    "namePlaceholder": "Your full name",
+    "email": "Email",
+    "emailPlaceholder": "you@example.com",
+    "phone": "Phone",
+    "phonePlaceholder": "A number to reach you",
+    "note": "Note (optional)",
+    "notePlaceholder": "Material, thickness, quantity…",
+    "uploadTitle": "Upload design file",
+    "uploadHint": "Click to choose · up to 20 MB",
+    "supported": "Supported: DXF · DWG · STEP · STL · PDF",
+    "disclaimer": "Instant pricing is coming soon — for now we send you our estimate quickly, with no automated number.",
+    "submit": "Send request to us",
+    "sending": "Sending…",
+    "successTitle": "We received your request",
+    "successDesc": "Our estimate will reach your inbox shortly.",
+    "errorTitle": "Couldn't send",
+    "errorDesc": "Please try again or contact us directly.",
+    "fileRequired": "Please attach your design file.",
+    "fileTooLarge": "File exceeds 20 MB.",
+    "fileType": "Unsupported format. Use DXF, DWG, STEP, STL or PDF."
   }
 }
