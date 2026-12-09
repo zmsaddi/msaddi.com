@@ -36,6 +36,9 @@ yarn-error.log*
 # vercel
 .vercel
 
+# superpowers SDD scratch (plan workspace, ledger) — never committed
+/.superpowers/
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
