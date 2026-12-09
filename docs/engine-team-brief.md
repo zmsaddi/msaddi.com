@@ -106,3 +106,23 @@ The file `components/sections/home/estimate-card.tsx` is the closest live refere
 - The engine server will be a **separate secret host** on the owner's infrastructure, referenced only via a
   Vercel environment variable (URL + key) — never committed, never exposed to the browser. Cloudflare in front
   of the engine host is fine as long as the website reaches it server-side only.
+
+## 10. Authentication (online order accounts — owner decision 2026-12-09)
+
+Scope note: lead-capture forms (quote / estimate / contact) stay **login-free** — never gate lead capture
+behind sign-in. Auth applies only to the future online order-registration + tracking experience.
+
+Owner-chosen methods, ordered by cost (constraint: "highest tech at lowest cost"):
+
+1. **Google Sign-In — primary, most prominent button. Free.** Most customers log in here at zero cost.
+2. **Phone OTP via WhatsApp — secondary**, for users without Google only. The per-message OTP is the ONLY
+   recurring cost, so it fires rarely by design. Use **WhatsApp, not SMS** (cheaper + more reliable + widely
+   used in Syria); confirm final per-message price at build time. (Email magic-link was considered and dropped.)
+
+Implementation guidance:
+- Use a **managed auth backend** on its free tier (Supabase or Firebase) — no auth servers to run, no passwords
+  stored (lowest ops cost + lowest security liability).
+- Authentication is **completely separate from the engine**. The engine stays a black box on the owner's secret
+  host (see §9); accounts/order metadata live in the app DB. Login must never expose or touch engine internals.
+- Order specs (material / thickness / quantity / file) are still entered per order; the account only carries
+  identity + contact + order history, so returning customers skip re-typing contact details.
