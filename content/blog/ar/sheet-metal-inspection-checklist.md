@@ -1,7 +1,7 @@
 ---
 title: 10 أشياء افحصها قبل استلام القطع المعدنية
 slug: sheet-metal-inspection-checklist
-description: فحص أولي للصفائح المعدنية بعد القص والثني للمبتدئ.
+description: فحص أولي للصاج بعد القص والثني للمبتدئ.
 author: مسدّي للصناعات المعدنية
 lang: ar
 series: من التصميم إلى المصنع
@@ -24,11 +24,11 @@ cover_image: /images/blog/assets/10-01-dimension-check.svg
 
 ## 3. السماكة
 
-استخدم أداة قياس مناسبة؛ انتبه هل المطلوب سمك المعدن الأساسي أم السمك مع الطلاء. [1]
+استخدم أداة قياس مناسبة؛ انتبه هل المطلوب سمك المعدن الأساسي أم السمك مع الطلاء.
 
 ## 4. الأبعاد الخارجية
 
-قارن القراءة بالمقاس والسماحية. إذا طلب الرسم 100 ±0.5 مم فالمجال من 99.5 إلى 100.5 مم. [2]
+قارن القراءة بالمقاس والسماحية. إذا طلب الرسم 100 ±0.5 مم فالمجال من 99.5 إلى 100.5 مم.
 
 ![A: مقاس مطلوب 100 ±0.5 مم. B: قراءة تعليمية 100.3 مم تقع داخل المجال إذا كانت طريقة القياس مناسبة.](/images/blog/assets/10-01-dimension-check.svg)
 
@@ -55,21 +55,13 @@ cover_image: /images/blog/assets/10-01-dimension-check.svg
 
 ## 10. التركيب
 
-جرّب توافق الفتحات والأجزاء في نموذج التجميع عند الإمكان. لا تجبر القطع غير المتطابقة على التركيب. [3]
+جرّب توافق الفتحات والأجزاء في نموذج التجميع عند الإمكان. لا تجبر القطع غير المتطابقة على التركيب.
 
-![A: ثقوب الصفيحة. B: قطعة تثبيت مقابلة موضوعة عليها للتحقق من توافق مواضع الثقوب.](/images/blog/assets/10-02-assembly-check.svg)
+![A: ثقوب الصاج. B: قطعة تثبيت مقابلة موضوعة عليها للتحقق من توافق مواضع الثقوب.](/images/blog/assets/10-02-assembly-check.svg)
 
 
 ## الخلاصة العملية
 
 إذا وجدت اختلافًا فصوّر موضعه وسجل الرقم المطلوب والمقاس الفعلي ورقم القطعة. الفحص الأولي لا يغني عن الاختبارات المعتمدة للقطع الحاملة أو أوعية الضغط أو الأجزاء الحرجة.
 
-في مسدّي للصناعات المعدنية، يمكنك مناقشة متطلبات القطعة قبل تنفيذها. تعرّف على خدمات [قص الليزر](https://www.msaddi.com/ar/services/laser-cutting) و[ثني المعادن بمكابس CNC](https://www.msaddi.com/ar/services/cnc-bending).
-
-## مصادر المعلومات
-
-1. [Mitutoyo](https://www.mitutoyo.com/metrology-insights/mitutoyo-calipers-digital-dial-and-vernier-calipers-precision-measurement-tools-for-manufacturing/)
-2. [ASME](https://www.asme.org/codes-standards/find-codes-standards/dimensioning-and-tolerancing)
-3. [Protolabs](https://www.protolabs.com/resources/design-tips/5-design-tips-for-sheet-metal-assemblies/)
-
-*الرسوم من إعداد MSADDI.EST — تعليمية لا تصنيعية، والأمثلة الرقمية للتوضيح.*
+أرسل إلى مسدّي رسم قطعتك أو أبعادها ونوع المادة والكمية، لنؤكد إمكانية تنفيذ طلبك ونقدّم لك عرض السعر المناسب. تعرّف على خدمات [قص الليزر](https://www.msaddi.com/ar/services/laser-cutting) و[ثني المعادن بمكابس CNC](https://www.msaddi.com/ar/services/cnc-bending).
