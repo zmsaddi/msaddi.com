@@ -126,19 +126,19 @@
       "items": [
         {
           "q": "MSADDI lazerle maksimum kaç mm kesebilir?",
-          "a": "MSADDI.EST, Halep (Suriye) atölyesinde 6000×2500 mm fiber lazer tezgâhında sac metali 40 mm kalınlığa kadar ±0,1 mm hassasiyetle keser."
+          "a": "6000×2500 mm fiber lazer tezgâhında sacı 40 mm kalınlığa kadar, hassas kesim ve seri üretime yetecek ±0,1 mm hassasiyetle keseriz."
         },
         {
           "q": "Hangi malzemeleri lazerle kesebilirsiniz?",
-          "a": "Çelik, paslanmaz çelik, alüminyum, bakır ve bronz — demir ve demir dışı sac metalleri keseriz."
+          "a": "Çelik, paslanmaz çelik, alüminyum, bakır ve bronz — hem demir hem demir dışı metalleri keseriz."
         },
         {
           "q": "Lazer kesiminiz ne kadar hassas?",
-          "a": "Kesim hassasiyeti ±0,1 mm olup çapaksız temiz kenarlar sağlar; hassas parçalar ve seri üretim için uygundur."
+          "a": "±0,1 mm hassasiyetle, çapaksız temiz kenarlar elde ederiz; hassas parçalar ve seri üretim için uygundur."
         },
         {
-          "q": "Halep dışındaki müşterilere lazer kesim sunuyor musunuz?",
-          "a": "Evet. Halep, Suriye merkezliyiz ve Suriye, Türkiye ile Orta Doğu'ya hizmet veriyoruz. Çizimlerinizi WhatsApp, telefon (+963 944 244 604) veya e-posta (info@msaddi.com) ile gönderin."
+          "q": "Halep dışındaki müşterilere de lazer kesim sunuyor musunuz?",
+          "a": "Evet; atölyemiz Halep'te, ama nerede olursanız olun hizmet veriyoruz. Çiziminizi gönderin; fiyat teklifini WhatsApp, telefon (+963 944 244 604) ya da e-posta (info@msaddi.com) ile hızlıca iletelim."
         }
       ]
     }
@@ -254,23 +254,23 @@
       "button": "Teklif İste"
     },
     "faq": {
-      "title": "CNC Bükme — Sıkça Sorulan Sorular",
+      "title": "CNC Büküm — Sıkça Sorulan Sorular",
       "items": [
         {
-          "q": "Maksimum CNC bükme kapasiteniz nedir?",
-          "a": "CNC abkant presimiz 3200 mm çalışma boyunda 135 ton kuvvet sağlar; çeliği 20 mm kalınlığa kadar ±0,5° hassasiyetle büker."
+          "q": "CNC büküm kapasiteniz nedir?",
+          "a": "CNC abkant presimiz 3200 mm çalışma boyunda 135 ton kuvvet sunar; çeliği 20 mm kalınlığa kadar ±0,5° hassasiyetle büker."
         },
         {
           "q": "Hangi malzemeleri bükebilirsiniz?",
-          "a": "CNC abkant presimizde çelik, paslanmaz çelik ve alüminyum büküyoruz."
+          "a": "Çeliği, paslanmaz çeliği ve alüminyumu CNC abkant preste bükeriz."
         },
         {
-          "q": "En fazla kaç mm uzunluğunda parça bükebilirsiniz?",
-          "a": "Halep, Suriye'deki atölyemizde 135 tonluk preste 3200 mm bükme boyuna kadar."
+          "q": "Bükebileceğiniz en uzun parça nedir?",
+          "a": "135 tonluk preste 3200 mm büküm boyuna kadar — eksiz, tek bükümde."
         },
         {
-          "q": "CNC bükme için nasıl teklif alırım?",
-          "a": "Çizim veya numunelerinizi WhatsApp, telefon (+963 944 244 604) veya e-posta (info@msaddi.com) ile gönderin. Suriye, Türkiye ve Orta Doğu'ya hizmet veriyoruz."
+          "q": "CNC büküm için nasıl fiyat alırım?",
+          "a": "Çizimlerinizi ya da bir parça örneğini gönderin; fiyat ve termin ile dönelim. WhatsApp, telefon (+963 944 244 604) veya e-posta (info@msaddi.com) ile ulaşın."
         }
       ]
     }
@@ -384,23 +384,23 @@
       "button": "Teklif İste"
     },
     "faq": {
-      "title": "Flanş ve Bombeli Şekillendirme — Sıkça Sorulan Sorular",
+      "title": "Flanşlama ve Bombeleme — Sıkça Sorulan Sorular",
       "items": [
         {
-          "q": "Hangi boyutlarda flanş ve bombeleme yapabilirsiniz?",
-          "a": "2000 mm çapa kadar, 1–10 mm malzeme kalınlığında ve 30°–180° şekillendirme açılarında flanş ve bombeli kapak üretiriz."
+          "q": "Hangi ölçülerde flanşlama ve bombeleme yapabilirsiniz?",
+          "a": "Flanşlama ve bombelemeyi (kenar ve tabla şekillendirme) 2000 mm çapa kadar, 1–10 mm kalınlıkta ve 30°–180° şekillendirme açılarında yaparız."
         },
         {
           "q": "Hangi malzemeleri flanşlayıp bombeleyebilirsiniz?",
           "a": "Çelik, paslanmaz çelik, alüminyum ve bakır."
         },
         {
-          "q": "Flanş ve bombeleme nerelerde kullanılır?",
-          "a": "Tanklar, basınçlı kaplar ve kazanlar için bombeli kapaklar ve flanşlı başlıklar şekillendirmede kullanılır."
+          "q": "Flanşlama ve bombeleme nerede kullanılır?",
+          "a": "Tank, basınçlı kap, kazan ve benzeri ürünler için bombeli tablalar ve kenarlar şekillendirmede kullanılır."
         },
         {
-          "q": "Flanş ve bombeleme hizmetini nerede sunuyorsunuz?",
-          "a": "Halep, Suriye atölyemizden; Suriye, Türkiye ve Orta Doğu'ya hizmet veriyoruz. WhatsApp, telefon (+963 944 244 604) veya e-posta (info@msaddi.com)."
+          "q": "Flanşlama ve bombeleme hizmetini nerede sunuyorsunuz?",
+          "a": "Halep'teki atölyemizde yaparız, ama nerede olursanız olun yanınızdayız. WhatsApp, telefon (+963 944 244 604) veya e-posta (info@msaddi.com) ile ulaşın."
         }
       ]
     }
@@ -551,23 +551,23 @@
       "button": "Projenizi Başlatın"
     },
     "faq": {
-      "title": "Özel Metal İmalat — Sıkça Sorulan Sorular",
+      "title": "Özel İmalat — Sıkça Sorulan Sorular",
       "items": [
         {
           "q": "Özel metal imalatınız neleri kapsar?",
-          "a": "Uçtan uca sac metal imalatı: lazer kesim, CNC bükme, flanş ve bombeleme, kaynak, montaj ve yüzey işlem — çizimlerinize göre."
+          "a": "Uçtan uca sac imalatı: lazer kesim, CNC büküm, flanşlama ve bombeleme, kaynak, montaj ve son işlem — çizimlerinize göre."
         },
         {
           "q": "Kendi çizimlerimden parça üretebilir misiniz?",
-          "a": "Evet. CAD dosyası veya çizim gönderin; çelik, paslanmaz çelik, alüminyum, bakır veya bronzdan spesifikasyona göre üretelim."
+          "a": "Evet. CAD dosyalarınızı ya da çizimlerinizi gönderin; çeliği, paslanmaz çeliği, alüminyumu, bakırı veya bronzu spesifikasyona göre işleyelim."
         },
         {
           "q": "Hangi sektörlere hizmet veriyorsunuz?",
-          "a": "İnşaat, imalat, otomotiv, HVAC, enerji ve genel sanayi."
+          "a": "İnşaat, imalat, otomotiv, iklimlendirme (HVAC), enerji ve genel sanayi."
         },
         {
-          "q": "Neredesiniz ve nasıl teklif alırım?",
-          "a": "Halep, Suriye'deyiz; Suriye, Türkiye ve Orta Doğu'ya hizmet veriyoruz. WhatsApp, telefon (+963 944 244 604) veya e-posta (info@msaddi.com) ile teklif isteyin."
+          "q": "Neredesiniz ve nasıl fiyat alırım?",
+          "a": "Merkezimiz Halep'te, ama nerede olursanız olun hizmet veriyoruz. Fiyat teklifini WhatsApp, telefon (+963 944 244 604) ya da e-posta (info@msaddi.com) ile isteyin."
         }
       ]
     }
