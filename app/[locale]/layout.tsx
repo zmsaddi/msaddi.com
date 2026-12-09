@@ -1,4 +1,4 @@
-import { Inter, Cairo, Tajawal } from "next/font/google";
+import { Inter, Cairo, Tajawal, Almarai, IBM_Plex_Mono } from "next/font/google";
 import { MotionConfig } from "framer-motion";
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages, getTranslations, unstable_setRequestLocale } from "next-intl/server";
@@ -46,6 +46,26 @@ const tajawal = Tajawal({
   adjustFontFallback: false,
 });
 
+// Redesign 2026-12 · Almarai — primary typeface (Arabic + Latin), headings + body.
+const almarai = Almarai({
+  weight: ["400", "700", "800"],
+  subsets: ["arabic"],
+  display: "swap",
+  variable: "--font-almarai",
+  preload: true,
+  fallback: ["Inter", "system-ui", "sans-serif"],
+});
+
+// Redesign 2026-12 · IBM Plex Mono — numbers, measurements and prices (.num).
+const plexMono = IBM_Plex_Mono({
+  weight: ["400", "500", "600"],
+  subsets: ["latin"],
+  display: "swap",
+  variable: "--font-mono",
+  preload: false,
+  fallback: ["ui-monospace", "monospace"],
+});
+
 // Pre-render all locales at build time (static generation + CDN caching).
 export function generateStaticParams() {
   return locales.map((locale) => ({ locale }));
@@ -73,7 +93,7 @@ export default async function LocaleLayout({
     <html
       lang={locale}
       dir={dir}
-      className={`${inter.variable} ${cairo.variable} ${tajawal.variable}`}
+      className={`${almarai.variable} ${plexMono.variable} ${inter.variable} ${cairo.variable} ${tajawal.variable}`}
       suppressHydrationWarning
     >
       <head>
@@ -89,7 +109,7 @@ export default async function LocaleLayout({
           <style>{`[style*="opacity:0"],[style*="opacity: 0"]{opacity:1!important}`}</style>
         </noscript>
       </head>
-      <body className="font-inter antialiased min-h-screen flex flex-col bg-surface-light">
+      <body className="font-almarai antialiased min-h-screen flex flex-col bg-canvas">
         <NextIntlClientProvider locale={locale} messages={messages}>
           <MotionConfig reducedMotion="user">
             <ThemeProvider

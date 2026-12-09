@@ -48,6 +48,24 @@ const config: Config = {
         "dark-base": "#0E1114",
         "light-neutral": "#FAFAFA",
         "silver-accent": "#9FA3A7",
+
+        // ── Redesign 2026-12 · steel/charcoal neutral palette (architectural luxury)
+        //    Added alongside MD3; MD3 tokens removed in Task 9 after full migration.
+        ink: "#16191D",       // primary text (charcoal)
+        "ink-2": "#565D65",   // secondary text
+        "ink-3": "#969DA5",   // muted text
+        line: "#E3E6EA",      // hairline borders
+        "line-2": "#D3D8DE",  // stronger borders
+        card: "#FFFFFF",      // card surface
+        canvas: "#F4F5F7",    // page background
+        "canvas-2": "#EBEDF0",// alt background band
+        steel: {
+          DEFAULT: "#4E5B68", // steel accent
+          dark: "#36414C",    // dark steel (dark bands)
+          light: "#C3CCD5",   // polished steel on dark backgrounds
+          soft: "rgba(78,91,104,0.10)", // steel tint fill
+        },
+        ok: "#4F7A3A",        // muted success (estimate confirmations)
       },
       fontFamily: {
         // Material Design 3 Typography
@@ -57,6 +75,9 @@ const config: Config = {
         // Legacy (backward compatibility)
         heading: ["var(--font-inter)", "var(--font-cairo)", "sans-serif"],
         body: ["var(--font-inter)", "var(--font-tajawal)", "sans-serif"],
+        // Redesign 2026-12 · Almarai (headings + body), IBM Plex Mono (numbers)
+        almarai: ["var(--font-almarai)", "var(--font-inter)", "sans-serif"],
+        mono: ["var(--font-mono)", "ui-monospace", "SFMono-Regular", "monospace"],
       },
       fontSize: {
         // Material 3 Type Scale

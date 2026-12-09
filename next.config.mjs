@@ -5,6 +5,9 @@ const withNextIntl = createNextIntlPlugin('./i18n/request.ts');
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
+  // 🔒 Engine security: never ship source maps to the browser — no client code,
+  //    logic, or variable names are reverse-engineerable from production bundles.
+  productionBrowserSourceMaps: false,
   images: {
     formats: ['image/avif', 'image/webp'],
     // All images are served locally from /public, so no remote hosts are

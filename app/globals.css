@@ -63,6 +63,11 @@
     overflow-x: hidden;
   }
 
+  /* Redesign 2026-12 · Arabic pages lead with Almarai, then Inter, then sans. */
+  html[lang="ar"] body {
+    font-family: var(--font-almarai), "Inter", sans-serif;
+  }
+
   /* RTL Support - but numbers stay LTR */
   [dir="rtl"] {
     @apply text-right;
@@ -240,6 +245,31 @@
   /* Loading spinner */
   .spinner {
     @apply inline-block w-6 h-6 border-2 border-primary border-t-transparent rounded-full animate-spin;
+  }
+
+  /* ── Redesign 2026-12 · design-system utilities ───────────────────────── */
+
+  /* Numbers / measurements / prices: IBM Plex Mono, tabular, always LTR
+     and isolated so they read correctly inside RTL Arabic sentences. */
+  .num {
+    font-family: var(--font-mono), ui-monospace, monospace;
+    font-variant-numeric: tabular-nums lining-nums;
+    font-feature-settings: "tnum" 1, "lnum" 1;
+    direction: ltr;
+    unicode-bidi: isolate;
+  }
+
+  /* Small steel label above a heading (works in Arabic + Latin). */
+  .eyebrow {
+    @apply inline-flex items-center gap-2 text-[13px] font-bold uppercase tracking-[0.08em] text-steel;
+  }
+
+  /* Faint hairline grid, used as a texture on dark steel bands. */
+  .grid-hairline {
+    background-image:
+      linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+    background-size: 56px 56px;
   }
 }
 
