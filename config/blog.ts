@@ -35,6 +35,16 @@ export interface BlogPostMeta {
 // established library rather than a single same-day drop.
 export const BLOG_POSTS: BlogPostMeta[] = [
   {
+    slug: "how-to-choose-stainless-steel",
+    date: "2026-12-09",
+    service: "custom-fabrication",
+    image: "/images/demo/service-custom-fabrication-demo.webp",
+    download: {
+      file: "/downloads/msaddi-stainless-steel-guide-ar.pdf",
+      lang: "ar",
+    },
+  },
+  {
     slug: "sheet-metal-beginner-glossary",
     date: "2026-10-19",
     service: "custom-fabrication",
@@ -141,10 +151,6 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     date: "2026-03-12",
     service: "custom-fabrication",
     image: "/images/blog/covers/stainless-steel-304-vs-316.webp",
-    download: {
-      file: "/downloads/msaddi-stainless-steel-guide-ar.pdf",
-      lang: "ar",
-    },
   },
   {
     slug: "flanging-and-dishing-explained",
