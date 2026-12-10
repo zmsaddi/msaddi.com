@@ -109,8 +109,16 @@ export default async function LocaleLayout({
             </ThemeProvider>
           </MotionConfig>
           <GoogleAnalytics />
-          <Analytics mode={process.env.NODE_ENV === "production" ? "production" : "development"} />
-          <SpeedInsights />
+          {/* Vercel Analytics & Speed Insights serve their scripts from /_vercel/*,
+              which only exists on Vercel. Rendering them elsewhere (local dev,
+              `next start`) just logs "Failed to load script" to the console, so
+              gate them to Vercel deployments to keep the console clean. */}
+          {process.env.VERCEL ? (
+            <>
+              <Analytics />
+              <SpeedInsights />
+            </>
+          ) : null}
         </NextIntlClientProvider>
       </body>
     </html>
