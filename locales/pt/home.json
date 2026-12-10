@@ -2,47 +2,98 @@
   "hero": {
     "title": "Serviços de Corte a Laser de Precisão",
     "subtitle": "Excelência em Fabricação de Chapa Metálica",
-    "description": "Líder em fabricação de metais na Síria com corte a laser avançado até 40mm, dobra CNC 135T/3200mm e soluções de chapa personalizadas para aplicações industriais",
+    "description": "Líder em fabricação de metal na Síria, com corte a laser avançado até 40mm, dobragem CNC 135T/3200mm e soluções personalizadas em chapa metálica para aplicações industriais",
+    "imageAlt": "Oficina de fabricação de metal MSADDI — Serviços profissionais de corte a laser, Alepo, Síria",
     "cta1": "Obter Orçamento Grátis",
     "cta2": "Ver Serviços",
     "stats": {
-      "years": "60+ anos",
-      "yearsLabel": "Experiência em fabricação de metais",
-      "projects": "40mm",
-      "projectsLabel": "Espessura máx. de corte",
+      "years": "60+",
+      "yearsLabel": "Anos de experiência",
+      "cuttingArea": "6000×2500",
+      "cuttingAreaLabel": "Área de corte",
+      "bendingForce": "135T",
+      "bendingForceLabel": "Força de dobragem",
       "satisfaction": "Prioridade",
-      "satisfactionLabel": "Satisfação do cliente"
+      "satisfactionLabel": "Satisfação do cliente",
+      "projects": "40mm",
+      "projectsLabel": "Espessura máx. de corte"
     }
   },
   "about": {
-    "title": "MSADDI.EST - Fabricação de Metais Síria",
+    "title": "MSADDI.EST - Fabricação de Metal na Síria",
     "subtitle": "Serviços líderes em fabricação de chapa e corte a laser",
-    "description": "MSADDI.EST especializada em fabricação industrial de metais, oferecendo serviços de corte a laser para aço inoxidável, alumínio, cobre e latão. Nossas capacidades de corte a laser 6000×2500mm e máquinas de dobra CNC 135T produzem peças metálicas precisas para as indústrias de construção, automotiva e manufatura em Aleppo e Síria.",
+    "description": "A MSADDI.EST é especializada em fabricação industrial de metal, oferecendo serviços de corte a laser para aço inoxidável, alumínio, cobre e latão. A nossa capacidade de corte a laser de 6000x2500mm e as máquinas de dobragem CNC de 135T produzem peças metálicas de precisão para os setores da construção, automóvel e fabrico em Alepo e em toda a Síria.",
     "features": {
-      "quality": "Fabricação de metais certificada international quality",
-      "technology": "Tecnologia de corte a laser 40mm",
-      "team": "Especialistas em fabricação de metais",
-      "delivery": "Entrega rápida e pontual"
+      "quality": "Fabricação de metal de qualidade superior",
+      "technology": "Tecnologia de corte a laser até 40mm",
+      "team": "Especialistas em fabricação de metal",
+      "delivery": "Prazos e entregas rápidos"
     },
-    "cta": "Descobrir nossas capacidades"
+    "cta": "Descubra as nossas capacidades"
   },
   "services": {
-    "title": "Serviços de Fabricação de Metais",
-    "subtitle": "Corte a laser, dobra CNC e soluções de chapa personalizadas",
+    "title": "Serviços de Fabricação de Metal",
+    "subtitle": "Corte a laser, dobragem CNC e soluções personalizadas em chapa",
     "learnMore": "Saber mais"
   },
   "capabilities": {
-    "title": "Capacidades Avançadas de Processamento de Metais",
-    "subtitle": "Corte a laser 6000×2500mm e prensa CNC 135T",
-    "description": "Instalação completa de fabricação de metais que processa aço inoxidável até 40mm, placas de alumínio e peças metálicas personalizadas com alta precisão para aplicações industriais"
+    "title": "Capacidades Avançadas de Processamento de Metal",
+    "subtitle": "Corte a laser 6000x2500mm e prensa dobradeira CNC 135T",
+    "description": "Unidade completa de fabricação de metal que processa aço inoxidável até 40mm, chapas de alumínio e peças metálicas personalizadas com tolerâncias de precisão para aplicações industriais"
   },
   "clients": {
-    "title": "Parceiro confiável de fabricação de metais na Síria",
-    "subtitle": "Atendendo às indústrias de construção, automotiva e manufatura com soluções de chapa metálica de alta qualidade"
+    "title": "Parceiro de confiança em fabricação de metal na Síria",
+    "subtitle": "Ao serviço dos setores da construção, automóvel e fabrico, com soluções de chapa metálica de qualidade"
   },
   "cta": {
-    "title": "Comece seu projeto de fabricação de metais",
+    "title": "Inicie o seu projeto de fabricação de metal",
     "subtitle": "Obtenha orçamentos personalizados de corte a laser e fabricação de chapa",
     "button": "Solicitar orçamento grátis"
+  },
+  "how": {
+    "eyebrow": "Como funciona",
+    "title": "Do ficheiro ao preço em três passos",
+    "subtitle": "Carregue o seu desenho — o nosso sistema trata do resto.",
+    "step1": {
+      "title": "Carregue o seu ficheiro",
+      "desc": "Envie o desenho da peça em DXF, DWG, STEP ou STL."
+    },
+    "step2": {
+      "title": "O sistema encaixa e calcula",
+      "desc": "O nosso sistema de encaixe dispõe as peças na chapa e calcula o aproveitamento, o número de chapas e o custo."
+    },
+    "step3": {
+      "title": "Receba a sua estimativa",
+      "desc": "Recebe um preço estimado — e, se lhe convier, a sua encomenda chega-nos diretamente."
+    }
+  },
+  "estimate": {
+    "eyebrow": "Estimativa rápida",
+    "title": "Estime a sua peça",
+    "subtitle": "Carregue o ficheiro do seu desenho e enviamos-lhe a nossa estimativa.",
+    "name": "Nome",
+    "namePlaceholder": "O seu nome completo",
+    "email": "E-mail",
+    "emailPlaceholder": "nome@exemplo.com",
+    "phone": "Telefone",
+    "phonePlaceholder": "Um número para o contactarmos",
+    "note": "Nota (opcional)",
+    "notePlaceholder": "Material, espessura, quantidade…",
+    "uploadTitle": "Carregar ficheiros de desenho",
+    "uploadHint": "Clique para escolher um ou mais · até 20 MB cada",
+    "addMore": "Adicionar mais ficheiros",
+    "tooManyFiles": "Máximo de 10 ficheiros.",
+    "totalTooLarge": "O tamanho total dos ficheiros excede 40 MB.",
+    "supported": "Suportados: DXF · DWG · STEP · STL · PDF",
+    "disclaimer": "O preço instantâneo chega em breve — por agora, enviamos-lhe a nossa estimativa rapidamente, sem número automático.",
+    "submit": "Enviar-nos o pedido",
+    "sending": "A enviar…",
+    "successTitle": "Recebemos o seu pedido",
+    "successDesc": "A nossa estimativa chegará à sua caixa de entrada em breve.",
+    "errorTitle": "Não foi possível enviar",
+    "errorDesc": "Por favor, tente novamente ou contacte-nos diretamente.",
+    "fileRequired": "Por favor, anexe o ficheiro do seu desenho.",
+    "fileTooLarge": "O ficheiro excede 20 MB.",
+    "fileType": "Formato não suportado. Use DXF, DWG, STEP, STL ou PDF."
   }
 }

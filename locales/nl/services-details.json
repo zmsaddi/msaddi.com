@@ -1,0 +1,575 @@
+{
+  "laserCutting": {
+    "meta": {
+      "title": "Lasersnijdiensten - MSADDI | MSADDI.EST",
+      "description": "Hoogprecieze lasersnijdiensten tot 40mm dikte met een werkoppervlak van 6000×2500mm. Geavanceerde fiberlasertechnologie voor metalen in Aleppo, Syrië."
+    },
+    "hero": {
+      "title": "Lasersnijden",
+      "subtitle": "Geavanceerde snijtechnologie met hoge precisie",
+      "description": "Wij bieden lasersnijdiensten met de nieuwste fiberlasertechnologie voor materialen tot 40mm dik met een werkoppervlak van 6000×2500mm"
+    },
+    "features": {
+      "title": "Kenmerken van de lasersnijdienst",
+      "items": {
+        "precision": {
+          "title": "Superieure precisie",
+          "description": "Snijnauwkeurigheid tot ±0.1mm met schone snijkanten"
+        },
+        "capacity": {
+          "title": "Grote capaciteit",
+          "description": "Werkoppervlak van 6000×2500mm en dikte tot 40mm"
+        },
+        "speed": {
+          "title": "Hoge snelheid",
+          "description": "Hoge productiviteit met constante kwaliteit"
+        },
+        "materials": {
+          "title": "Materiaalveelzijdigheid",
+          "description": "Snijden van alle soorten ferro- en non-ferrometalen"
+        }
+      }
+    },
+    "specs": {
+      "title": "Technische specificaties",
+      "maxThickness": "Maximale dikte",
+      "workArea": "Werkoppervlak",
+      "laserType": "Lasertype",
+      "precision": "Precisie",
+      "materials": "Ondersteunde materialen",
+      "values": {
+        "thickness": "40mm",
+        "area": "6000×2500mm",
+        "type": "Fiberlaser",
+        "precisionValue": "±0.1mm",
+        "materialsList": "Staal, roestvast staal, aluminium, koper, brons"
+      }
+    },
+    "applications": {
+      "title": "Toepassingen en sectoren",
+      "description": "Onze lasersnijdiensten zijn ideaal voor uiteenlopende sectoren en toepassingen",
+      "items": {
+        "automotive": "Automobielcomponenten en -onderdelen",
+        "construction": "Bouw en architectonisch metaalwerk",
+        "manufacturing": "Industriële productie en machinebouw",
+        "hvac": "HVAC-systemen en luchtkanalen",
+        "aerospace": "Precisiecomponenten voor de luchtvaart",
+        "custom": "Plaatbewerkingsprojecten op maat"
+      }
+    },
+    "process": {
+      "title": "Ons proces",
+      "description": "Professionele workflow van ontwerp tot levering",
+      "steps": {
+        "design": {
+          "title": "Ontwerpbeoordeling",
+          "description": "Wij beoordelen uw CAD-bestanden en specificaties om optimale snijparameters te waarborgen"
+        },
+        "optimization": {
+          "title": "Materiaaloptimalisatie",
+          "description": "Efficiënte nestingalgoritmen om materiaalverlies en kosten te minimaliseren"
+        },
+        "cutting": {
+          "title": "Precisiesnijden",
+          "description": "Ultramodern fiberlasersnijden met realtime kwaliteitsbewaking"
+        },
+        "inspection": {
+          "title": "Kwaliteitsinspectie",
+          "description": "Grondige inspectie om te garanderen dat de onderdelen aan uw exacte specificaties voldoen"
+        },
+        "delivery": {
+          "title": "Snelle levering",
+          "description": "Tijdige levering met zorgvuldige verpakking om uw onderdelen te beschermen"
+        }
+      }
+    },
+    "advantages": {
+      "title": "Waarom kiezen voor onze lasersnijdiensten",
+      "items": {
+        "noContact": {
+          "title": "Contactloos snijden",
+          "description": "Lasersnijden is een contactloos proces, waardoor gereedschapsslijtage en materiaalvervorming worden uitgesloten"
+        },
+        "flexibility": {
+          "title": "Ontwerpflexibiliteit",
+          "description": "Complexe vormen en fijne ontwerpen kunnen moeiteloos worden gesneden"
+        },
+        "speed": {
+          "title": "Snelle doorlooptijd",
+          "description": "Hoge snijsnelheden betekenen kortere levertijden voor uw projecten"
+        },
+        "quality": {
+          "title": "Constante kwaliteit",
+          "description": "Computergestuurde precisie zorgt voor herhaalbaarheid over alle onderdelen"
+        },
+        "minimal": {
+          "title": "Minimale nabewerking",
+          "description": "Schone sneden verminderen of elimineren de noodzaak van secundaire bewerkingen"
+        },
+        "versatile": {
+          "title": "Materiaalveelzijdigheid",
+          "description": "Werkt met diverse metaalsoorten en diktes"
+        }
+      }
+    },
+    "gallery": {
+      "title": "Projectgalerij",
+      "imageAlt": "Voorbeelden van lasersnijwerk - MSADDI"
+    },
+    "cta": {
+      "title": "Lasersnijdiensten nodig?",
+      "description": "Vraag een gratis offerte voor uw project",
+      "button": "Offerte aanvragen"
+    },
+    "faq": {
+      "title": "Lasersnijden — Veelgestelde vragen",
+      "items": [
+        {
+          "q": "Wat is de maximale dikte die MSADDI kan lasersnijden?",
+          "a": "Wij snijden met de laser tot 40 mm dik op een fiberlasertafel van 6000×2500 mm, met een precisie van ±0.1 mm — voldoende voor precieze onderdelen en productieseries."
+        },
+        {
+          "q": "Welke materialen kunt u lasersnijden?",
+          "a": "Wij snijden met de laser staal, roestvast staal, aluminium, koper en brons — zowel ferro- als non-ferroplaatwerk."
+        },
+        {
+          "q": "Hoe nauwkeurig is uw lasersnijden?",
+          "a": "De snijnauwkeurigheid is ±0.1 mm met schone, braamvrije snijkanten, geschikt voor precisieonderdelen en productieseries."
+        },
+        {
+          "q": "Biedt u lasersnijden aan voor klanten buiten Aleppo?",
+          "a": "Ja; wij zijn gevestigd in Aleppo en bedienen klanten waar zij zich ook bevinden. Stuur uw tekening voor een offerte via WhatsApp, telefoon (+963 944 244 604) of e-mail (info@msaddi.com)."
+        }
+      ]
+    }
+  },
+  "cncBending": {
+    "meta": {
+      "title": "CNC-kantdiensten - MSADDI | MSADDI.EST",
+      "description": "Professionele CNC-kantdiensten met een capaciteit van 135T/3200mm. Precies metaalkanten met CNC-technologie in Aleppo, Syrië."
+    },
+    "hero": {
+      "title": "CNC-kanten",
+      "subtitle": "Precies kanten met volledige digitale besturing",
+      "description": "Wij bieden metaalkantdiensten met CNC-technologie met 135T kracht en 3200mm kantlengte met hoge precisie"
+    },
+    "features": {
+      "title": "Kenmerken van de CNC-kantdienst",
+      "items": {
+        "precision": {
+          "title": "Hoeknauwkeurigheid",
+          "description": "Nauwkeurig kanten met vooraf bepaalde hoeken tot ±0.5°"
+        },
+        "capacity": {
+          "title": "Hoge kracht",
+          "description": "135T kantkracht met 3200mm werklengte"
+        },
+        "automation": {
+          "title": "Volledige automatisering",
+          "description": "CNC-besturing voor consistente en herhaalbare productie"
+        },
+        "flexibility": {
+          "title": "Hoge flexibiliteit",
+          "description": "In staat om complexe vormen met meerdere hoeken te kanten"
+        }
+      }
+    },
+    "specs": {
+      "title": "Technische specificaties",
+      "bendingForce": "Kantkracht",
+      "workLength": "Werklengte",
+      "maxThickness": "Maximale dikte",
+      "precision": "Precisie",
+      "materials": "Ondersteunde materialen",
+      "values": {
+        "force": "135T",
+        "length": "3200mm",
+        "thickness": "20mm (staal)",
+        "precisionValue": "±0.5°",
+        "materialsList": "Staal, roestvast staal, aluminium"
+      }
+    },
+    "capabilities": {
+      "title": "Kantmogelijkheden",
+      "description": "Geavanceerde kantbanktechnologie voor uiteenlopende toepassingen",
+      "items": {
+        "airBending": "Vrij kanten voor diverse materialen",
+        "bottomBending": "Op maat kanten voor scherpe hoeken",
+        "coining": "Doordrukken voor precisieonderdelen",
+        "hemming": "Overzetten voor randafwerking",
+        "offset": "Verspringend kanten voor complexe profielen",
+        "wipe": "Zwenkkanten voor kleine radii"
+      }
+    },
+    "process": {
+      "title": "Ons kantproces",
+      "description": "Deskundige aanpak van metaalvormen",
+      "steps": {
+        "design": {
+          "title": "Engineeringanalyse",
+          "description": "Beoordeling van het onderdeelontwerp voor de kantvolgorde en gereedschapskeuze"
+        },
+        "setup": {
+          "title": "CNC-programmering",
+          "description": "Precieze programmering van alle kantparameters en hoeken"
+        },
+        "forming": {
+          "title": "CNC-vormen",
+          "description": "Geautomatiseerd kanten met realtime hoekcontrole"
+        },
+        "inspection": {
+          "title": "Maatcontrole",
+          "description": "Uitgebreide meting om de nauwkeurigheid te waarborgen"
+        }
+      }
+    },
+    "advantages": {
+      "title": "Voordelen van CNC-kanten",
+      "items": {
+        "repeatability": {
+          "title": "Perfecte herhaalbaarheid",
+          "description": "CNC-besturing zorgt elke keer voor identieke onderdelen"
+        },
+        "complex": {
+          "title": "Complexe geometrieën",
+          "description": "Meerdere buigingen in één opstelling zonder herpositioneren"
+        },
+        "efficiency": {
+          "title": "Hoge efficiëntie",
+          "description": "Snellere instelling en productie vergeleken met handmatig kanten"
+        },
+        "precision": {
+          "title": "Superieure precisie",
+          "description": "Nauwe toleranties en consistente hoeken over alle onderdelen"
+        }
+      }
+    },
+    "gallery": {
+      "title": "Projectgalerij",
+      "imageAlt": "Voorbeelden van CNC-kantwerk - MSADDI"
+    },
+    "cta": {
+      "title": "CNC-kantdiensten nodig?",
+      "description": "Vraag een gratis offerte voor uw project",
+      "button": "Offerte aanvragen"
+    },
+    "faq": {
+      "title": "CNC-kanten — Veelgestelde vragen",
+      "items": [
+        {
+          "q": "Wat is uw maximale CNC-kantcapaciteit?",
+          "a": "Onze CNC-kantbank levert 135 ton kracht over een werklengte van 3200 mm en kant staal tot 20 mm dik met een nauwkeurigheid van ±0.5°."
+        },
+        {
+          "q": "Welke materialen kunt u kanten?",
+          "a": "Wij kanten plaat en platen van staal, roestvast staal en aluminium op onze CNC-kantbank."
+        },
+        {
+          "q": "Hoe lang kan het onderdeel zijn dat u kant?",
+          "a": "Tot 3200 mm kantlengte op een kantbank van 135 ton — in één buiging, zonder naden."
+        },
+        {
+          "q": "Hoe krijg ik een offerte voor CNC-kanten?",
+          "a": "Stuur uw tekeningen of een voorbeeld van het onderdeel en wij komen terug met de prijs en de levertijd. Bereik ons via WhatsApp, telefoon (+963 944 244 604) of e-mail (info@msaddi.com)."
+        }
+      ]
+    }
+  },
+  "flangingDishing": {
+    "meta": {
+      "title": "Flens- en boldiensten - MSADDI | MSADDI.EST",
+      "description": "Professionele flens- en boldiensten voor metalen. Precies randvormen en metaalvormen in Aleppo, Syrië."
+    },
+    "hero": {
+      "title": "Flensen en bollen",
+      "subtitle": "Professioneel vormen van metaalranden",
+      "description": "Wij bieden gespecialiseerde flens- en boldiensten voor het precies vormen en buigen van metaalranden met hoge nauwkeurigheid"
+    },
+    "features": {
+      "title": "Kenmerken van de flens- en boldienst",
+      "items": {
+        "flanging": {
+          "title": "Precies flensen",
+          "description": "Vormen en buigen van metaalranden onder opgegeven hoeken"
+        },
+        "dishing": {
+          "title": "Deskundig bollen",
+          "description": "Creëren van ronde en holle krommingen"
+        },
+        "quality": {
+          "title": "Hoge kwaliteit",
+          "description": "Uitstekende oppervlakteafwerking zonder vervorming"
+        },
+        "custom": {
+          "title": "Oplossingen op maat",
+          "description": "Ontwerpen op maat voor elke industriële toepassing"
+        }
+      }
+    },
+    "specs": {
+      "title": "Technische specificaties",
+      "flangeAngle": "Flenshoek",
+      "maxDiameter": "Maximale diameter",
+      "thickness": "Diktebereik",
+      "materials": "Ondersteunde materialen",
+      "values": {
+        "angle": "30°-180°",
+        "diameter": "2000mm",
+        "thicknessValue": "1-10mm",
+        "materialsList": "Staal, roestvast staal, aluminium, koper"
+      }
+    },
+    "applications": {
+      "title": "Toepassingen",
+      "description": "Ideaal voor uiteenlopende industriële eisen",
+      "items": {
+        "tanks": "Opslagtanks en drukvaten",
+        "heads": "Bolle bodems en einddoppen",
+        "containers": "Industriële containers en trechters",
+        "ductwork": "HVAC- en industriële luchtkanalen",
+        "architectural": "Architectonische metaalelementen",
+        "custom": "Op maat gevormde componenten"
+      }
+    },
+    "process": {
+      "title": "Vormproces",
+      "description": "Metaalvormtechniek in twee fasen",
+      "steps": {
+        "design": {
+          "title": "Ontwerpbeoordeling",
+          "description": "Evaluatie van de onderdeelgeometrie en materiaaleisen"
+        },
+        "dishing": {
+          "title": "Bolbewerking",
+          "description": "Vormen van de koepel- of bolvorm met een hydraulische pers"
+        },
+        "flanging": {
+          "title": "Flensbewerking",
+          "description": "Creëren van de flens of rand onder de opgegeven hoek"
+        },
+        "finishing": {
+          "title": "Oppervlakteafwerking",
+          "description": "Laatste afwerking voor een glad, professioneel uiterlijk"
+        }
+      }
+    },
+    "advantages": {
+      "title": "Voordelen van de dienst",
+      "items": {
+        "structural": {
+          "title": "Structurele integriteit",
+          "description": "Verbeterde sterkte en stijfheid van gevormde onderdelen"
+        },
+        "seamless": {
+          "title": "Naadloos vormen",
+          "description": "Constructie uit één stuk zonder lassen"
+        },
+        "versatility": {
+          "title": "Ontwerpveelzijdigheid",
+          "description": "Diverse vormen, waaronder vlak, conisch en elliptisch"
+        },
+        "economy": {
+          "title": "Kostenefficiënt",
+          "description": "Efficiënt proces dat materiaalverlies vermindert"
+        }
+      }
+    },
+    "gallery": {
+      "title": "Projectgalerij",
+      "imageAlt": "Voorbeelden van flens- en bolwerk - MSADDI"
+    },
+    "cta": {
+      "title": "Flens- en boldiensten nodig?",
+      "description": "Vraag een gratis offerte voor uw project",
+      "button": "Offerte aanvragen"
+    },
+    "faq": {
+      "title": "Flensen en bollen — Veelgestelde vragen",
+      "items": [
+        {
+          "q": "Welke maten kunt u flensen en bollen?",
+          "a": "Wij flensen en bollen bodems tot 2000 mm diameter, in materiaaldiktes van 1–10 mm, met vormhoeken van 30° tot 180°."
+        },
+        {
+          "q": "Welke materialen kunt u flensen en bollen?",
+          "a": "Staal, roestvast staal, aluminium en koper."
+        },
+        {
+          "q": "Waarvoor worden flensen en bollen gebruikt?",
+          "a": "Het vormt bolle einden en geflensde bodems voor tanks, drukvaten, ketels en vergelijkbare constructies."
+        },
+        {
+          "q": "Waar biedt u flens- en boldiensten aan?",
+          "a": "Wij maken ze in onze werkplaats in Aleppo en bedienen u waar u zich ook bevindt. Neem contact met ons op via WhatsApp, telefoon (+963 944 244 604) of e-mail (info@msaddi.com)."
+        }
+      ]
+    }
+  },
+  "customFabrication": {
+    "meta": {
+      "title": "Metaalbewerking op maat - MSADDI | MSADDI.EST",
+      "description": "Metaalbewerkingsdiensten op maat. Ontwerp en productie van metalen onderdelen op maat in Aleppo, Syrië."
+    },
+    "hero": {
+      "title": "Maatwerk",
+      "subtitle": "Complete productieoplossingen voor uw behoeften",
+      "description": "Wij bieden uitgebreide metaalbewerkingsdiensten van ontwerp tot eindlevering volgens uw exacte specificaties"
+    },
+    "features": {
+      "title": "Kenmerken van de maatwerkdienst",
+      "items": {
+        "design": {
+          "title": "Engineeringontwerp",
+          "description": "Gespecialiseerd engineeringteam om uw ideeën werkelijkheid te maken"
+        },
+        "manufacturing": {
+          "title": "Geïntegreerde productie",
+          "description": "Snijden, kanten, lassen en afwerken in één faciliteit"
+        },
+        "quality": {
+          "title": "Kwaliteitscontrole",
+          "description": "Uitgebreide inspectie om volledige conformiteit te waarborgen"
+        },
+        "delivery": {
+          "title": "Snelle levering",
+          "description": "Toewijding aan deadlines met hoge kwaliteit"
+        }
+      }
+    },
+    "specs": {
+      "title": "Beschikbare diensten",
+      "services": {
+        "cutting": "Snijden (laser, plasma, mechanisch)",
+        "bending": "Kanten (CNC, hydraulisch)",
+        "welding": "Lassen (MIG, TIG, booglassen)",
+        "finishing": "Afwerking (coaten, slijpen, polijsten)",
+        "assembly": "Montage en installatie"
+      }
+    },
+    "capabilities": {
+      "title": "Volledige productiemogelijkheden",
+      "description": "Complete interne productie van concept tot voltooiing",
+      "items": {
+        "cutting": {
+          "title": "Multiproces-snijden",
+          "description": "Laser-, plasma- en mechanisch snijden voor alle materialen"
+        },
+        "forming": {
+          "title": "Geavanceerd vormen",
+          "description": "CNC-kanten, walsen en kantbankbewerkingen"
+        },
+        "welding": {
+          "title": "Deskundig lassen",
+          "description": "MIG-, TIG- en booglassen door gecertificeerde professionals"
+        },
+        "machining": {
+          "title": "Precisieverspaning",
+          "description": "CNC-verspaning voor nauwe toleranties"
+        },
+        "finishing": {
+          "title": "Oppervlakteafwerking",
+          "description": "Slijpen, polijsten, poedercoaten en lakken"
+        },
+        "assembly": {
+          "title": "Complete montage",
+          "description": "Volledige productmontage en testdiensten"
+        }
+      }
+    },
+    "process": {
+      "title": "Ons productieproces",
+      "description": "Uitgebreide aanpak van concept tot voltooiing",
+      "steps": {
+        "consultation": {
+          "title": "Eerste overleg",
+          "description": "Inzicht in uw eisen en projectdoelen"
+        },
+        "design": {
+          "title": "Ontwerp en engineering",
+          "description": "Opstellen van gedetailleerde tekeningen en specificaties"
+        },
+        "prototyping": {
+          "title": "Prototypen",
+          "description": "Bouwen en testen van prototypes ter goedkeuring"
+        },
+        "production": {
+          "title": "Volledige productie",
+          "description": "Productie met geoptimaliseerde processen"
+        },
+        "qa": {
+          "title": "Kwaliteitsborging",
+          "description": "Strenge test- en inspectieprotocollen"
+        },
+        "delivery": {
+          "title": "Levering en ondersteuning",
+          "description": "Tijdige levering met doorlopende ondersteuning"
+        }
+      }
+    },
+    "industries": {
+      "title": "Sectoren die wij bedienen",
+      "description": "Vertrouwd door uiteenlopende sectoren",
+      "items": {
+        "construction": "Bouw en infrastructuur",
+        "automotive": "Automobiel en transport",
+        "industrial": "Industriële uitrusting",
+        "agriculture": "Landbouw en veeteelt",
+        "food": "Voedsel- en drankenverwerking",
+        "energy": "Energie en nutsvoorzieningen",
+        "hvac": "HVAC-systemen",
+        "architectural": "Architectonisch metaalwerk"
+      }
+    },
+    "advantages": {
+      "title": "Waarom kiezen voor maatwerk",
+      "items": {
+        "tailored": {
+          "title": "Oplossingen op maat",
+          "description": "Elk project specifiek voor uw behoeften ontworpen"
+        },
+        "expertise": {
+          "title": "Technische expertise",
+          "description": "60+ jaar ervaring in metaalbewerking"
+        },
+        "efficiency": {
+          "title": "Alles onder één dak",
+          "description": "Alle processen onder één dak voor efficiëntie"
+        },
+        "scalability": {
+          "title": "Schaalbare productie",
+          "description": "Van prototypes tot productie in grote volumes"
+        }
+      }
+    },
+    "gallery": {
+      "title": "Projectgalerij",
+      "imageAlt": "Voorbeelden van maatwerk - MSADDI"
+    },
+    "cta": {
+      "title": "Heeft u een project op maat?",
+      "description": "Neem contact met ons op om uw eisen te bespreken",
+      "button": "Start uw project"
+    },
+    "faq": {
+      "title": "Metaalbewerking op maat — Veelgestelde vragen",
+      "items": [
+        {
+          "q": "Wat omvat uw metaalbewerking op maat?",
+          "a": "Volledige plaatbewerking van begin tot eind: lasersnijden, CNC-kanten, flensen en bollen, lassen, montage en afwerking — gemaakt volgens uw tekeningen."
+        },
+        {
+          "q": "Kunt u onderdelen maken op basis van mijn eigen tekeningen?",
+          "a": "Ja. Stuur CAD-bestanden of tekeningen en wij vervaardigen op specificatie in staal, roestvast staal, aluminium, koper of brons."
+        },
+        {
+          "q": "Welke sectoren bedient u?",
+          "a": "Bouw, productie, automobiel, HVAC, energie en de algemene industrie."
+        },
+        {
+          "q": "Waar bent u gevestigd en hoe krijg ik een offerte?",
+          "a": "Wij zijn gevestigd in Aleppo en bedienen u waar u zich ook bevindt. Vraag een offerte aan via WhatsApp, telefoon (+963 944 244 604) of e-mail (info@msaddi.com)."
+        }
+      ]
+    }
+  }
+}

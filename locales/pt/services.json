@@ -1,31 +1,140 @@
 {
+  "page": {
+    "title": "Serviços de Fabricação de Metal na Síria",
+    "subtitle": "Corte a Laser e Fabricação de Chapa Profissionais",
+    "description": "Serviços completos de fabricação de metal em Alepo: corte a laser de precisão até 40mm, dobragem CNC e soluções personalizadas em chapa metálica para aplicações industriais",
+    "imageAlt": "Serviços de corte a laser e CNC da MSADDI — Oficina industrial, Alepo, Síria"
+  },
   "services": {
     "laserCutting": {
-      "title": "Corte a Laser",
-      "description": "Corte a laser até 40mm aço"
+      "title": "Serviços de Corte a Laser",
+      "description": "Serviços de corte a laser industrial com capacidade de 6000×2500mm para chapas de aço inoxidável, alumínio, cobre e latão até 40mm de espessura",
+      "features": {
+        "workSize": "Grande formato: corte a laser de 6000×2500mm",
+        "materials": "Materiais: aço inoxidável, aço ao carbono, alumínio, cobre, latão",
+        "thickness": {
+          "title": "Espessura máxima de corte:",
+          "steel": "40mm - aço inoxidável e aço ao carbono",
+          "aluminum": "20mm - chapas de alumínio",
+          "copper": "12mm - cobre e latão"
+        }
+      },
+      "benefits": [
+        "Corte a laser CNC de precisão com tolerância de ±0.1mm",
+        "Desperdício mínimo de material e arestas limpas",
+        "Formas complexas e peças metálicas personalizadas",
+        "Prazos rápidos para projetos industriais"
+      ]
     },
     "bending": {
-      "title": "Dobra CNC",
-      "description": "Prensa dobradeira 135T"
+      "title": "Serviços de Dobragem CNC de Metal",
+      "description": "Dobragem profissional de chapa metálica com prensa dobradeira CNC de 135T para fabricação de precisão até 3200mm",
+      "features": {
+        "equipment": "Prensa dobradeira CNC 135T/3200mm",
+        "capacity": "Capacidade de força de dobragem de 135 toneladas",
+        "length": "Comprimento máximo de dobragem de 3200mm"
+      },
+      "benefits": [
+        "Dobragem angular de precisão com exatidão de ±0.5°",
+        "Repetibilidade consistente para séries de produção",
+        "Chapa metálica até 20mm de espessura",
+        "Peças metálicas personalizadas com múltiplas dobras"
+      ]
     },
     "flanging": {
-      "title": "Flangeamento",
-      "description": "Tampos de tanques e silos",
+      "title": "Serviços de Flangeamento e Abaulamento",
+      "description": "Conformação industrial de metal para tanques, reservatórios sob pressão e fabrico de equipamento pesado na Síria",
+      "applications": [
+        "Fabrico de tampos de tanque para petróleo e gás",
+        "Silos industriais e tanques de armazenamento",
+        "Componentes de cisternas rodoviárias e ferroviárias",
+        "Tampos de reservatórios sob pressão e fundos abaulados",
+        "Peças de equipamento industrial pesado"
+      ],
       "benefits": [
-        "Soluções de conformação personalizadas",
-        "Capacidades de grande diâmetro",
-        "Vários graus de material",
-        "Processos certificados de qualidade"
+        "Soluções de conformação de metal personalizadas",
+        "Tampos de tanque de grande diâmetro",
+        "Graus de aço inoxidável e aço ao carbono",
+        "Fabricação de metal de qualidade superior"
       ]
     },
     "customFabrication": {
-      "title": "Fabricação Personalizada",
-      "description": "Soluções completas"
+      "title": "Fabricação Personalizada de Chapa Metálica",
+      "description": "Serviços completos de fabricação personalizada de metal na Síria — do projeto CAD às peças metálicas industriais acabadas",
+      "process": [
+        "Projeto CAD e consultoria de engenharia",
+        "Seleção de material (aço, inoxidável, alumínio)",
+        "Corte a laser de precisão e maquinação CNC",
+        "Inspeção de qualidade e verificação de tolerâncias",
+        "Acabamento de superfície e pintura a pó",
+        "Apoio à entrega e instalação em toda a Síria"
+      ],
+      "benefits": [
+        "Fabrico de peças metálicas personalizadas",
+        "Apoio de engenharia e serviços CAD",
+        "Capacidade de protótipo a produção",
+        "Pequenas séries a produção em massa"
+      ]
     },
     "labels": {
       "features": "Características:",
       "applications": "Aplicações:",
-      "process": "Nosso processo:"
+      "process": "O nosso processo:"
     }
+  },
+  "industries": {
+    "title": "Indústrias que servimos na Síria e no Médio Oriente",
+    "list": [
+      "Indústria de petróleo e gás",
+      "Construção e infraestruturas",
+      "Equipamento agrícola",
+      "Transporte e automóvel",
+      "Fabrico industrial",
+      "Energia e produção de eletricidade"
+    ]
+  },
+  "cta": {
+    "title": "Precisa de fabricação personalizada de metal na Síria?",
+    "subtitle": "Obtenha orçamentos profissionais de corte a laser e fabricação de chapa da MSADDI.EST",
+    "button": "Obter orçamento grátis"
+  },
+  "capabilities": {
+    "title": "Capacidades de Fabrico",
+    "subtitle": "Espessura máxima de corte a laser e principais especificações das máquinas. Os valores são indicativos e variam com o tipo e o estado do material.",
+    "materialHeader": "Material",
+    "thicknessHeader": "Espessura máx. de corte a laser",
+    "materials": [
+      {
+        "name": "Aço inoxidável",
+        "max": "até 40 mm"
+      },
+      {
+        "name": "Aço macio (ao carbono)",
+        "max": "até 40 mm"
+      },
+      {
+        "name": "Alumínio",
+        "max": "até 20 mm"
+      },
+      {
+        "name": "Cobre / latão",
+        "max": "até 12 mm"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Área de corte",
+        "value": "6000 × 2500 mm"
+      },
+      {
+        "label": "Força de dobragem CNC",
+        "value": "135 T / 3200 mm"
+      },
+      {
+        "label": "Precisão de corte",
+        "value": "±0.1 mm"
+      }
+    ],
+    "note": "Envie-nos o seu desenho ou as dimensões para confirmarmos a viabilidade e a espessura certa para o seu projeto."
   }
 }

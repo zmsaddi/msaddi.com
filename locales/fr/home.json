@@ -1,10 +1,10 @@
 {
   "hero": {
-    "title": "MSADDI.EST - Découpe Laser et Fabrication Métallique en Syrie",
-    "subtitle": "Leader de la découpe laser de précision et du pliage CNC depuis 1960",
-    "description": "Spécialiste de la découpe laser jusqu'à 40mm, pliage 135T, et fabrication sur mesure. Plus de 60 ans d'excellence dans la fabrication métallique à Alep, Syrie.",
+    "title": "Services de Découpe Laser de Précision",
+    "subtitle": "L'excellence de la tôlerie",
+    "description": "Fabrication métallique de premier plan en Syrie avec découpe laser avancée jusqu'à 40mm, pliage CNC 135T/3200mm et solutions de tôlerie sur mesure pour applications industrielles",
     "imageAlt": "Atelier de fabrication métallique MSADDI - Services de découpe laser professionnels à Alep, Syrie",
-    "cta1": "Demander un devis",
+    "cta1": "Obtenir un devis gratuit",
     "cta2": "Nos services",
     "stats": {
       "years": "60+",
@@ -20,9 +20,9 @@
     }
   },
   "about": {
-    "title": "Excellence en Fabrication Métallique depuis 1960",
-    "subtitle": "Leader de la découpe laser et du pliage CNC en Syrie et au Moyen-Orient",
-    "description": "MSADDI.EST est votre partenaire de confiance pour la découpe laser de précision, le pliage CNC et la fabrication métallique sur mesure. Avec plus de 60 ans d'expertise, nous servons des clients en Syrie, Turquie, et dans toute l'Europe avec des solutions métalliques de haute qualité.",
+    "title": "MSADDI.EST - Fabrication Métallique en Syrie",
+    "subtitle": "Services de tôlerie et de découpe laser de premier plan",
+    "description": "MSADDI.EST est spécialisée dans la fabrication métallique industrielle, offrant des services de découpe laser pour l'acier inoxydable, l'aluminium, le cuivre et le laiton. Notre capacité de découpe laser 6000x2500mm et nos presses plieuses CNC 135T produisent des pièces métalliques de précision pour les secteurs de la construction, de l'automobile et de l'industrie à Alep et dans toute la Syrie.",
     "features": {
       "quality": "Fabrication métallique de qualité premium",
       "technology": "Technologie de découpe laser 40mm",
@@ -32,13 +32,13 @@
     "cta": "Découvrez nos capacités"
   },
   "services": {
-    "title": "Solutions de Fabrication Métallique Professionnelles",
-    "subtitle": "Découpe laser de précision et services de pliage pour tous vos besoins industriels",
+    "title": "Services de Fabrication Métallique",
+    "subtitle": "Découpe laser, pliage CNC et solutions de tôlerie sur mesure",
     "learnMore": "En savoir plus"
   },
   "capabilities": {
     "title": "Capacités avancées de traitement des métaux",
-    "subtitle": "Découpe laser 6000×2500mm et presse plieuse CNC 135T",
+    "subtitle": "Découpe laser 6000x2500mm et presse plieuse CNC 135T",
     "description": "Atelier de fabrication métallique complet traitant l'acier inoxydable jusqu'à 40mm, les tôles d'aluminium et les pièces métalliques sur mesure avec des tolérances de précision pour les applications industrielles"
   },
   "clients": {
@@ -46,8 +46,54 @@
     "subtitle": "Au service des secteurs de la construction, de l'automobile et de l'industrie avec des solutions de tôlerie de qualité"
   },
   "cta": {
-    "title": "Prêt à Commencer Votre Projet?",
-    "subtitle": "Obtenez des services de découpe laser et de fabrication métallique professionnels",
+    "title": "Démarrez votre projet de fabrication métallique",
+    "subtitle": "Obtenez des devis de découpe laser et de tôlerie sur mesure",
     "button": "Demander un devis gratuit"
+  },
+  "how": {
+    "eyebrow": "Comment ça marche",
+    "title": "Du fichier au prix en trois étapes",
+    "subtitle": "Téléversez votre conception — notre système s'occupe du reste.",
+    "step1": {
+      "title": "Téléversez votre fichier",
+      "desc": "Envoyez le dessin de votre pièce au format DXF, DWG, STEP ou STL."
+    },
+    "step2": {
+      "title": "Le système imbrique et calcule",
+      "desc": "Notre système d'imbrication place les pièces sur la tôle et calcule le taux d'utilisation, le nombre de tôles et le coût."
+    },
+    "step3": {
+      "title": "Recevez votre estimation",
+      "desc": "Vous recevez un prix estimatif — et s'il vous convient, votre commande nous parvient directement."
+    }
+  },
+  "estimate": {
+    "eyebrow": "Estimation rapide",
+    "title": "Estimez votre pièce",
+    "subtitle": "Téléversez votre fichier de conception et nous vous enverrons notre estimation.",
+    "name": "Nom",
+    "namePlaceholder": "Votre nom complet",
+    "email": "Email",
+    "emailPlaceholder": "vous@exemple.com",
+    "phone": "Téléphone",
+    "phonePlaceholder": "Un numéro pour vous joindre",
+    "note": "Note (facultatif)",
+    "notePlaceholder": "Matière, épaisseur, quantité…",
+    "uploadTitle": "Téléverser les fichiers de conception",
+    "uploadHint": "Cliquez pour en choisir un ou plusieurs · jusqu'à 20 Mo chacun",
+    "addMore": "Ajouter d'autres fichiers",
+    "tooManyFiles": "Maximum de 10 fichiers.",
+    "totalTooLarge": "La taille totale des fichiers dépasse 40 Mo.",
+    "supported": "Pris en charge : DXF · DWG · STEP · STL · PDF",
+    "disclaimer": "La tarification instantanée arrive bientôt — pour l'instant, nous vous envoyons rapidement notre estimation, sans chiffre automatisé.",
+    "submit": "Nous envoyer la demande",
+    "sending": "Envoi…",
+    "successTitle": "Nous avons reçu votre demande",
+    "successDesc": "Notre estimation arrivera bientôt dans votre boîte de réception.",
+    "errorTitle": "Échec de l'envoi",
+    "errorDesc": "Veuillez réessayer ou nous contacter directement.",
+    "fileRequired": "Veuillez joindre votre fichier de conception.",
+    "fileTooLarge": "Le fichier dépasse 20 Mo.",
+    "fileType": "Format non pris en charge. Utilisez DXF, DWG, STEP, STL ou PDF."
   }
 }

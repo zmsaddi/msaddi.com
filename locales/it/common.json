@@ -6,12 +6,47 @@
     "blog": "Articoli",
     "contact": "Contatti",
     "requestQuote": "Richiedi preventivo",
+    "estimate": "Stima il tuo prezzo",
+    "darkMode": "Modalità scura",
+    "lightMode": "Modalità chiara",
     "language": "Lingua"
   },
   "footer": {
-    "companyDescription": "MSADDI.EST - Leader nella lavorazione lamiere con oltre 60 anni.",
-    "location": "Zona Industriale Al-Shaqeef, Aleppo, Siria",
-    "companyName": "MSADDI.EST"
+    "companyName": "MSADDI.EST",
+    "companyDescription": "MSADDI.EST - Azienda leader nella lavorazione della lamiera con oltre 60 anni di eccellenza nella produzione di precisione.",
+    "quickLinks": "Link rapidi",
+    "contactInfo": "Informazioni di contatto",
+    "businessHours": "Orari di apertura",
+    "workDays": "Sabato - Giovedì",
+    "friday": "Venerdì",
+    "closed": "Chiuso",
+    "followUs": "Seguici",
+    "allRightsReserved": "Tutti i diritti riservati",
+    "copyright": "MSADDI.EST — Tutti i diritti riservati",
+    "developer": "Progettazione e sviluppo di Imprexus.es",
+    "privacyPolicy": "Informativa sulla privacy",
+    "termsOfService": "Termini di servizio",
+    "email": "Email",
+    "phone": "Telefono",
+    "address": "Indirizzo",
+    "location": "Zona Industriale Al-Shaqeef, Aleppo, Siria"
+  },
+  "buttons": {
+    "learnMore": "Scopri di più",
+    "viewAll": "Vedi tutto",
+    "getStarted": "Inizia ora",
+    "submit": "Invia",
+    "send": "Invia messaggio",
+    "close": "Chiudi",
+    "back": "Indietro",
+    "next": "Avanti"
+  },
+  "status": {
+    "loading": "Caricamento...",
+    "success": "Fatto!",
+    "error": "Errore",
+    "sending": "Invio in corso...",
+    "sent": "Messaggio inviato con successo!"
   },
   "whatsapp": {
     "button": "WhatsApp",
@@ -20,7 +55,7 @@
     "quickQuote": "Ottieni preventivo istantaneo e supporto",
     "chatNow": "Inizia chat",
     "quickResponse": "Risposta rapida garantita",
-    "message": "Salve, sono interessato ai vostri servizi di fabbricazione metalli."
+    "message": "Salve, sono interessato ai vostri servizi di lavorazione dei metalli."
   },
   "theme": {
     "lightMode": "Modalità chiara",
@@ -37,16 +72,23 @@
     "easyAccess": "Accesso facile",
     "alShaqeef": "Zona Al-Shaqeef",
     "address": "Zona Industriale Al-Shaqeef, Aleppo, Siria",
-    "companyName": "MSADDI.EST Fabbricazione Metalli"
+    "companyName": "MSADDI.EST Lavorazione Metalli"
   },
   "accessibility": {
-    "contactWhatsApp": "Contatto su WhatsApp",
+    "contactWhatsApp": "Contatta su WhatsApp",
     "selectLanguage": "Seleziona lingua",
     "toggleMenu": "Attiva/disattiva menu",
     "mapTitle": "Mappa posizione MSADDI.EST",
-    "companyLogo": "MSADDI.EST"
+    "companyLogo": "MSADDI.EST",
+    "closeTooltip": "Chiudi suggerimento",
+    "skipToContent": "Vai al contenuto"
   },
   "placeholders": {
     "workshopImage": "Immagine officina"
+  },
+  "errors": {
+    "title": "Ops! Qualcosa è andato storto",
+    "description": "Si è verificato un errore imprevisto. Riprova.",
+    "persist": "Se il problema persiste, ti preghiamo di"
   }
 }

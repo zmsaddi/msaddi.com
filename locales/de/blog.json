@@ -1,11 +1,11 @@
 {
   "meta": {
     "title": "Industriewissen — Ratgeber Blech & Metalle | MSADDI.EST",
-    "description": "Einfache, belegte Ratgeber zu Laserschneiden, CNC-Biegen, Bördeln & Klöpfen und Materialauswahl — von MSADDI.EST, Blechfertigung in Aleppo, Syrien."
+    "description": "Einfache, belegte Ratgeber zu Laserschneiden, CNC-Abkanten, Bördeln & Wölben und Materialauswahl — von MSADDI.EST, Blechfertigung in Aleppo, Syrien."
   },
   "index": {
     "title": "Industriewissen",
-    "subtitle": "Einfache, belegte Ratgeber, die Schneiden, Biegen, Umformen und Materialwahl in klarer Sprache erklären — mit Links zu verlässlichen Quellen für alle, die tiefer einsteigen wollen.",
+    "subtitle": "Einfache, belegte Ratgeber, die Metallschneiden, -biegen, -umformen und Materialwahl in klarer Sprache erklären — mit Links zu verlässlichen Quellen für alle, die tiefer einsteigen wollen.",
     "readArticle": "Artikel lesen",
     "allArticles": "Alle Artikel",
     "downloadLabel": "Vollständigen Leitfaden gratis herunterladen (PDF)",
@@ -13,10 +13,11 @@
     "ctaTitle": "Haben Sie ein Metallprojekt?",
     "ctaText": "Senden Sie uns Zeichnung, Material, Dicke und Menge, und wir prüfen den besten Weg der Fertigung.",
     "ctaButton": "Angebot anfordern",
-    "rightsNotice": "© {year} MSADDI.EST — Alle Rechte vorbehalten. Kurze Zitate mit Link zu dieser Seite sind willkommen.",
+    "pdfBadge": "Gratis PDF-Leitfaden",
+    "sourcesLabel": "Quellen",
     "copyLabel": "© MSADDI.EST — Quelle:",
     "copyPdfLabel": "— Gratis PDF-Leitfaden unter:",
-    "pdfBadge": "Gratis PDF-Leitfaden",
+    "rightsNotice": "© {year} MSADDI.EST — Alle Rechte vorbehalten. Kurze Zitate mit Quellenangabe und Link zu dieser Seite sind willkommen.",
     "downloadHint": "Speichern und beim Kauf wieder nutzen – ohne Anmeldung."
   }
 }

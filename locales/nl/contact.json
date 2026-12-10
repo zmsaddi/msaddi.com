@@ -1,16 +1,117 @@
 {
+  "page": {
+    "title": "Contact MSADDI.EST - Metaalbewerking Syrië",
+    "subtitle": "Vraag een offerte aan voor lasersnijden en plaatbewerking",
+    "description": "Neem contact op met MSADDI.EST voor professionele metaalbewerkingsdiensten in Aleppo, Syrië. Vraag offertes aan voor lasersnijden tot 40mm, CNC-kanten en op maat gemaakte plaatwerkoplossingen.",
+    "imageAlt": "Contact MSADDI - professionele metaalbewerkingsdiensten Aleppo Syrië"
+  },
+  "form": {
+    "title": "Offerte voor metaalbewerking aanvragen",
+    "subtitle": "Ontvang binnen 24 uur offertes voor lasersnijden en plaatwerk",
+    "fields": {
+      "name": {
+        "label": "Volledige naam",
+        "placeholder": "Jan Jansen",
+        "error": "Naam is verplicht"
+      },
+      "email": {
+        "label": "E-mailadres",
+        "placeholder": "jan@voorbeeld.com",
+        "error": "Een geldig e-mailadres is verplicht"
+      },
+      "phone": {
+        "label": "Telefoonnummer",
+        "placeholder": "+1234567890",
+        "error": "Telefoonnummer is verplicht"
+      },
+      "subject": {
+        "label": "Onderwerp",
+        "placeholder": "Projectaanvraag",
+        "error": "Onderwerp is verplicht"
+      },
+      "message": {
+        "label": "Projectdetails",
+        "placeholder": "Beschrijf uw metaalbewerkingseisen (materiaalsoort, dikte, aantal, afmetingen)...",
+        "error": "Bericht moet minstens 20 tekens bevatten"
+      }
+    },
+    "submit": "Bericht verzenden",
+    "sending": "Verzenden...",
+    "success": {
+      "title": "Bericht succesvol verzonden!",
+      "description": "Bedankt voor uw bericht. We nemen spoedig contact met u op."
+    },
+    "error": {
+      "title": "Verzenden van bericht mislukt",
+      "description": "Er is iets misgegaan. Probeer het opnieuw of neem rechtstreeks contact met ons op."
+    },
+    "attachment": {
+      "label": "Bijlage (optioneel)",
+      "upload": "Klik om een bestand te uploaden (max. 20 MB)",
+      "supported": "Ondersteund: afbeeldingen, PDF, Word, Excel, CSV, CAD-bestanden (AutoCAD, SolidWorks, Inventor, STEP, IGES, STL), archieven — max. 20 MB",
+      "errorSize": "Bestandsgrootte moet kleiner zijn dan 20 MB",
+      "errorType": "Bestandstype niet ondersteund. Upload afbeeldingen, PDF, documenten, CAD-bestanden of gecomprimeerde archieven.",
+      "errorTooMany": "Maximaal 10 bestanden.",
+      "errorTotalSize": "Totale bestandsgrootte overschrijdt 40 MB.",
+      "addMore": "Meer bestanden toevoegen",
+      "remove": "Bestand verwijderen"
+    }
+  },
+  "info": {
+    "title": "Contactgegevens",
+    "subtitle": "Neem rechtstreeks contact met ons op",
+    "phone": "+963 944 244 604",
+    "email": "info@msaddi.com",
+    "items": {
+      "email": {
+        "label": "E-mail",
+        "value": "info@msaddi.com"
+      },
+      "phone": {
+        "label": "Telefoon",
+        "value": "+963 944 244 604"
+      },
+      "whatsapp": {
+        "label": "WhatsApp",
+        "value": "+963 944 244 604"
+      },
+      "address": {
+        "label": "Adres",
+        "value": "Al-Shaqeef Industriezone, Aleppo, Syrië"
+      }
+    }
+  },
+  "hours": {
+    "title": "Openingstijden",
+    "days": {
+      "weekdays": "Zaterdag - donderdag",
+      "weekend": "Vrijdag"
+    },
+    "times": {
+      "weekdays": "08:00 - 18:00",
+      "weekend": "Gesloten"
+    }
+  },
   "map": {
+    "title": "Onze locatie",
+    "subtitle": "Bezoek onze faciliteit",
     "address": "Al-Shaqeef Industriezone, Aleppo, Syrië",
     "companyName": "MSADDI.EST Metaalbewerking",
-    "getDirections": "Routebeschrijving",
+    "getDirections": "Route ophalen",
     "location": "Locatie",
     "alShaqeef": "Al-Shaqeef Zone",
     "zoneType": "Zonetype",
-    "industrialArea": "Industriezone",
-    "transportation": "Transport",
+    "industrialArea": "Industriegebied",
+    "transportation": "Vervoer",
     "easyAccess": "Gemakkelijke toegang"
   },
   "accessibility": {
     "mapTitle": "MSADDI.EST Locatiekaart"
+  },
+  "cta": {
+    "title": "Klaar om uw metaalbewerkingsproject te starten?",
+    "subtitle": "Krijg professionele lasersnij- en plaatbewerkingsdiensten in Syrië",
+    "whatsapp": "Chatten op WhatsApp",
+    "call": "Bel nu"
   }
 }

@@ -1,12 +1,14 @@
 {
   "page": {
-    "title": "Services de Découpe Laser et Pliage CNC - MSADDI.EST",
-    "subtitle": "Solutions professionnelles de fabrication métallique en Syrie"
+    "title": "Services de Fabrication Métallique en Syrie",
+    "subtitle": "Découpe laser et tôlerie professionnelles",
+    "description": "Services complets de fabrication métallique à Alep : découpe laser de précision jusqu'à 40mm, pliage CNC, solutions de tôlerie sur mesure pour applications industrielles",
+    "imageAlt": "Services de découpe laser et CNC MSADDI - Atelier industriel à Alep, Syrie"
   },
   "services": {
     "laserCutting": {
-      "title": "Découpe Laser",
-      "description": "Découpe laser de pointe pour acier jusqu'à 40mm, aluminium 20mm, cuivre et laiton 12mm. Surface de travail maximale 6000×2500mm.",
+      "title": "Services de Découpe Laser",
+      "description": "Services de découpe laser industrielle avec une capacité de 6000×2500mm pour les tôles d'acier inoxydable, d'aluminium, de cuivre et de laiton jusqu'à 40mm d'épaisseur",
       "features": {
         "workSize": "Grand format : découpe laser 6000×2500mm",
         "materials": "Matériaux : acier inoxydable, acier au carbone, aluminium, cuivre, laiton",
@@ -16,42 +18,123 @@
           "aluminum": "20mm - tôles d'aluminium",
           "copper": "12mm - cuivre et laiton"
         }
-      }
+      },
+      "benefits": [
+        "Découpe laser CNC de précision, tolérance ±0.1mm",
+        "Perte de matière minimale et bords nets",
+        "Formes complexes et pièces métalliques sur mesure",
+        "Délais rapides pour les projets industriels"
+      ]
     },
     "bending": {
-      "title": "Pliage CNC",
-      "description": "Services de pliage de précision avec presse plieuse CNC 135 tonnes, longueur de pliage jusqu'à 3200mm.",
+      "title": "Services de Pliage CNC",
+      "description": "Pliage de tôle professionnel avec presse plieuse CNC 135T pour une fabrication métallique de précision jusqu'à 3200mm",
       "features": {
-        "capacity": "135 tonnes force",
-        "length": "3200mm longueur max"
-      }
+        "equipment": "Presse plieuse CNC 135T/3200mm",
+        "capacity": "Force de pliage de 135 tonnes",
+        "length": "Longueur de pliage maximale de 3200mm"
+      },
+      "benefits": [
+        "Pliage d'angle de précision, exactitude ±0.5°",
+        "Répétabilité constante pour les séries de production",
+        "Tôle jusqu'à 20mm d'épaisseur",
+        "Pièces métalliques sur mesure à plis multiples complexes"
+      ]
     },
     "flanging": {
-      "title": "Bordage et Emboutissage",
-      "description": "Services spécialisés de bordage et emboutissage pour têtes de réservoirs, silos et citernes routières.",
+      "title": "Services de Bordage et Emboutissage",
+      "description": "Formage métallique industriel pour réservoirs, appareils à pression et fabrication d'équipements lourds en Syrie",
+      "applications": [
+        "Fabrication de fonds de réservoir pour le pétrole et le gaz",
+        "Silos industriels et réservoirs de stockage",
+        "Composants de citernes routières et ferroviaires",
+        "Fonds de réservoir sous pression et fonds emboutis",
+        "Pièces d'équipements industriels lourds"
+      ],
       "benefits": [
-        "Solutions de formage personnalisées",
-        "Capacités de grand diamètre",
-        "Diverses qualités de matériaux",
-        "Processus certifiés de qualité"
+        "Solutions de formage métallique sur mesure",
+        "Fonds de réservoir de grand diamètre",
+        "Nuances d'acier inoxydable et d'acier au carbone",
+        "Fabrication métallique de qualité premium"
       ]
     },
     "customFabrication": {
-      "title": "Fabrication Sur Mesure",
-      "description": "Fabrication métallique complète de la conception à la livraison, y compris assemblage et finition."
+      "title": "Fabrication de Tôlerie Sur Mesure",
+      "description": "Services complets de fabrication métallique sur mesure en Syrie - de la conception CAO aux pièces métalliques industrielles finies",
+      "process": [
+        "Conception CAO et conseil en ingénierie",
+        "Sélection des matériaux (acier, inox, aluminium)",
+        "Découpe laser de précision et usinage CNC",
+        "Contrôle qualité et vérification des tolérances",
+        "Finition de surface et thermolaquage",
+        "Livraison et assistance à l'installation dans toute la Syrie"
+      ],
+      "benefits": [
+        "Fabrication de pièces métalliques sur mesure",
+        "Assistance en ingénierie et services CAO",
+        "Capacités du prototype à la production",
+        "Petites séries comme production en grande série"
+      ]
     },
     "labels": {
-      "features": "Caractéristiques:",
-      "applications": "Applications:",
-      "process": "Notre processus:"
+      "features": "Caractéristiques :",
+      "applications": "Applications :",
+      "process": "Notre processus :"
     }
   },
-  "capabilities": {
-    "title": "Nos Capacités"
+  "industries": {
+    "title": "Les secteurs que nous servons en Syrie et au Moyen-Orient",
+    "list": [
+      "Industrie du pétrole et du gaz",
+      "Construction et infrastructures",
+      "Équipements agricoles",
+      "Transport et automobile",
+      "Fabrication industrielle",
+      "Énergie et production d'électricité"
+    ]
   },
   "cta": {
-    "title": "Besoin d'un Devis?",
-    "subtitle": "Contactez-nous pour vos besoins en fabrication métallique",
-    "button": "Demander un Devis"
+    "title": "Besoin de fabrication métallique sur mesure en Syrie ?",
+    "subtitle": "Obtenez des devis professionnels de découpe laser et de tôlerie auprès de MSADDI.EST",
+    "button": "Obtenir un devis gratuit"
+  },
+  "capabilities": {
+    "title": "Capacités de Fabrication",
+    "subtitle": "Épaisseur maximale de découpe laser et principales caractéristiques des machines. Les valeurs sont indicatives et varient selon le type et l'état du matériau.",
+    "materialHeader": "Matériau",
+    "thicknessHeader": "Épaisseur max de découpe laser",
+    "materials": [
+      {
+        "name": "Acier inoxydable",
+        "max": "jusqu'à 40 mm"
+      },
+      {
+        "name": "Acier doux (au carbone)",
+        "max": "jusqu'à 40 mm"
+      },
+      {
+        "name": "Aluminium",
+        "max": "jusqu'à 20 mm"
+      },
+      {
+        "name": "Cuivre / laiton",
+        "max": "jusqu'à 12 mm"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Surface de découpe",
+        "value": "6000 × 2500 mm"
+      },
+      {
+        "label": "Force de pliage CNC",
+        "value": "135 T / 3200 mm"
+      },
+      {
+        "label": "Précision de découpe",
+        "value": "±0.1 mm"
+      }
+    ],
+    "note": "Envoyez-nous votre plan ou vos dimensions pour confirmer la faisabilité et l'épaisseur adaptée à votre projet."
   }
 }

@@ -1,34 +1,140 @@
 {
   "page": {
-    "title": "Laserschneiden und CNC-Biegen Dienstleistungen - MSADDI.EST"
+    "title": "Metallverarbeitungsdienste Syrien",
+    "subtitle": "Professionelles Laserschneiden und Blechbearbeitung",
+    "description": "Komplette Metallverarbeitungsdienste in Aleppo: Präzisions-Laserschneiden bis 40mm, CNC-Abkanten, maßgeschneiderte Blechlösungen für industrielle Anwendungen",
+    "imageAlt": "MSADDI Laserschneid- und CNC-Dienste - Industriewerkstatt Aleppo Syrien"
   },
   "services": {
     "laserCutting": {
-      "title": "Laserschneiden",
-      "description": "Hochpräzises Laserschneiden bis 40mm Stahl"
+      "title": "Laserschneiddienste",
+      "description": "Industrielle Laserschneiddienste mit 6000×2500mm Kapazität für Edelstahl-, Aluminium-, Kupfer- und Messingbleche bis 40mm Dicke",
+      "features": {
+        "workSize": "Großformat: 6000×2500mm Laserschneiden",
+        "materials": "Materialien: Edelstahl, Baustahl, Aluminium, Kupfer, Messing",
+        "thickness": {
+          "title": "Maximale Schnittstärke:",
+          "steel": "40mm - Edelstahl & Baustahl",
+          "aluminum": "20mm - Aluminiumbleche",
+          "copper": "12mm - Kupfer & Messing"
+        }
+      },
+      "benefits": [
+        "CNC-Präzisionslaserschneiden mit ±0.1mm Toleranz",
+        "Minimaler Materialverlust & saubere Kanten",
+        "Komplexe Formen & maßgeschneiderte Metallteile",
+        "Schnelle Bearbeitung für Industrieprojekte"
+      ]
     },
     "bending": {
-      "title": "CNC-Biegen",
-      "description": "135T Abkantpresse für präzises Biegen"
+      "title": "CNC-Metallabkantdienste",
+      "description": "Professionelles Blechabkanten mit 135T CNC-Abkantpresse für präzise Metallverarbeitung bis 3200mm",
+      "features": {
+        "equipment": "CNC-Abkantpresse 135T/3200mm",
+        "capacity": "135 Tonnen Abkantkraft",
+        "length": "3200mm maximale Abkantlänge"
+      },
+      "benefits": [
+        "Präzisions-Winkelabkanten mit ±0.5° Genauigkeit",
+        "Konstante Wiederholgenauigkeit für Serienfertigung",
+        "Blech bis 20mm Dicke",
+        "Komplexe mehrfach gebogene Metallteile nach Maß"
+      ]
     },
     "flanging": {
       "title": "Bördeln & Wölben",
-      "description": "Spezialisiert auf Tankköpfe und Silos",
+      "description": "Industrielle Metallumformung für Tanks, Druckbehälter und die Herstellung schwerer Ausrüstung in Syrien",
+      "applications": [
+        "Herstellung von Tankböden für Öl & Gas",
+        "Industriesilos & Lagertanks",
+        "Komponenten für Straßen- und Eisenbahntankwagen",
+        "Druckbehälterböden & Klöpperböden",
+        "Teile für schwere Industrieanlagen"
+      ],
       "benefits": [
-        "Kundenspezifische Umformungslösungen",
-        "Große Durchmesserfähigkeiten",
-        "Verschiedene Materialgüten",
-        "Qualitätszertifizierte Prozesse"
+        "Maßgeschneiderte Metallumformungslösungen",
+        "Tankböden mit großem Durchmesser",
+        "Edelstahl- & Baustahlgüten",
+        "Metallverarbeitung in Premium-Qualität"
       ]
     },
     "customFabrication": {
-      "title": "Maßanfertigung",
-      "description": "Komplette Blechverarbeitungslösungen"
+      "title": "Maßgeschneiderte Blechfertigung",
+      "description": "Komplette maßgeschneiderte Metallverarbeitungsdienste in Syrien - vom CAD-Entwurf bis zum fertigen industriellen Metallteil",
+      "process": [
+        "CAD-Entwurf & technische Beratung",
+        "Materialauswahl (Stahl, Edelstahl, Aluminium)",
+        "Präzisions-Laserschneiden & CNC-Bearbeitung",
+        "Qualitätsprüfung & Toleranzkontrolle",
+        "Oberflächenveredelung & Pulverbeschichtung",
+        "Lieferung & Montageunterstützung in ganz Syrien"
+      ],
+      "benefits": [
+        "Herstellung maßgeschneiderter Metallteile",
+        "Technische Unterstützung & CAD-Dienste",
+        "Fähigkeiten vom Prototyp bis zur Produktion",
+        "Kleinserien- bis Großserienfertigung"
+      ]
     },
     "labels": {
       "features": "Eigenschaften:",
       "applications": "Anwendungen:",
       "process": "Unser Prozess:"
     }
+  },
+  "industries": {
+    "title": "Branchen, die wir in Syrien & im Nahen Osten bedienen",
+    "list": [
+      "Öl- & Gasindustrie",
+      "Bau & Infrastruktur",
+      "Landwirtschaftstechnik",
+      "Transport & Automobil",
+      "Industrielle Fertigung",
+      "Energie & Stromerzeugung"
+    ]
+  },
+  "cta": {
+    "title": "Benötigen Sie maßgeschneiderte Metallverarbeitung in Syrien?",
+    "subtitle": "Erhalten Sie professionelle Angebote für Laserschneiden und Blechbearbeitung von MSADDI.EST",
+    "button": "Kostenloses Angebot anfordern"
+  },
+  "capabilities": {
+    "title": "Fertigungsfähigkeiten",
+    "subtitle": "Maximale Laserschnittstärke und wichtige Maschinendaten. Die Werte sind Richtwerte und variieren je nach Materialart und -zustand.",
+    "materialHeader": "Material",
+    "thicknessHeader": "Max. Laserschnittstärke",
+    "materials": [
+      {
+        "name": "Edelstahl",
+        "max": "bis 40 mm"
+      },
+      {
+        "name": "Baustahl (Kohlenstoffstahl)",
+        "max": "bis 40 mm"
+      },
+      {
+        "name": "Aluminium",
+        "max": "bis 20 mm"
+      },
+      {
+        "name": "Kupfer / Messing",
+        "max": "bis 12 mm"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Schneidbereich",
+        "value": "6000 × 2500 mm"
+      },
+      {
+        "label": "CNC-Abkantkraft",
+        "value": "135 T / 3200 mm"
+      },
+      {
+        "label": "Schnittpräzision",
+        "value": "±0.1 mm"
+      }
+    ],
+    "note": "Senden Sie uns Ihre Zeichnung oder Maße, um die Machbarkeit und die richtige Dicke für Ihr Projekt zu bestätigen."
   }
 }

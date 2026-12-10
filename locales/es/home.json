@@ -3,15 +3,20 @@
     "title": "Servicios de Corte Láser de Precisión",
     "subtitle": "Excelencia en Fabricación de Chapa Metálica",
     "description": "Líder en fabricación de metales en Siria con corte láser avanzado hasta 40mm, plegado CNC 135T/3200mm y soluciones de chapa personalizadas para aplicaciones industriales",
+    "imageAlt": "Taller de fabricación de metal MSADDI - Servicios profesionales de corte láser en Alepo, Siria",
     "cta1": "Obtener Presupuesto Gratuito",
     "cta2": "Ver Servicios",
     "stats": {
-      "years": "60+ años",
-      "yearsLabel": "Experiencia en fabricación de metales",
-      "projects": "40mm",
-      "projectsLabel": "Espesor máx. de corte",
+      "years": "60+",
+      "yearsLabel": "Años de experiencia",
+      "cuttingArea": "6000×2500",
+      "cuttingAreaLabel": "Área de corte",
+      "bendingForce": "135T",
+      "bendingForceLabel": "Fuerza de plegado",
       "satisfaction": "Prioridad",
-      "satisfactionLabel": "Satisfacción del cliente"
+      "satisfactionLabel": "Satisfacción del cliente",
+      "projects": "40mm",
+      "projectsLabel": "Espesor máx. de corte"
     }
   },
   "about": {
@@ -19,7 +24,7 @@
     "subtitle": "Servicios líderes en fabricación de chapa y corte láser",
     "description": "MSADDI.EST especializada en fabricación industrial de metales, ofreciendo servicios de corte láser para acero inoxidable, aluminio, cobre y latón. Nuestras capacidades de corte láser 6000×2500mm y máquinas de plegado CNC 135T producen piezas metálicas precisas para las industrias de construcción, automotriz y manufactura en Alepo y Siria.",
     "features": {
-      "quality": "Fabricación de metales certificada international quality",
+      "quality": "Fabricación de metales de primera calidad",
       "technology": "Tecnología de corte láser 40mm",
       "team": "Expertos en fabricación de metales",
       "delivery": "Entrega rápida y puntual"
@@ -33,7 +38,7 @@
   },
   "capabilities": {
     "title": "Capacidades Avanzadas de Procesamiento de Metales",
-    "subtitle": "Corte láser 6000×2500mm y prensa CNC 135T",
+    "subtitle": "Corte láser 6000×2500mm y prensa plegadora CNC 135T",
     "description": "Instalación completa de fabricación de metales que procesa acero inoxidable hasta 40mm, placas de aluminio y piezas metálicas personalizadas con alta precisión para aplicaciones industriales"
   },
   "clients": {
@@ -44,5 +49,51 @@
     "title": "Comience su proyecto de fabricación de metales",
     "subtitle": "Obtenga presupuestos personalizados de corte láser y fabricación de chapa",
     "button": "Solicitar presupuesto gratuito"
+  },
+  "how": {
+    "eyebrow": "Cómo funciona",
+    "title": "Del archivo al precio en tres pasos",
+    "subtitle": "Sube tu diseño — nuestro sistema se encarga del resto.",
+    "step1": {
+      "title": "Sube tu archivo",
+      "desc": "Envía el plano de tu pieza en DXF, DWG, STEP o STL."
+    },
+    "step2": {
+      "title": "El sistema anida y calcula",
+      "desc": "Nuestro sistema de anidado coloca las piezas sobre la chapa y calcula el aprovechamiento, el número de chapas y el coste."
+    },
+    "step3": {
+      "title": "Recibe tu estimación",
+      "desc": "Recibes un precio estimado — y si te conviene, tu pedido nos llega directamente."
+    }
+  },
+  "estimate": {
+    "eyebrow": "Estimación rápida",
+    "title": "Estima tu pieza",
+    "subtitle": "Sube tu archivo de diseño y te enviaremos nuestra estimación.",
+    "name": "Nombre",
+    "namePlaceholder": "Tu nombre completo",
+    "email": "Correo electrónico",
+    "emailPlaceholder": "tu@ejemplo.com",
+    "phone": "Teléfono",
+    "phonePlaceholder": "Un número para contactarte",
+    "note": "Nota (opcional)",
+    "notePlaceholder": "Material, espesor, cantidad…",
+    "uploadTitle": "Sube tus archivos de diseño",
+    "uploadHint": "Haz clic para elegir uno o varios · hasta 20 MB cada uno",
+    "addMore": "Añadir más archivos",
+    "tooManyFiles": "Máximo de 10 archivos.",
+    "totalTooLarge": "El tamaño total de los archivos supera los 40 MB.",
+    "supported": "Compatibles: DXF · DWG · STEP · STL · PDF",
+    "disclaimer": "El precio instantáneo llegará pronto — por ahora te enviamos nuestra estimación rápidamente, sin número automático.",
+    "submit": "Enviarnos la solicitud",
+    "sending": "Enviando…",
+    "successTitle": "Hemos recibido tu solicitud",
+    "successDesc": "Nuestra estimación llegará a tu bandeja de entrada en breve.",
+    "errorTitle": "No se pudo enviar",
+    "errorDesc": "Inténtalo de nuevo o contáctanos directamente.",
+    "fileRequired": "Adjunta tu archivo de diseño.",
+    "fileTooLarge": "El archivo supera los 20 MB.",
+    "fileType": "Formato no compatible. Usa DXF, DWG, STEP, STL o PDF."
   }
 }

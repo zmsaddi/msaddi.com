@@ -1,1 +1,45 @@
-{}
+{
+  "page": {
+    "title": "Nutzungsbedingungen - MSADDI.EST",
+    "description": "Nutzungsbedingungen für die Metallverarbeitungsdienste von MSADDI.EST in Syrien",
+    "lastUpdated": "Zuletzt aktualisiert"
+  },
+  "sections": {
+    "acceptance": {
+      "title": "Annahme der Bedingungen",
+      "content": "Durch die Nutzung unserer Website oder Dienste erklären Sie sich mit diesen Nutzungsbedingungen einverstanden. Wenn Sie mit diesen Bedingungen nicht einverstanden sind, nutzen Sie bitte unsere Dienste nicht."
+    },
+    "services": {
+      "title": "Unsere Dienstleistungen",
+      "content": "MSADDI.EST bietet professionelle Metallverarbeitungsdienste, darunter:",
+      "items": {
+        "laser": "Laserschneiden bis 40mm Dicke",
+        "bending": "CNC-Abkanten mit 135T/3200mm Kapazität",
+        "flanging": "Bördel- und Wölbdienste",
+        "custom": "Maßgeschneiderte Metallverarbeitungslösungen"
+      }
+    },
+    "ordering": {
+      "title": "Bestellvorgang",
+      "content": "Alle Bestellungen unterliegen der Annahme und Verfügbarkeit. Wir behalten uns das Recht vor, den Service gegenüber jedermann zu verweigern. Angebote sind 30 Tage gültig, sofern nicht anders angegeben. Der endgültige Preis kann je nach Materialkosten und Projektspezifikationen variieren."
+    },
+    "pricing": {
+      "title": "Preise und Zahlung",
+      "content": "Preise können sich ohne Vorankündigung ändern. Die Zahlungsbedingungen betragen netto 30 Tage, sofern nicht anders vereinbart. Wir akzeptieren Banküberweisungen und Barzahlungen. Für große Bestellungen kann eine Anzahlung erforderlich sein."
+    },
+    "warranty": {
+      "title": "Qualität und Gewährleistung",
+      "content": "Wir garantieren die Qualität unserer Arbeit gemäß den Industriestandards. Alle Mängel, die aus unserem Fertigungsprozess resultieren, werden ohne zusätzliche Kosten behoben. Diese Gewährleistung deckt keine normale Abnutzung oder Schäden durch unsachgemäßen Gebrauch ab."
+    },
+    "liability": {
+      "title": "Haftungsbeschränkung",
+      "content": "MSADDI.EST haftet nicht für indirekte, zufällige oder Folgeschäden, die aus der Nutzung unserer Dienste entstehen. Unsere Gesamthaftung übersteigt nicht den für die betreffende Dienstleistung gezahlten Betrag."
+    },
+    "contact": {
+      "title": "Kontaktinformationen",
+      "content": "Bei Fragen zu diesen Nutzungsbedingungen kontaktieren Sie uns bitte unter:",
+      "email": "E-Mail",
+      "phone": "Telefon"
+    }
+  }
+}

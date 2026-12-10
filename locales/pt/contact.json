@@ -1,5 +1,100 @@
 {
+  "page": {
+    "title": "Contacte a MSADDI.EST - Fabricação de Metal na Síria",
+    "subtitle": "Obtenha um orçamento de corte a laser e fabricação de chapa",
+    "description": "Contacte a MSADDI.EST para serviços profissionais de fabricação de metal em Alepo, Síria. Obtenha orçamentos para corte a laser até 40mm, dobragem CNC e soluções personalizadas em chapa metálica.",
+    "imageAlt": "Contacte a MSADDI — Serviços profissionais de fabricação de metal, Alepo, Síria"
+  },
+  "form": {
+    "title": "Pedir orçamento de fabricação de metal",
+    "subtitle": "Obtenha orçamentos de corte a laser e chapa metálica em 24 horas",
+    "fields": {
+      "name": {
+        "label": "Nome completo",
+        "placeholder": "João Silva",
+        "error": "O nome é obrigatório"
+      },
+      "email": {
+        "label": "Endereço de e-mail",
+        "placeholder": "joao@exemplo.com",
+        "error": "É necessário um e-mail válido"
+      },
+      "phone": {
+        "label": "Número de telefone",
+        "placeholder": "+1234567890",
+        "error": "O número de telefone é obrigatório"
+      },
+      "subject": {
+        "label": "Assunto",
+        "placeholder": "Pedido de projeto",
+        "error": "O assunto é obrigatório"
+      },
+      "message": {
+        "label": "Detalhes do projeto",
+        "placeholder": "Descreva os seus requisitos de fabricação de metal (tipo de material, espessura, quantidade, dimensões)...",
+        "error": "A mensagem deve ter pelo menos 20 caracteres"
+      }
+    },
+    "submit": "Enviar mensagem",
+    "sending": "A enviar...",
+    "success": {
+      "title": "Mensagem enviada com sucesso!",
+      "description": "Obrigado por nos contactar. Entraremos em contacto consigo em breve."
+    },
+    "error": {
+      "title": "Falha ao enviar a mensagem",
+      "description": "Algo correu mal. Por favor, tente novamente ou contacte-nos diretamente."
+    },
+    "attachment": {
+      "label": "Anexo (opcional)",
+      "upload": "Clique para carregar um ficheiro (máx. 20 MB)",
+      "supported": "Suportados: imagens, PDF, Word, Excel, CSV, ficheiros CAD (AutoCAD, SolidWorks, Inventor, STEP, IGES, STL), arquivos — máx. 20 MB",
+      "errorSize": "O tamanho do ficheiro deve ser inferior a 20 MB",
+      "errorType": "Tipo de ficheiro não suportado. Por favor, carregue imagens, PDF, documentos, ficheiros CAD ou arquivos comprimidos.",
+      "errorTooMany": "Máximo de 10 ficheiros.",
+      "errorTotalSize": "O tamanho total dos ficheiros excede 40 MB.",
+      "addMore": "Adicionar mais ficheiros",
+      "remove": "Remover ficheiro"
+    }
+  },
+  "info": {
+    "title": "Informações de contacto",
+    "subtitle": "Contacte-nos diretamente",
+    "phone": "+963 944 244 604",
+    "email": "info@msaddi.com",
+    "items": {
+      "email": {
+        "label": "E-mail",
+        "value": "info@msaddi.com"
+      },
+      "phone": {
+        "label": "Telefone",
+        "value": "+963 944 244 604"
+      },
+      "whatsapp": {
+        "label": "WhatsApp",
+        "value": "+963 944 244 604"
+      },
+      "address": {
+        "label": "Morada",
+        "value": "Zona Industrial Al-Shaqeef, Alepo, Síria"
+      }
+    }
+  },
+  "hours": {
+    "title": "Horário de funcionamento",
+    "days": {
+      "weekdays": "Sábado - Quinta-feira",
+      "weekend": "Sexta-feira"
+    },
+    "times": {
+      "weekdays": "8:00 - 18:00",
+      "weekend": "Fechado"
+    }
+  },
   "map": {
+    "title": "A nossa localização",
+    "subtitle": "Visite as nossas instalações",
     "address": "Zona Industrial Al-Shaqeef, Alepo, Síria",
     "companyName": "MSADDI.EST Fabricação de Metal",
     "getDirections": "Obter direções",
@@ -12,5 +107,11 @@
   },
   "accessibility": {
     "mapTitle": "Mapa de localização MSADDI.EST"
+  },
+  "cta": {
+    "title": "Pronto para iniciar o seu projeto de fabricação de metal?",
+    "subtitle": "Obtenha serviços profissionais de corte a laser e fabricação de chapa na Síria",
+    "whatsapp": "Conversar no WhatsApp",
+    "call": "Ligar agora"
   }
 }

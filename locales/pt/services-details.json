@@ -1,0 +1,575 @@
+{
+  "laserCutting": {
+    "meta": {
+      "title": "Serviços de Corte a Laser - MSADDI | MSADDI.EST",
+      "description": "Serviços de corte a laser de alta precisão até 40mm de espessura, com área de trabalho de 6000×2500mm. Tecnologia avançada de laser de fibra para metais em Alepo, Síria."
+    },
+    "hero": {
+      "title": "Corte a Laser",
+      "subtitle": "Tecnologia de corte avançada com alta precisão",
+      "description": "Fornecemos serviços de corte a laser com a mais recente tecnologia de laser de fibra para materiais até 40mm de espessura, com uma área de trabalho de 6000×2500mm"
+    },
+    "features": {
+      "title": "Características do serviço de corte a laser",
+      "items": {
+        "precision": {
+          "title": "Precisão superior",
+          "description": "Exatidão de corte até ±0.1mm com arestas limpas"
+        },
+        "capacity": {
+          "title": "Grande capacidade",
+          "description": "Área de trabalho de 6000×2500mm e espessura até 40mm"
+        },
+        "speed": {
+          "title": "Alta velocidade",
+          "description": "Elevada produtividade com qualidade consistente"
+        },
+        "materials": {
+          "title": "Versatilidade de materiais",
+          "description": "Corte de todos os tipos de metais ferrosos e não ferrosos"
+        }
+      }
+    },
+    "specs": {
+      "title": "Especificações técnicas",
+      "maxThickness": "Espessura máxima",
+      "workArea": "Área de trabalho",
+      "laserType": "Tipo de laser",
+      "precision": "Precisão",
+      "materials": "Materiais suportados",
+      "values": {
+        "thickness": "40mm",
+        "area": "6000×2500mm",
+        "type": "Laser de fibra",
+        "precisionValue": "±0.1mm",
+        "materialsList": "Aço, aço inoxidável, alumínio, cobre, bronze"
+      }
+    },
+    "applications": {
+      "title": "Aplicações e indústrias",
+      "description": "Os nossos serviços de corte a laser são ideais para diversas indústrias e aplicações",
+      "items": {
+        "automotive": "Componentes e peças automóveis",
+        "construction": "Construção e serralharia arquitetónica",
+        "manufacturing": "Fabrico industrial e maquinaria",
+        "hvac": "Sistemas AVAC e condutas",
+        "aerospace": "Componentes de precisão para a indústria aeroespacial",
+        "custom": "Projetos de fabricação de metal personalizados"
+      }
+    },
+    "process": {
+      "title": "O nosso processo",
+      "description": "Fluxo de trabalho profissional, do projeto à entrega",
+      "steps": {
+        "design": {
+          "title": "Revisão do projeto",
+          "description": "Analisamos os seus ficheiros CAD e as especificações para garantir os parâmetros de corte ideais"
+        },
+        "optimization": {
+          "title": "Otimização do material",
+          "description": "Algoritmos de encaixe eficientes para minimizar o desperdício de material e reduzir custos"
+        },
+        "cutting": {
+          "title": "Corte de precisão",
+          "description": "Corte a laser de fibra de última geração com controlo de qualidade em tempo real"
+        },
+        "inspection": {
+          "title": "Inspeção de qualidade",
+          "description": "Inspeção rigorosa para garantir que as peças cumprem as suas especificações exatas"
+        },
+        "delivery": {
+          "title": "Entrega rápida",
+          "description": "Entrega atempada com embalagem cuidada para proteger as suas peças"
+        }
+      }
+    },
+    "advantages": {
+      "title": "Por que escolher os nossos serviços de corte a laser",
+      "items": {
+        "noContact": {
+          "title": "Corte sem contacto",
+          "description": "O corte a laser é um processo sem contacto, eliminando o desgaste das ferramentas e a distorção do material"
+        },
+        "flexibility": {
+          "title": "Flexibilidade de projeto",
+          "description": "Formas complexas e desenhos intrincados podem ser cortados com facilidade"
+        },
+        "speed": {
+          "title": "Prazos rápidos",
+          "description": "As velocidades de corte elevadas significam prazos de entrega mais curtos para os seus projetos"
+        },
+        "quality": {
+          "title": "Qualidade consistente",
+          "description": "A precisão controlada por computador garante a repetibilidade em todas as peças"
+        },
+        "minimal": {
+          "title": "Acabamento mínimo",
+          "description": "Os cortes limpos reduzem ou eliminam a necessidade de operações secundárias"
+        },
+        "versatile": {
+          "title": "Versatilidade de materiais",
+          "description": "Compatível com vários tipos e espessuras de metal"
+        }
+      }
+    },
+    "gallery": {
+      "title": "Galeria de projetos",
+      "imageAlt": "Amostras de trabalhos de corte a laser - MSADDI"
+    },
+    "cta": {
+      "title": "Precisa de serviços de corte a laser?",
+      "description": "Obtenha um orçamento grátis para o seu projeto",
+      "button": "Pedir orçamento"
+    },
+    "faq": {
+      "title": "Corte a Laser — Perguntas frequentes",
+      "items": [
+        {
+          "q": "Qual é a espessura máxima que a MSADDI pode cortar a laser?",
+          "a": "Cortamos a laser até 40 mm de espessura numa mesa de laser de fibra de 6000×2500 mm, com precisão de ±0.1 mm — suficiente para peças precisas e séries de produção."
+        },
+        {
+          "q": "Que materiais podem cortar a laser?",
+          "a": "Cortamos a laser aço, aço inoxidável, alumínio, cobre e bronze — chapa metálica ferrosa e não ferrosa."
+        },
+        {
+          "q": "Qual é a precisão do vosso corte a laser?",
+          "a": "A exatidão de corte é de ±0.1 mm, com arestas limpas e sem rebarbas, adequada a peças de precisão e séries de produção."
+        },
+        {
+          "q": "Oferecem corte a laser a clientes fora de Alepo?",
+          "a": "Sim; estamos sediados em Alepo e servimos clientes onde quer que estejam. Envie o seu desenho para obter um orçamento via WhatsApp, telefone (+963 944 244 604) ou e-mail (info@msaddi.com)."
+        }
+      ]
+    }
+  },
+  "cncBending": {
+    "meta": {
+      "title": "Serviços de Dobragem CNC - MSADDI | MSADDI.EST",
+      "description": "Serviços profissionais de dobragem CNC com capacidade de 135T/3200mm. Dobragem precisa de metal com tecnologia CNC em Alepo, Síria."
+    },
+    "hero": {
+      "title": "Dobragem CNC",
+      "subtitle": "Dobragem precisa com controlo digital total",
+      "description": "Oferecemos serviços de dobragem de metal com tecnologia CNC, com 135T de força e 3200mm de comprimento de dobragem, com alta precisão"
+    },
+    "features": {
+      "title": "Características do serviço de dobragem CNC",
+      "items": {
+        "precision": {
+          "title": "Precisão angular",
+          "description": "Dobragem exata com ângulos predefinidos até ±0.5°"
+        },
+        "capacity": {
+          "title": "Força elevada",
+          "description": "135T de força de dobragem com 3200mm de comprimento de trabalho"
+        },
+        "automation": {
+          "title": "Automação total",
+          "description": "Controlo CNC para uma produção consistente e repetível"
+        },
+        "flexibility": {
+          "title": "Alta flexibilidade",
+          "description": "Capaz de dobrar formas complexas com múltiplos ângulos"
+        }
+      }
+    },
+    "specs": {
+      "title": "Especificações técnicas",
+      "bendingForce": "Força de dobragem",
+      "workLength": "Comprimento de trabalho",
+      "maxThickness": "Espessura máxima",
+      "precision": "Precisão",
+      "materials": "Materiais suportados",
+      "values": {
+        "force": "135T",
+        "length": "3200mm",
+        "thickness": "20mm (aço)",
+        "precisionValue": "±0.5°",
+        "materialsList": "Aço, aço inoxidável, alumínio"
+      }
+    },
+    "capabilities": {
+      "title": "Capacidades de dobragem",
+      "description": "Tecnologia avançada de prensa dobradeira para diversas aplicações",
+      "items": {
+        "airBending": "Dobragem ao ar para vários materiais",
+        "bottomBending": "Dobragem a fundo para ângulos vivos",
+        "coining": "Cunhagem para peças de precisão",
+        "hemming": "Agrafagem para acabamento de arestas",
+        "offset": "Dobragem em desnível para perfis complexos",
+        "wipe": "Dobragem por arrasto para raios apertados"
+      }
+    },
+    "process": {
+      "title": "O nosso processo de dobragem",
+      "description": "Abordagem especializada à conformação de metal",
+      "steps": {
+        "design": {
+          "title": "Análise de engenharia",
+          "description": "Revisão do projeto da peça para a sequência de dobras e a seleção de ferramentas"
+        },
+        "setup": {
+          "title": "Programação CNC",
+          "description": "Programação precisa de todos os parâmetros e ângulos de dobragem"
+        },
+        "forming": {
+          "title": "Conformação CNC",
+          "description": "Dobragem automatizada com verificação de ângulos em tempo real"
+        },
+        "inspection": {
+          "title": "Verificação dimensional",
+          "description": "Medição completa para garantir a exatidão"
+        }
+      }
+    },
+    "advantages": {
+      "title": "Vantagens da dobragem CNC",
+      "items": {
+        "repeatability": {
+          "title": "Repetibilidade perfeita",
+          "description": "O controlo CNC garante peças idênticas de cada vez"
+        },
+        "complex": {
+          "title": "Geometrias complexas",
+          "description": "Múltiplas dobras numa única montagem, sem reposicionamento"
+        },
+        "efficiency": {
+          "title": "Elevada eficiência",
+          "description": "Montagem e produção mais rápidas em comparação com a dobragem manual"
+        },
+        "precision": {
+          "title": "Precisão superior",
+          "description": "Tolerâncias apertadas e ângulos consistentes em todas as peças"
+        }
+      }
+    },
+    "gallery": {
+      "title": "Galeria de projetos",
+      "imageAlt": "Amostras de trabalhos de dobragem CNC - MSADDI"
+    },
+    "cta": {
+      "title": "Precisa de serviços de dobragem CNC?",
+      "description": "Obtenha um orçamento grátis para o seu projeto",
+      "button": "Pedir orçamento"
+    },
+    "faq": {
+      "title": "Dobragem CNC — Perguntas frequentes",
+      "items": [
+        {
+          "q": "Qual é a vossa capacidade máxima de dobragem CNC?",
+          "a": "A nossa prensa dobradeira CNC proporciona 135 toneladas de força num comprimento de trabalho de 3200 mm, dobrando aço até 20 mm de espessura com exatidão de ±0.5°."
+        },
+        {
+          "q": "Que materiais podem dobrar?",
+          "a": "Dobramos chapa e placa de aço, aço inoxidável e alumínio na nossa prensa dobradeira CNC."
+        },
+        {
+          "q": "Que comprimento de peça podem dobrar?",
+          "a": "Até 3200 mm de comprimento de dobra numa prensa dobradeira de 135 toneladas — numa única dobra, sem juntas."
+        },
+        {
+          "q": "Como obtenho um orçamento de dobragem CNC?",
+          "a": "Envie os seus desenhos ou uma amostra da peça e responderemos com o preço e o prazo. Contacte-nos via WhatsApp, telefone (+963 944 244 604) ou e-mail (info@msaddi.com)."
+        }
+      ]
+    }
+  },
+  "flangingDishing": {
+    "meta": {
+      "title": "Serviços de Flangeamento e Abaulamento - MSADDI | MSADDI.EST",
+      "description": "Serviços profissionais de flangeamento e abaulamento de metais. Conformação precisa de arestas e modelação de metal em Alepo, Síria."
+    },
+    "hero": {
+      "title": "Flangeamento e Abaulamento",
+      "subtitle": "Conformação profissional de arestas de metal",
+      "description": "Fornecemos serviços especializados de flangeamento e abaulamento para a conformação e dobragem precisas de arestas de metal, com alta exatidão"
+    },
+    "features": {
+      "title": "Características do serviço de flangeamento e abaulamento",
+      "items": {
+        "flanging": {
+          "title": "Flangeamento preciso",
+          "description": "Conformação e dobragem de arestas de metal em ângulos definidos"
+        },
+        "dishing": {
+          "title": "Abaulamento especializado",
+          "description": "Criação de curvaturas circulares e côncavas"
+        },
+        "quality": {
+          "title": "Alta qualidade",
+          "description": "Excelente acabamento de superfície sem distorção"
+        },
+        "custom": {
+          "title": "Soluções personalizadas",
+          "description": "Desenhos à medida para qualquer aplicação industrial"
+        }
+      }
+    },
+    "specs": {
+      "title": "Especificações técnicas",
+      "flangeAngle": "Ângulo da flange",
+      "maxDiameter": "Diâmetro máximo",
+      "thickness": "Gama de espessuras",
+      "materials": "Materiais suportados",
+      "values": {
+        "angle": "30°-180°",
+        "diameter": "2000mm",
+        "thicknessValue": "1-10mm",
+        "materialsList": "Aço, aço inoxidável, alumínio, cobre"
+      }
+    },
+    "applications": {
+      "title": "Aplicações",
+      "description": "Ideais para diversos requisitos industriais",
+      "items": {
+        "tanks": "Tanques de armazenamento e reservatórios sob pressão",
+        "heads": "Tampos abaulados e tampas de extremidade",
+        "containers": "Contentores industriais e tremonhas",
+        "ductwork": "Condutas AVAC e industriais",
+        "architectural": "Elementos metálicos arquitetónicos",
+        "custom": "Componentes conformados personalizados"
+      }
+    },
+    "process": {
+      "title": "Processo de conformação",
+      "description": "Técnica de conformação de metal em duas fases",
+      "steps": {
+        "design": {
+          "title": "Avaliação do projeto",
+          "description": "Avaliação da geometria da peça e dos requisitos do material"
+        },
+        "dishing": {
+          "title": "Operação de abaulamento",
+          "description": "Conformação da forma abaulada ou côncava com prensa hidráulica"
+        },
+        "flanging": {
+          "title": "Operação de flangeamento",
+          "description": "Criação da flange ou aresta com o ângulo definido"
+        },
+        "finishing": {
+          "title": "Acabamento de superfície",
+          "description": "Retoques finais para um aspeto liso e profissional"
+        }
+      }
+    },
+    "advantages": {
+      "title": "Vantagens do serviço",
+      "items": {
+        "structural": {
+          "title": "Integridade estrutural",
+          "description": "Maior resistência e rigidez das peças conformadas"
+        },
+        "seamless": {
+          "title": "Conformação sem costuras",
+          "description": "Construção numa só peça, sem soldadura"
+        },
+        "versatility": {
+          "title": "Versatilidade de projeto",
+          "description": "Várias formas, incluindo plana, cónica e elíptica"
+        },
+        "economy": {
+          "title": "Económico",
+          "description": "Processo eficiente que reduz o desperdício de material"
+        }
+      }
+    },
+    "gallery": {
+      "title": "Galeria de projetos",
+      "imageAlt": "Amostras de trabalhos de flangeamento e abaulamento - MSADDI"
+    },
+    "cta": {
+      "title": "Precisa de serviços de flangeamento e abaulamento?",
+      "description": "Obtenha um orçamento grátis para o seu projeto",
+      "button": "Pedir orçamento"
+    },
+    "faq": {
+      "title": "Flangeamento e Abaulamento — Perguntas frequentes",
+      "items": [
+        {
+          "q": "Que dimensões podem flangear e abaular?",
+          "a": "Flangeamos e abaulamos tampos até 2000 mm de diâmetro, em espessura de material de 1–10 mm, com ângulos de conformação de 30° a 180°."
+        },
+        {
+          "q": "Que materiais podem flangear e abaular?",
+          "a": "Aço, aço inoxidável, alumínio e cobre."
+        },
+        {
+          "q": "Para que serve o flangeamento e abaulamento?",
+          "a": "Conforma fundos abaulados e tampos flangeados para tanques, reservatórios sob pressão, caldeiras e fabricações semelhantes."
+        },
+        {
+          "q": "Onde prestam os serviços de flangeamento e abaulamento?",
+          "a": "Fabricamo-los na nossa oficina de Alepo e servimo-lo onde quer que esteja. Contacte-nos via WhatsApp, telefone (+963 944 244 604) ou e-mail (info@msaddi.com)."
+        }
+      ]
+    }
+  },
+  "customFabrication": {
+    "meta": {
+      "title": "Fabricação Personalizada de Metal - MSADDI | MSADDI.EST",
+      "description": "Serviços de fabricação personalizada de metal. Projeto e fabrico de peças metálicas personalizadas em Alepo, Síria."
+    },
+    "hero": {
+      "title": "Fabricação Personalizada",
+      "subtitle": "Soluções de fabrico completas para as suas necessidades",
+      "description": "Oferecemos serviços completos de fabricação de metal, do projeto à entrega final, de acordo com as suas especificações exatas"
+    },
+    "features": {
+      "title": "Características do serviço de fabricação personalizada",
+      "items": {
+        "design": {
+          "title": "Projeto de engenharia",
+          "description": "Equipa de engenharia especializada para transformar as suas ideias em realidade"
+        },
+        "manufacturing": {
+          "title": "Fabrico integrado",
+          "description": "Corte, dobragem, soldadura e acabamento numa só unidade"
+        },
+        "quality": {
+          "title": "Controlo de qualidade",
+          "description": "Inspeção completa para garantir a plena conformidade"
+        },
+        "delivery": {
+          "title": "Entrega rápida",
+          "description": "Compromisso com os prazos, com elevada qualidade"
+        }
+      }
+    },
+    "specs": {
+      "title": "Serviços disponíveis",
+      "services": {
+        "cutting": "Corte (laser, plasma, mecânico)",
+        "bending": "Dobragem (CNC, hidráulica)",
+        "welding": "Soldadura (MIG, TIG, por arco)",
+        "finishing": "Acabamento (revestimento, retificação, polimento)",
+        "assembly": "Montagem e instalação"
+      }
+    },
+    "capabilities": {
+      "title": "Capacidades completas de fabricação",
+      "description": "Fabrico interno completo, do conceito à conclusão",
+      "items": {
+        "cutting": {
+          "title": "Corte multiprocesso",
+          "description": "Corte a laser, plasma e mecânico para todos os materiais"
+        },
+        "forming": {
+          "title": "Conformação avançada",
+          "description": "Operações de dobragem CNC, calandragem e prensa dobradeira"
+        },
+        "welding": {
+          "title": "Soldadura especializada",
+          "description": "Soldadura MIG, TIG e por arco por profissionais certificados"
+        },
+        "machining": {
+          "title": "Maquinação de precisão",
+          "description": "Maquinação CNC para tolerâncias apertadas"
+        },
+        "finishing": {
+          "title": "Acabamento de superfície",
+          "description": "Retificação, polimento, pintura a pó e pintura"
+        },
+        "assembly": {
+          "title": "Montagem completa",
+          "description": "Serviços completos de montagem e ensaio do produto"
+        }
+      }
+    },
+    "process": {
+      "title": "O nosso processo de fabricação",
+      "description": "Abordagem completa, do conceito à conclusão",
+      "steps": {
+        "consultation": {
+          "title": "Consulta inicial",
+          "description": "Compreensão dos seus requisitos e dos objetivos do projeto"
+        },
+        "design": {
+          "title": "Projeto e engenharia",
+          "description": "Criação de desenhos e especificações detalhados"
+        },
+        "prototyping": {
+          "title": "Prototipagem",
+          "description": "Construção e ensaio de protótipos para aprovação"
+        },
+        "production": {
+          "title": "Produção completa",
+          "description": "Fabrico com processos otimizados"
+        },
+        "qa": {
+          "title": "Garantia de qualidade",
+          "description": "Protocolos rigorosos de ensaio e inspeção"
+        },
+        "delivery": {
+          "title": "Entrega e apoio",
+          "description": "Entrega atempada com apoio contínuo"
+        }
+      }
+    },
+    "industries": {
+      "title": "Indústrias que servimos",
+      "description": "A confiança de diversas indústrias",
+      "items": {
+        "construction": "Construção e infraestruturas",
+        "automotive": "Automóvel e transporte",
+        "industrial": "Equipamento industrial",
+        "agriculture": "Agricultura e pecuária",
+        "food": "Processamento de alimentos e bebidas",
+        "energy": "Energia e serviços públicos",
+        "hvac": "Sistemas AVAC",
+        "architectural": "Serralharia arquitetónica"
+      }
+    },
+    "advantages": {
+      "title": "Por que escolher a fabricação personalizada",
+      "items": {
+        "tailored": {
+          "title": "Soluções à medida",
+          "description": "Cada projeto concebido especificamente para as suas necessidades"
+        },
+        "expertise": {
+          "title": "Competência técnica",
+          "description": "Mais de 60 anos de experiência em fabricação"
+        },
+        "efficiency": {
+          "title": "Solução integrada",
+          "description": "Todos os processos sob o mesmo teto, para maior eficiência"
+        },
+        "scalability": {
+          "title": "Produção escalável",
+          "description": "De protótipos a produção de grande volume"
+        }
+      }
+    },
+    "gallery": {
+      "title": "Galeria de projetos",
+      "imageAlt": "Amostras de trabalhos de fabricação personalizada - MSADDI"
+    },
+    "cta": {
+      "title": "Tem um projeto personalizado?",
+      "description": "Contacte-nos para falar sobre os seus requisitos",
+      "button": "Inicie o seu projeto"
+    },
+    "faq": {
+      "title": "Fabricação Personalizada de Metal — Perguntas frequentes",
+      "items": [
+        {
+          "q": "O que inclui a vossa fabricação personalizada de metal?",
+          "a": "Fabricação de chapa metálica de ponta a ponta: corte a laser, dobragem CNC, flangeamento e abaulamento, soldadura, montagem e acabamento — feita a partir dos seus desenhos."
+        },
+        {
+          "q": "Podem fabricar peças a partir dos meus próprios desenhos?",
+          "a": "Sim. Envie ficheiros CAD ou desenhos e fabricamos conforme a especificação em aço, aço inoxidável, alumínio, cobre ou bronze."
+        },
+        {
+          "q": "Que indústrias servem?",
+          "a": "Construção, fabrico, automóvel, AVAC, energia e indústria em geral."
+        },
+        {
+          "q": "Onde estão localizados e como obtenho um orçamento?",
+          "a": "Estamos sediados em Alepo e servimo-lo onde quer que esteja. Peça um orçamento via WhatsApp, telefone (+963 944 244 604) ou e-mail (info@msaddi.com)."
+        }
+      ]
+    }
+  }
+}

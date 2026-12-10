@@ -6,12 +6,47 @@
     "blog": "Artikelen",
     "contact": "Contact",
     "requestQuote": "Offerte aanvragen",
+    "estimate": "Schat uw prijs",
+    "darkMode": "Donkere modus",
+    "lightMode": "Lichte modus",
     "language": "Taal"
   },
   "footer": {
-    "companyDescription": "MSADDI.EST - Leider in plaatbewerking met meer dan 60 jaar ervaring.",
-    "location": "Al-Shaqeef Industriezone, Aleppo, Syrië",
-    "companyName": "MSADDI.EST"
+    "companyName": "MSADDI.EST",
+    "companyDescription": "MSADDI.EST - Toonaangevend bedrijf in plaatbewerking met meer dan 60 jaar excellentie in precisieproductie.",
+    "quickLinks": "Snelle links",
+    "contactInfo": "Contactgegevens",
+    "businessHours": "Openingstijden",
+    "workDays": "Zaterdag - donderdag",
+    "friday": "Vrijdag",
+    "closed": "Gesloten",
+    "followUs": "Volg ons",
+    "allRightsReserved": "Alle rechten voorbehouden",
+    "copyright": "MSADDI.EST — Alle rechten voorbehouden",
+    "developer": "Ontwerp en ontwikkeling door Imprexus.es",
+    "privacyPolicy": "Privacybeleid",
+    "termsOfService": "Servicevoorwaarden",
+    "email": "E-mail",
+    "phone": "Telefoon",
+    "address": "Adres",
+    "location": "Al-Shaqeef Industriezone, Aleppo, Syrië"
+  },
+  "buttons": {
+    "learnMore": "Meer informatie",
+    "viewAll": "Alles bekijken",
+    "getStarted": "Aan de slag",
+    "submit": "Verzenden",
+    "send": "Bericht verzenden",
+    "close": "Sluiten",
+    "back": "Terug",
+    "next": "Volgende"
+  },
+  "status": {
+    "loading": "Laden...",
+    "success": "Gelukt!",
+    "error": "Fout",
+    "sending": "Verzenden...",
+    "sent": "Bericht succesvol verzonden!"
   },
   "whatsapp": {
     "button": "WhatsApp",
@@ -31,7 +66,7 @@
     "title": "Onze locatie",
     "getDirections": "Route ophalen",
     "location": "Locatie",
-    "zoneType": "Zone type",
+    "zoneType": "Zonetype",
     "industrialArea": "Industriegebied",
     "transportation": "Vervoer",
     "easyAccess": "Gemakkelijke toegang",
@@ -44,9 +79,16 @@
     "selectLanguage": "Taal selecteren",
     "toggleMenu": "Menu schakelen",
     "mapTitle": "MSADDI.EST Locatiekaart",
-    "companyLogo": "MSADDI.EST"
+    "companyLogo": "MSADDI.EST",
+    "closeTooltip": "Tooltip sluiten",
+    "skipToContent": "Ga naar inhoud"
   },
   "placeholders": {
     "workshopImage": "Werkplaats afbeelding"
+  },
+  "errors": {
+    "title": "Oeps! Er is iets misgegaan",
+    "description": "We zijn een onverwachte fout tegengekomen. Probeer het opnieuw.",
+    "persist": "Als het probleem aanhoudt, neem dan"
   }
 }

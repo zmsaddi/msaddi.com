@@ -1,16 +1,117 @@
 {
+  "page": {
+    "title": "Contatta MSADDI.EST - Lavorazione Metalli Siria",
+    "subtitle": "Richiedi un preventivo per taglio laser e lavorazione lamiera",
+    "description": "Contatta MSADDI.EST per servizi professionali di lavorazione metalli ad Aleppo, in Siria. Richiedi preventivi per taglio laser fino a 40mm, piegatura CNC e soluzioni di lamiera su misura.",
+    "imageAlt": "Contatta MSADDI - Servizi Professionali di Lavorazione Metalli ad Aleppo, Siria"
+  },
+  "form": {
+    "title": "Richiedi un preventivo per la lavorazione metalli",
+    "subtitle": "Ricevi preventivi per taglio laser e lamiera entro 24 ore",
+    "fields": {
+      "name": {
+        "label": "Nome completo",
+        "placeholder": "Mario Rossi",
+        "error": "Il nome è obbligatorio"
+      },
+      "email": {
+        "label": "Indirizzo email",
+        "placeholder": "mario@esempio.com",
+        "error": "È richiesta un'email valida"
+      },
+      "phone": {
+        "label": "Numero di telefono",
+        "placeholder": "+1234567890",
+        "error": "Il numero di telefono è obbligatorio"
+      },
+      "subject": {
+        "label": "Oggetto",
+        "placeholder": "Richiesta di progetto",
+        "error": "L'oggetto è obbligatorio"
+      },
+      "message": {
+        "label": "Dettagli del progetto",
+        "placeholder": "Descrivi le tue esigenze di lavorazione metalli (tipo di materiale, spessore, quantità, dimensioni)...",
+        "error": "Il messaggio deve contenere almeno 20 caratteri"
+      }
+    },
+    "submit": "Invia messaggio",
+    "sending": "Invio in corso...",
+    "success": {
+      "title": "Messaggio inviato con successo!",
+      "description": "Grazie per averci contattato. Ti risponderemo al più presto."
+    },
+    "error": {
+      "title": "Invio del messaggio non riuscito",
+      "description": "Qualcosa è andato storto. Riprova o contattaci direttamente."
+    },
+    "attachment": {
+      "label": "Allegato (facoltativo)",
+      "upload": "Clicca per caricare un file (max 20 MB)",
+      "supported": "Supportati: immagini, PDF, Word, Excel, CSV, file CAD (AutoCAD, SolidWorks, Inventor, STEP, IGES, STL), archivi — max 20 MB",
+      "errorSize": "La dimensione del file deve essere inferiore a 20 MB",
+      "errorType": "Tipo di file non supportato. Carica immagini, PDF, documenti, file CAD o archivi compressi.",
+      "errorTooMany": "Massimo 10 file.",
+      "errorTotalSize": "La dimensione totale dei file supera i 40 MB.",
+      "addMore": "Aggiungi altri file",
+      "remove": "Rimuovi file"
+    }
+  },
+  "info": {
+    "title": "Informazioni di contatto",
+    "subtitle": "Contattaci direttamente",
+    "phone": "+963 944 244 604",
+    "email": "info@msaddi.com",
+    "items": {
+      "email": {
+        "label": "Email",
+        "value": "info@msaddi.com"
+      },
+      "phone": {
+        "label": "Telefono",
+        "value": "+963 944 244 604"
+      },
+      "whatsapp": {
+        "label": "WhatsApp",
+        "value": "+963 944 244 604"
+      },
+      "address": {
+        "label": "Indirizzo",
+        "value": "Zona Industriale Al-Shaqeef, Aleppo, Siria"
+      }
+    }
+  },
+  "hours": {
+    "title": "Orari di apertura",
+    "days": {
+      "weekdays": "Sabato - Giovedì",
+      "weekend": "Venerdì"
+    },
+    "times": {
+      "weekdays": "8:00 - 18:00",
+      "weekend": "Chiuso"
+    }
+  },
   "map": {
+    "title": "La nostra posizione",
+    "subtitle": "Visita il nostro stabilimento",
     "address": "Zona Industriale Al-Shaqeef, Aleppo, Siria",
-    "companyName": "MSADDI.EST Fabbricazione Metalli",
+    "companyName": "MSADDI.EST Lavorazione Metalli",
     "getDirections": "Ottieni indicazioni",
     "location": "Posizione",
     "alShaqeef": "Zona Al-Shaqeef",
     "zoneType": "Tipo di zona",
-    "industrialArea": "Zona industriale",
+    "industrialArea": "Area industriale",
     "transportation": "Trasporto",
-    "easyAccess": "Facile accesso"
+    "easyAccess": "Accesso facile"
   },
   "accessibility": {
-    "mapTitle": "Mappa della posizione MSADDI.EST"
+    "mapTitle": "Mappa posizione MSADDI.EST"
+  },
+  "cta": {
+    "title": "Pronto a iniziare il tuo progetto di lavorazione metalli?",
+    "subtitle": "Ottieni servizi professionali di taglio laser e lavorazione lamiera in Siria",
+    "whatsapp": "Chatta su WhatsApp",
+    "call": "Chiama ora"
   }
 }

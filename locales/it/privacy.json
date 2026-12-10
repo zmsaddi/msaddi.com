@@ -1,1 +1,37 @@
-{}
+{
+  "page": {
+    "title": "Informativa sulla privacy - MSADDI.EST",
+    "description": "Informativa sulla privacy per i servizi di lavorazione metalli MSADDI.EST in Siria",
+    "lastUpdated": "Ultimo aggiornamento"
+  },
+  "sections": {
+    "introduction": {
+      "title": "Introduzione",
+      "content": "In MSADDI.EST ci impegniamo a proteggere la tua privacy e a garantire la sicurezza delle tue informazioni personali. La presente informativa sulla privacy spiega come raccogliamo, utilizziamo e proteggiamo i tuoi dati quando utilizzi il nostro sito web o i nostri servizi."
+    },
+    "dataCollection": {
+      "title": "Informazioni che raccogliamo",
+      "content": "Raccogliamo le seguenti informazioni quando ci contatti o richiedi un preventivo:",
+      "items": {
+        "name": "Nome e ragione sociale",
+        "email": "Indirizzo email",
+        "phone": "Numero di telefono",
+        "message": "Dettagli e requisiti del progetto"
+      }
+    },
+    "dataUse": {
+      "title": "Come utilizziamo le tue informazioni",
+      "content": "Utilizziamo le tue informazioni esclusivamente per rispondere alle tue richieste, fornire preventivi per i servizi di lavorazione metalli e comunicare in merito ai tuoi progetti. Non vendiamo né condividiamo mai le tue informazioni personali con terze parti per finalità di marketing."
+    },
+    "dataProtection": {
+      "title": "Protezione dei dati",
+      "content": "Adottiamo misure di sicurezza conformi agli standard del settore per proteggere le tue informazioni personali da accessi, divulgazioni o usi impropri non autorizzati. I tuoi dati sono conservati in modo sicuro e accessibili solo al personale autorizzato."
+    },
+    "contact": {
+      "title": "Contattaci",
+      "content": "Per qualsiasi domanda sulla nostra informativa sulla privacy o su come trattiamo i tuoi dati, contattaci:",
+      "email": "Email",
+      "phone": "Telefono"
+    }
+  }
+}

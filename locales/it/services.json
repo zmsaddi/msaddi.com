@@ -1,31 +1,140 @@
 {
+  "page": {
+    "title": "Servizi di Lavorazione Metalli Siria",
+    "subtitle": "Taglio Laser e Lavorazione Lamiera Professionali",
+    "description": "Servizi completi di lavorazione metalli ad Aleppo: taglio laser di precisione fino a 40mm, piegatura CNC, soluzioni di lamiera personalizzate per applicazioni industriali",
+    "imageAlt": "Servizi di Taglio Laser e CNC MSADDI - Officina Industriale ad Aleppo, Siria"
+  },
   "services": {
     "laserCutting": {
-      "title": "Taglio Laser",
-      "description": "Taglio laser fino a 40mm acciaio"
+      "title": "Servizi di Taglio Laser",
+      "description": "Servizi di taglio laser industriale con capacità 6000×2500mm per lamiere di acciaio inossidabile, alluminio, rame e ottone fino a 40mm di spessore",
+      "features": {
+        "workSize": "Grande formato: taglio laser 6000×2500mm",
+        "materials": "Materiali: acciaio inossidabile, acciaio al carbonio, alluminio, rame, ottone",
+        "thickness": {
+          "title": "Spessore massimo di taglio:",
+          "steel": "40mm - Acciaio inossidabile e acciaio al carbonio",
+          "aluminum": "20mm - Lamiere di alluminio",
+          "copper": "12mm - Rame e ottone"
+        }
+      },
+      "benefits": [
+        "Taglio laser CNC di precisione con tolleranza ±0.1mm",
+        "Minimo spreco di materiale e bordi puliti",
+        "Forme complesse e parti metalliche personalizzate",
+        "Tempi di consegna rapidi per progetti industriali"
+      ]
     },
     "bending": {
-      "title": "Piegatura CNC",
-      "description": "Pressa piegatrice 135T"
+      "title": "Servizi di Piegatura Metalli CNC",
+      "description": "Piegatura professionale della lamiera con pressa piegatrice CNC 135T per lavorazione metalli di precisione fino a 3200mm",
+      "features": {
+        "equipment": "Pressa piegatrice CNC 135T/3200mm",
+        "capacity": "Capacità di forza di piegatura 135 tonnellate",
+        "length": "Lunghezza massima di piegatura 3200mm"
+      },
+      "benefits": [
+        "Piegatura angolare di precisione con accuratezza ±0.5°",
+        "Ripetibilità costante per le produzioni di serie",
+        "Lamiera fino a 20mm di spessore",
+        "Parti metalliche personalizzate con pieghe multiple complesse"
+      ]
     },
     "flanging": {
-      "title": "Flangiatura",
-      "description": "Fondi per serbatoi e silos",
+      "title": "Servizi di Bordatura e Bombatura",
+      "description": "Formatura industriale dei metalli per serbatoi, recipienti in pressione e produzione di attrezzature pesanti in Siria",
+      "applications": [
+        "Produzione di fondi per serbatoi per il settore Oil & Gas",
+        "Silos industriali e serbatoi di stoccaggio",
+        "Componenti per autocisterne stradali e ferroviarie",
+        "Fondi per recipienti in pressione e fondi bombati",
+        "Parti per attrezzature industriali pesanti"
+      ],
       "benefits": [
-        "Soluzioni di formatura personalizzate",
-        "Capacità di grande diametro",
-        "Varie qualità di materiali",
-        "Processi certificati di qualità"
+        "Soluzioni di formatura metalli personalizzate",
+        "Fondi per serbatoi di grande diametro",
+        "Qualità di acciaio inossidabile e acciaio al carbonio",
+        "Lavorazione metalli di qualità premium"
       ]
     },
     "customFabrication": {
-      "title": "Fabbricazione su Misura",
-      "description": "Soluzioni complete"
+      "title": "Fabbricazione Lamiera su Misura",
+      "description": "Servizi completi di fabbricazione metalli personalizzata in Siria - dalla progettazione CAD alle parti metalliche industriali finite",
+      "process": [
+        "Progettazione CAD e consulenza ingegneristica",
+        "Selezione dei materiali (acciaio, inox, alluminio)",
+        "Taglio laser di precisione e lavorazione CNC",
+        "Controllo qualità e verifica delle tolleranze",
+        "Finitura superficiale e verniciatura a polvere",
+        "Supporto alla consegna e all'installazione in tutta la Siria"
+      ],
+      "benefits": [
+        "Produzione di parti metalliche personalizzate",
+        "Supporto ingegneristico e servizi CAD",
+        "Capacità dal prototipo alla produzione",
+        "Dai piccoli lotti alla produzione di massa"
+      ]
     },
     "labels": {
       "features": "Caratteristiche:",
       "applications": "Applicazioni:",
       "process": "Il nostro processo:"
     }
+  },
+  "industries": {
+    "title": "Settori che serviamo in Siria e Medio Oriente",
+    "list": [
+      "Settore Oil & Gas",
+      "Edilizia e infrastrutture",
+      "Attrezzature agricole",
+      "Trasporti e automotive",
+      "Produzione industriale",
+      "Energia e generazione elettrica"
+    ]
+  },
+  "cta": {
+    "title": "Hai bisogno di lavorazione metalli su misura in Siria?",
+    "subtitle": "Ottieni preventivi professionali per taglio laser e lavorazione lamiera da MSADDI.EST",
+    "button": "Richiedi preventivo gratuito"
+  },
+  "capabilities": {
+    "title": "Capacità di produzione",
+    "subtitle": "Spessore massimo di taglio laser e specifiche principali delle macchine. I valori sono indicativi e variano in base al tipo e alle condizioni del materiale.",
+    "materialHeader": "Materiale",
+    "thicknessHeader": "Spessore max di taglio laser",
+    "materials": [
+      {
+        "name": "Acciaio inossidabile",
+        "max": "fino a 40 mm"
+      },
+      {
+        "name": "Acciaio dolce (al carbonio)",
+        "max": "fino a 40 mm"
+      },
+      {
+        "name": "Alluminio",
+        "max": "fino a 20 mm"
+      },
+      {
+        "name": "Rame / ottone",
+        "max": "fino a 12 mm"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Area di taglio",
+        "value": "6000 × 2500 mm"
+      },
+      {
+        "label": "Forza di piegatura CNC",
+        "value": "135 T / 3200 mm"
+      },
+      {
+        "label": "Precisione di taglio",
+        "value": "±0.1 mm"
+      }
+    ],
+    "note": "Inviaci il tuo disegno o le dimensioni per confermare la fattibilità e lo spessore giusto per il tuo progetto."
   }
 }

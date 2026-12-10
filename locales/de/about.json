@@ -1,8 +1,89 @@
 {
   "page": {
-    "title": "Über MSADDI - Blechverarbeitung Syrien"
+    "title": "Über MSADDI.EST - Metallverarbeitung Syrien",
+    "subtitle": "Führende Blechbearbeitung und Laserschneiddienste seit 1960",
+    "imageAlt": "MSADDI Firmengeschichte - Über 60 Jahre Erfahrung in der Metallverarbeitung Aleppo Syrien"
   },
   "intro": {
-    "title": "Über 60 Jahre Exzellenz in der Metallverarbeitung"
+    "title": "Über 60 Jahre Exzellenz in der Metallverarbeitung in Syrien",
+    "description": "MSADDI.EST ist ein führendes Metallverarbeitungsunternehmen in Aleppo, Syrien, spezialisiert auf Laserschneiddienste, CNC-Abkanten und maßgeschneiderte Blechlösungen. Mit über 60 Jahren Erfahrung bedienen unsere Laserschneidkapazität von 6000×2500mm und unsere Abkantpresse mit 135T die Bau-, Automobil- und Industriebranche in ganz Syrien und im Nahen Osten."
+  },
+  "mission": {
+    "title": "Unsere Mission",
+    "description": "Erstklassige Blechbearbeitungs- und Laserschneiddienste in Syrien anzubieten und präzisionsgefertigte Metallteile mit fortschrittlicher CNC-Technologie, handwerklichem Können und internationalen Qualitätsstandards zu liefern."
+  },
+  "vision": {
+    "title": "Unsere Vision",
+    "description": "Der führende Anbieter von Metallverarbeitungs- und Laserschneiddiensten in Syrien und im Nahen Osten zu sein, anerkannt für 40mm Schnittkapazität, präzise Toleranzen und zuverlässige industrielle Metalllösungen."
+  },
+  "values": {
+    "title": "Unsere Grundwerte",
+    "items": {
+      "quality": {
+        "title": "Qualitätsexzellenz",
+        "description": "Wir halten in jedem Projekt höchste Standards ein und gewährleisten Präzision und Langlebigkeit in all unseren Produkten."
+      },
+      "innovation": {
+        "title": "Innovation",
+        "description": "Wir investieren kontinuierlich in modernste Technologie und Techniken, um unseren Kunden die besten Lösungen zu bieten."
+      },
+      "integrity": {
+        "title": "Integrität",
+        "description": "Wir bauen dauerhafte Beziehungen durch ehrliche Kommunikation, transparente Preise und zuverlässigen Service auf."
+      },
+      "safety": {
+        "title": "Sicherheit zuerst",
+        "description": "Wir priorisieren die Sicherheit unserer Belegschaft und halten strenge Sicherheitsprotokolle in allen Betriebsabläufen ein."
+      }
+    }
+  },
+  "timeline": {
+    "title": "Unser Weg",
+    "milestones": [
+      {
+        "year": "1960",
+        "title": "Gründung",
+        "description": "MSADDI.EST wird in Aleppo gegründet, mit der Vision, die Metallverarbeitung zu revolutionieren"
+      },
+      {
+        "year": "2005",
+        "title": "Expansion",
+        "description": "Große Werkserweiterung und Einführung fortschrittlicher Laserschneidtechnologie"
+      },
+      {
+        "year": "2015",
+        "title": "Innovation",
+        "description": "Einführung modernster CNC-Maschinen und Qualitätsmanagementsysteme"
+      },
+      {
+        "year": "2020",
+        "title": "Exzellenz",
+        "description": "Verbesserte Qualitätsstandards und Erweiterung der Dienste auf internationale Märkte"
+      },
+      {
+        "year": "2024",
+        "title": "Zukunft",
+        "description": "Fortführung unseres Vermächtnisses mit modernster Technologie und nachhaltigen Praktiken"
+      }
+    ]
+  },
+  "expertise": {
+    "title": "Unsere Expertise",
+    "description": "Mit über sechs Jahrzehnten Erfahrung bringen wir unübertroffene Expertise in jedes Projekt ein",
+    "stats": {
+      "years": "60+",
+      "yearsLabel": "Jahre Erfahrung",
+      "projects": "Hunderte",
+      "projectsLabel": "Abgeschlossene Projekte",
+      "clients": "Dutzende",
+      "clientsLabel": "Kunden",
+      "team": "50+",
+      "teamLabel": "Expertenteam"
+    }
+  },
+  "cta": {
+    "title": "Bereit, mit uns zu arbeiten?",
+    "subtitle": "Lassen Sie uns besprechen, wie wir bei Ihrem nächsten Projekt helfen können",
+    "button": "Kontakt aufnehmen"
   }
 }

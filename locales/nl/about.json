@@ -1,8 +1,89 @@
 {
   "page": {
-    "title": "About MSADDI"
+    "title": "Over MSADDI.EST - Metaalbewerking Syrië",
+    "subtitle": "Toonaangevende plaatbewerking en lasersnijdiensten sinds 1960",
+    "imageAlt": "Geschiedenis van MSADDI - 60+ jaar ervaring in metaalbewerking Aleppo Syrië"
   },
   "intro": {
-    "title": "Excellence in Metal Fabrication"
+    "title": "60+ jaar excellentie in metaalbewerking in Syrië",
+    "description": "MSADDI.EST is een vooraanstaand metaalbewerkingsbedrijf in Aleppo, Syrië, gespecialiseerd in lasersnijdiensten, CNC-kanten en op maat gemaakte plaatwerkoplossingen. Met meer dan 60 jaar ervaring bedienen onze lasersnijcapaciteit van 6000×2500mm en 135T-kantbank de bouw-, automobiel- en industriesector in heel Syrië en het Midden-Oosten."
+  },
+  "mission": {
+    "title": "Onze missie",
+    "description": "Superieure plaatbewerking en lasersnijdiensten bieden in Syrië, met precisiegemaakte metalen onderdelen dankzij geavanceerde CNC-technologie, vakmanschap en internationale kwaliteitsnormen."
+  },
+  "vision": {
+    "title": "Onze visie",
+    "description": "De toonaangevende aanbieder van metaalbewerking en lasersnijdiensten in Syrië en het Midden-Oosten zijn, erkend om een snijcapaciteit van 40mm, nauwkeurige toleranties en betrouwbare industriële metaaloplossingen."
+  },
+  "values": {
+    "title": "Onze kernwaarden",
+    "items": {
+      "quality": {
+        "title": "Kwaliteitsexcellentie",
+        "description": "Wij hanteren de hoogste normen in elk project en garanderen precisie en duurzaamheid in al onze producten."
+      },
+      "innovation": {
+        "title": "Innovatie",
+        "description": "Wij investeren voortdurend in geavanceerde technologie en technieken om de beste oplossingen voor onze klanten te bieden."
+      },
+      "integrity": {
+        "title": "Integriteit",
+        "description": "Wij bouwen duurzame relaties op door eerlijke communicatie, transparante prijzen en betrouwbare service."
+      },
+      "safety": {
+        "title": "Veiligheid voorop",
+        "description": "Wij geven prioriteit aan de veiligheid van ons personeel en handhaven strikte veiligheidsprotocollen bij alle werkzaamheden."
+      }
+    }
+  },
+  "timeline": {
+    "title": "Onze reis",
+    "milestones": [
+      {
+        "year": "1960",
+        "title": "Oprichting",
+        "description": "MSADDI.EST opgericht in Aleppo met de visie om de metaalbewerking te vernieuwen"
+      },
+      {
+        "year": "2005",
+        "title": "Uitbreiding",
+        "description": "Grote uitbreiding van de faciliteit en introductie van geavanceerde lasersnijtechnologie"
+      },
+      {
+        "year": "2015",
+        "title": "Innovatie",
+        "description": "Invoering van ultramoderne CNC-machines en kwaliteitsmanagementsystemen"
+      },
+      {
+        "year": "2020",
+        "title": "Excellentie",
+        "description": "Verbeterde kwaliteitsnormen en uitbreiding van diensten naar internationale markten"
+      },
+      {
+        "year": "2024",
+        "title": "Toekomst",
+        "description": "Voortzetting van onze nalatenschap met geavanceerde technologie en duurzame praktijken"
+      }
+    ]
+  },
+  "expertise": {
+    "title": "Onze expertise",
+    "description": "Met meer dan zes decennia ervaring brengen wij ongeëvenaarde expertise naar elk project",
+    "stats": {
+      "years": "60+",
+      "yearsLabel": "Jaar ervaring",
+      "projects": "Honderden",
+      "projectsLabel": "Voltooide projecten",
+      "clients": "Tientallen",
+      "clientsLabel": "Klanten",
+      "team": "50+",
+      "teamLabel": "Ervaren team"
+    }
+  },
+  "cta": {
+    "title": "Klaar om met ons samen te werken?",
+    "subtitle": "Laten we bespreken hoe wij u met uw volgende project kunnen helpen",
+    "button": "Neem contact op"
   }
 }

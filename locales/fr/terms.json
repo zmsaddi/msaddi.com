@@ -1,16 +1,45 @@
 {
+  "page": {
+    "title": "Conditions d'utilisation - MSADDI.EST",
+    "description": "Conditions d'utilisation des services de fabrication métallique MSADDI.EST en Syrie",
+    "lastUpdated": "Dernière mise à jour"
+  },
   "sections": {
     "acceptance": {
-      "title": "Acceptation",
-      "content": "En utilisant ce site, vous acceptez nos conditions."
+      "title": "Acceptation des conditions",
+      "content": "En utilisant notre site web ou nos services, vous acceptez ces conditions d'utilisation. Si vous n'acceptez pas ces conditions, veuillez ne pas utiliser nos services."
     },
     "services": {
-      "title": "Services",
-      "content": "MSADDI.EST fournit des services de fabrication métallique."
+      "title": "Nos Services",
+      "content": "MSADDI.EST fournit des services professionnels de fabrication métallique, notamment :",
+      "items": {
+        "laser": "Découpe laser jusqu'à 40mm d'épaisseur",
+        "bending": "Pliage CNC d'une capacité de 135T/3200mm",
+        "flanging": "Services de bordage et emboutissage",
+        "custom": "Solutions de fabrication métallique sur mesure"
+      }
+    },
+    "ordering": {
+      "title": "Processus de commande",
+      "content": "Toutes les commandes sont soumises à acceptation et disponibilité. Nous nous réservons le droit de refuser le service à quiconque. Les devis sont valables 30 jours sauf indication contraire. Le prix final peut varier en fonction du coût des matériaux et des spécifications du projet."
+    },
+    "pricing": {
+      "title": "Tarification et paiement",
+      "content": "Les prix sont susceptibles d'être modifiés sans préavis. Les conditions de paiement sont de 30 jours nets sauf accord contraire. Nous acceptons les virements bancaires et les paiements en espèces. Un acompte peut être exigé pour les commandes importantes."
+    },
+    "warranty": {
+      "title": "Qualité et garantie",
+      "content": "Nous garantissons la qualité de notre savoir-faire conformément aux normes du secteur. Tout défaut résultant de notre processus de fabrication sera corrigé sans frais supplémentaires. Cette garantie ne couvre pas l'usure normale ni les dommages résultant d'une mauvaise utilisation."
     },
     "liability": {
-      "title": "Responsabilité",
-      "content": "Limitation de responsabilité selon la loi applicable."
+      "title": "Limitation de responsabilité",
+      "content": "MSADDI.EST ne saurait être tenue responsable des dommages indirects, accessoires ou consécutifs découlant de l'utilisation de nos services. Notre responsabilité totale ne saurait excéder le montant payé pour le service concerné."
+    },
+    "contact": {
+      "title": "Informations de Contact",
+      "content": "Pour toute question concernant ces conditions d'utilisation, veuillez nous contacter à :",
+      "email": "Email",
+      "phone": "Téléphone"
     }
   }
 }

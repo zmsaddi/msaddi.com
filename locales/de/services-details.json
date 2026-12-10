@@ -1,0 +1,575 @@
+{
+  "laserCutting": {
+    "meta": {
+      "title": "Laserschneiddienste - MSADDI | MSADDI.EST",
+      "description": "Hochpräzise Laserschneiddienste bis 40mm Dicke mit 6000×2500mm Arbeitsbereich. Fortschrittliche Faserlasertechnologie für Metalle in Aleppo, Syrien."
+    },
+    "hero": {
+      "title": "Laserschneiden",
+      "subtitle": "Fortschrittliche Schneidtechnologie mit hoher Präzision",
+      "description": "Wir bieten Laserschneiddienste mit der neuesten Faserlasertechnologie für Materialien bis 40mm Dicke mit einem Arbeitsbereich von 6000×2500mm"
+    },
+    "features": {
+      "title": "Merkmale des Laserschneiddienstes",
+      "items": {
+        "precision": {
+          "title": "Höchste Präzision",
+          "description": "Schnittgenauigkeit bis ±0.1mm mit sauberen Kanten"
+        },
+        "capacity": {
+          "title": "Große Kapazität",
+          "description": "Arbeitsbereich von 6000×2500mm und Dicke bis 40mm"
+        },
+        "speed": {
+          "title": "Hohe Geschwindigkeit",
+          "description": "Hohe Produktivität bei gleichbleibender Qualität"
+        },
+        "materials": {
+          "title": "Materialvielfalt",
+          "description": "Schneiden aller Arten von Eisen- und Nichteisenmetallen"
+        }
+      }
+    },
+    "specs": {
+      "title": "Technische Daten",
+      "maxThickness": "Maximale Dicke",
+      "workArea": "Arbeitsbereich",
+      "laserType": "Lasertyp",
+      "precision": "Präzision",
+      "materials": "Unterstützte Materialien",
+      "values": {
+        "thickness": "40mm",
+        "area": "6000×2500mm",
+        "type": "Faserlaser",
+        "precisionValue": "±0.1mm",
+        "materialsList": "Stahl, Edelstahl, Aluminium, Kupfer, Bronze"
+      }
+    },
+    "applications": {
+      "title": "Anwendungen & Branchen",
+      "description": "Unsere Laserschneiddienste sind ideal für verschiedene Branchen und Anwendungen",
+      "items": {
+        "automotive": "Automobilkomponenten und -teile",
+        "construction": "Bau- und Architekturmetallbau",
+        "manufacturing": "Industrielle Fertigung und Maschinenbau",
+        "hvac": "HLK-Systeme und Luftkanäle",
+        "aerospace": "Präzisionskomponenten für die Luft- und Raumfahrt",
+        "custom": "Maßgeschneiderte Metallverarbeitungsprojekte"
+      }
+    },
+    "process": {
+      "title": "Unser Prozess",
+      "description": "Professioneller Ablauf vom Entwurf bis zur Lieferung",
+      "steps": {
+        "design": {
+          "title": "Entwurfsprüfung",
+          "description": "Wir prüfen Ihre CAD-Dateien und Spezifikationen, um optimale Schnittparameter zu gewährleisten"
+        },
+        "optimization": {
+          "title": "Materialoptimierung",
+          "description": "Effiziente Schachtelungsalgorithmen zur Minimierung von Materialverlust und Senkung der Kosten"
+        },
+        "cutting": {
+          "title": "Präzisionsschneiden",
+          "description": "Modernstes Faserlaserschneiden mit Qualitätsüberwachung in Echtzeit"
+        },
+        "inspection": {
+          "title": "Qualitätsprüfung",
+          "description": "Gründliche Prüfung, um sicherzustellen, dass die Teile Ihren genauen Spezifikationen entsprechen"
+        },
+        "delivery": {
+          "title": "Schnelle Lieferung",
+          "description": "Pünktliche Lieferung mit sorgfältiger Verpackung zum Schutz Ihrer Teile"
+        }
+      }
+    },
+    "advantages": {
+      "title": "Warum Sie unsere Laserschneiddienste wählen sollten",
+      "items": {
+        "noContact": {
+          "title": "Berührungsloses Schneiden",
+          "description": "Laserschneiden ist ein berührungsloser Prozess, der Werkzeugverschleiß und Materialverzug ausschließt"
+        },
+        "flexibility": {
+          "title": "Gestaltungsflexibilität",
+          "description": "Komplexe Formen und filigrane Designs können mühelos geschnitten werden"
+        },
+        "speed": {
+          "title": "Schnelle Bearbeitung",
+          "description": "Hohe Schnittgeschwindigkeiten bedeuten kürzere Durchlaufzeiten für Ihre Projekte"
+        },
+        "quality": {
+          "title": "Gleichbleibende Qualität",
+          "description": "Computergesteuerte Präzision gewährleistet Wiederholgenauigkeit bei allen Teilen"
+        },
+        "minimal": {
+          "title": "Minimale Nachbearbeitung",
+          "description": "Saubere Schnitte reduzieren oder beseitigen die Notwendigkeit von Nachbearbeitungen"
+        },
+        "versatile": {
+          "title": "Materialvielfalt",
+          "description": "Funktioniert mit verschiedenen Metallarten und -dicken"
+        }
+      }
+    },
+    "gallery": {
+      "title": "Projektgalerie",
+      "imageAlt": "Arbeitsproben Laserschneiden - MSADDI"
+    },
+    "cta": {
+      "title": "Benötigen Sie Laserschneiddienste?",
+      "description": "Erhalten Sie ein kostenloses Angebot für Ihr Projekt",
+      "button": "Angebot anfordern"
+    },
+    "faq": {
+      "title": "Laserschneiden — Häufig gestellte Fragen",
+      "items": [
+        {
+          "q": "Welche maximale Dicke kann MSADDI laserschneiden?",
+          "a": "Wir schneiden per Laser bis 40 mm Dicke auf einem 6000×2500 mm Faserlaser-Bett, mit ±0.1 mm Präzision — ausreichend für präzise Teile und Serienfertigung."
+        },
+        {
+          "q": "Welche Materialien können Sie laserschneiden?",
+          "a": "Wir schneiden per Laser Stahl, Edelstahl, Aluminium, Kupfer und Bronze — sowohl Eisen- als auch Nichteisenblech."
+        },
+        {
+          "q": "Wie genau ist Ihr Laserschneiden?",
+          "a": "Die Schnittgenauigkeit beträgt ±0.1 mm mit sauberen, gratfreien Kanten, geeignet für Präzisionsteile und Serienfertigung."
+        },
+        {
+          "q": "Bieten Sie Laserschneiden auch für Kunden außerhalb von Aleppo an?",
+          "a": "Ja; wir sind in Aleppo ansässig und bedienen Kunden, wo immer sie sind. Senden Sie Ihre Zeichnung, um ein Angebot zu erhalten, per WhatsApp, Telefon (+963 944 244 604) oder E-Mail (info@msaddi.com)."
+        }
+      ]
+    }
+  },
+  "cncBending": {
+    "meta": {
+      "title": "CNC-Abkantdienste - MSADDI | MSADDI.EST",
+      "description": "Professionelle CNC-Abkantdienste mit 135T/3200mm Kapazität. Präzises Metallabkanten mit CNC-Technologie in Aleppo, Syrien."
+    },
+    "hero": {
+      "title": "CNC-Abkanten",
+      "subtitle": "Präzises Abkanten mit vollständiger digitaler Steuerung",
+      "description": "Wir bieten Metallabkantdienste mit CNC-Technologie mit 135T Kraft und 3200mm Abkantlänge mit hoher Präzision"
+    },
+    "features": {
+      "title": "Merkmale des CNC-Abkantdienstes",
+      "items": {
+        "precision": {
+          "title": "Winkelpräzision",
+          "description": "Genaues Abkanten mit vordefinierten Winkeln bis ±0.5°"
+        },
+        "capacity": {
+          "title": "Hohe Kraft",
+          "description": "135T Abkantkraft mit 3200mm Arbeitslänge"
+        },
+        "automation": {
+          "title": "Vollautomatisierung",
+          "description": "CNC-Steuerung für konstante und wiederholbare Produktion"
+        },
+        "flexibility": {
+          "title": "Hohe Flexibilität",
+          "description": "Fähig, komplexe Formen mit mehreren Winkeln zu biegen"
+        }
+      }
+    },
+    "specs": {
+      "title": "Technische Daten",
+      "bendingForce": "Abkantkraft",
+      "workLength": "Arbeitslänge",
+      "maxThickness": "Maximale Dicke",
+      "precision": "Präzision",
+      "materials": "Unterstützte Materialien",
+      "values": {
+        "force": "135T",
+        "length": "3200mm",
+        "thickness": "20mm (Stahl)",
+        "precisionValue": "±0.5°",
+        "materialsList": "Stahl, Edelstahl, Aluminium"
+      }
+    },
+    "capabilities": {
+      "title": "Abkantfähigkeiten",
+      "description": "Fortschrittliche Abkantpressentechnologie für vielfältige Anwendungen",
+      "items": {
+        "airBending": "Freibiegen für verschiedene Materialien",
+        "bottomBending": "Prägebiegen für scharfe Winkel",
+        "coining": "Prägen für Präzisionsteile",
+        "hemming": "Falzen zur Kantenveredelung",
+        "offset": "Versatzbiegen für komplexe Profile",
+        "wipe": "Schwenkbiegen für enge Radien"
+      }
+    },
+    "process": {
+      "title": "Unser Abkantprozess",
+      "description": "Fachkundiger Ansatz zur Metallumformung",
+      "steps": {
+        "design": {
+          "title": "Technische Analyse",
+          "description": "Prüfung des Teilentwurfs für Biegereihenfolge und Werkzeugauswahl"
+        },
+        "setup": {
+          "title": "CNC-Programmierung",
+          "description": "Präzise Programmierung aller Abkantparameter und Winkel"
+        },
+        "forming": {
+          "title": "CNC-Umformung",
+          "description": "Automatisiertes Abkanten mit Winkelprüfung in Echtzeit"
+        },
+        "inspection": {
+          "title": "Maßkontrolle",
+          "description": "Umfassende Vermessung zur Sicherstellung der Genauigkeit"
+        }
+      }
+    },
+    "advantages": {
+      "title": "Vorteile des CNC-Abkantens",
+      "items": {
+        "repeatability": {
+          "title": "Perfekte Wiederholgenauigkeit",
+          "description": "Die CNC-Steuerung gewährleistet jedes Mal identische Teile"
+        },
+        "complex": {
+          "title": "Komplexe Geometrien",
+          "description": "Mehrere Biegungen in einer Aufspannung ohne Umpositionieren"
+        },
+        "efficiency": {
+          "title": "Hohe Effizienz",
+          "description": "Schnellere Einrichtung und Produktion im Vergleich zum manuellen Abkanten"
+        },
+        "precision": {
+          "title": "Höchste Präzision",
+          "description": "Enge Toleranzen und konstante Winkel bei allen Teilen"
+        }
+      }
+    },
+    "gallery": {
+      "title": "Projektgalerie",
+      "imageAlt": "Arbeitsproben CNC-Abkanten - MSADDI"
+    },
+    "cta": {
+      "title": "Benötigen Sie CNC-Abkantdienste?",
+      "description": "Erhalten Sie ein kostenloses Angebot für Ihr Projekt",
+      "button": "Angebot anfordern"
+    },
+    "faq": {
+      "title": "CNC-Abkanten — Häufig gestellte Fragen",
+      "items": [
+        {
+          "q": "Was ist Ihre maximale CNC-Abkantkapazität?",
+          "a": "Unsere CNC-Abkantpresse liefert 135 Tonnen Kraft über eine Arbeitslänge von 3200 mm und kantet Stahl bis 20 mm Dicke mit ±0.5° Genauigkeit ab."
+        },
+        {
+          "q": "Welche Materialien können Sie abkanten?",
+          "a": "Wir kanten Stahl, Edelstahl und Aluminium als Blech und Platte auf unserer CNC-Abkantpresse ab."
+        },
+        {
+          "q": "Wie lang kann ein Teil sein, das Sie abkanten?",
+          "a": "Bis zu 3200 mm Abkantlänge auf einer 135-Tonnen-Abkantpresse — in einer einzigen Biegung, ohne Fügestellen."
+        },
+        {
+          "q": "Wie erhalte ich ein Angebot für CNC-Abkanten?",
+          "a": "Senden Sie Ihre Zeichnungen oder ein Muster des Teils und wir melden uns mit Preis und Lieferzeit. Erreichen Sie uns per WhatsApp, Telefon (+963 944 244 604) oder E-Mail (info@msaddi.com)."
+        }
+      ]
+    }
+  },
+  "flangingDishing": {
+    "meta": {
+      "title": "Bördel- und Wölbdienste - MSADDI | MSADDI.EST",
+      "description": "Professionelle Bördel- und Wölbdienste für Metalle. Präzises Kantenumformen und Metallformen in Aleppo, Syrien."
+    },
+    "hero": {
+      "title": "Bördeln & Wölben",
+      "subtitle": "Professionelles Umformen von Metallkanten",
+      "description": "Wir bieten spezialisierte Bördel- und Wölbdienste für das präzise Umformen und Biegen von Metallkanten mit hoher Genauigkeit"
+    },
+    "features": {
+      "title": "Merkmale der Bördel- und Wölbdienste",
+      "items": {
+        "flanging": {
+          "title": "Präzises Bördeln",
+          "description": "Umformen und Biegen von Metallkanten in festgelegten Winkeln"
+        },
+        "dishing": {
+          "title": "Fachkundiges Wölben",
+          "description": "Erzeugen runder und konkaver Wölbungen"
+        },
+        "quality": {
+          "title": "Hohe Qualität",
+          "description": "Hervorragende Oberflächengüte ohne Verzug"
+        },
+        "custom": {
+          "title": "Maßgeschneiderte Lösungen",
+          "description": "Maßgefertigte Designs für jede industrielle Anwendung"
+        }
+      }
+    },
+    "specs": {
+      "title": "Technische Daten",
+      "flangeAngle": "Bördelwinkel",
+      "maxDiameter": "Maximaler Durchmesser",
+      "thickness": "Dickenbereich",
+      "materials": "Unterstützte Materialien",
+      "values": {
+        "angle": "30°-180°",
+        "diameter": "2000mm",
+        "thicknessValue": "1-10mm",
+        "materialsList": "Stahl, Edelstahl, Aluminium, Kupfer"
+      }
+    },
+    "applications": {
+      "title": "Anwendungen",
+      "description": "Ideal für verschiedene industrielle Anforderungen",
+      "items": {
+        "tanks": "Lagertanks und Druckbehälter",
+        "heads": "Klöpperböden und Endkappen",
+        "containers": "Industriebehälter und Trichter",
+        "ductwork": "HLK- und Industrieluftkanäle",
+        "architectural": "Architektonische Metallelemente",
+        "custom": "Maßgeschneiderte Formteile"
+      }
+    },
+    "process": {
+      "title": "Umformprozess",
+      "description": "Zweistufige Metallumformtechnik",
+      "steps": {
+        "design": {
+          "title": "Entwurfsbewertung",
+          "description": "Bewertung der Teilgeometrie und der Materialanforderungen"
+        },
+        "dishing": {
+          "title": "Wölbvorgang",
+          "description": "Umformen der Kuppel- oder Wölbform mittels hydraulischer Presse"
+        },
+        "flanging": {
+          "title": "Bördelvorgang",
+          "description": "Erzeugen des Bördels oder der Kante im festgelegten Winkel"
+        },
+        "finishing": {
+          "title": "Oberflächenveredelung",
+          "description": "Abschließende Bearbeitung für ein glattes, professionelles Erscheinungsbild"
+        }
+      }
+    },
+    "advantages": {
+      "title": "Vorteile des Dienstes",
+      "items": {
+        "structural": {
+          "title": "Strukturelle Integrität",
+          "description": "Verbesserte Festigkeit und Steifigkeit der umgeformten Teile"
+        },
+        "seamless": {
+          "title": "Nahtlose Umformung",
+          "description": "Einteilige Konstruktion ohne Schweißen"
+        },
+        "versatility": {
+          "title": "Gestaltungsvielfalt",
+          "description": "Verschiedene Formen, darunter flach, konisch und elliptisch"
+        },
+        "economy": {
+          "title": "Kosteneffizient",
+          "description": "Effizienter Prozess, der Materialverlust reduziert"
+        }
+      }
+    },
+    "gallery": {
+      "title": "Projektgalerie",
+      "imageAlt": "Arbeitsproben Bördeln & Wölben - MSADDI"
+    },
+    "cta": {
+      "title": "Benötigen Sie Bördel- und Wölbdienste?",
+      "description": "Erhalten Sie ein kostenloses Angebot für Ihr Projekt",
+      "button": "Angebot anfordern"
+    },
+    "faq": {
+      "title": "Bördeln & Wölben — Häufig gestellte Fragen",
+      "items": [
+        {
+          "q": "Welche Größen können Sie bördeln und wölben?",
+          "a": "Wir bördeln und wölben Böden bis 2000 mm Durchmesser, in Materialdicken von 1–10 mm, mit Umformwinkeln von 30° bis 180°."
+        },
+        {
+          "q": "Welche Materialien können Sie bördeln und wölben?",
+          "a": "Stahl, Edelstahl, Aluminium und Kupfer."
+        },
+        {
+          "q": "Wofür werden Bördeln & Wölben verwendet?",
+          "a": "Es formt Klöpperböden und gebördelte Böden für Tanks, Druckbehälter, Kessel und ähnliche Fertigungen."
+        },
+        {
+          "q": "Wo bieten Sie Bördel- und Wölbdienste an?",
+          "a": "Wir fertigen sie in unserer Werkstatt in Aleppo und bedienen Sie, wo immer Sie sind. Kontaktieren Sie uns per WhatsApp, Telefon (+963 944 244 604) oder E-Mail (info@msaddi.com)."
+        }
+      ]
+    }
+  },
+  "customFabrication": {
+    "meta": {
+      "title": "Maßgeschneiderte Metallverarbeitung - MSADDI | MSADDI.EST",
+      "description": "Maßgeschneiderte Metallverarbeitungsdienste. Entwurf und Fertigung maßgefertigter Metallteile in Aleppo, Syrien."
+    },
+    "hero": {
+      "title": "Maßanfertigung",
+      "subtitle": "Komplette Fertigungslösungen für Ihre Anforderungen",
+      "description": "Wir bieten umfassende Metallverarbeitungsdienste vom Entwurf bis zur Endlieferung gemäß Ihren genauen Spezifikationen"
+    },
+    "features": {
+      "title": "Merkmale der Maßanfertigungsdienste",
+      "items": {
+        "design": {
+          "title": "Technischer Entwurf",
+          "description": "Spezialisiertes Ingenieurteam, das Ihre Ideen in die Realität umsetzt"
+        },
+        "manufacturing": {
+          "title": "Integrierte Fertigung",
+          "description": "Schneiden, Abkanten, Schweißen und Veredeln in einer Anlage"
+        },
+        "quality": {
+          "title": "Qualitätskontrolle",
+          "description": "Umfassende Prüfung zur Gewährleistung vollständiger Konformität"
+        },
+        "delivery": {
+          "title": "Schnelle Lieferung",
+          "description": "Einhaltung von Terminen bei hoher Qualität"
+        }
+      }
+    },
+    "specs": {
+      "title": "Verfügbare Dienstleistungen",
+      "services": {
+        "cutting": "Schneiden (Laser, Plasma, mechanisch)",
+        "bending": "Abkanten (CNC, hydraulisch)",
+        "welding": "Schweißen (MIG, WIG, Lichtbogen)",
+        "finishing": "Veredeln (Beschichten, Schleifen, Polieren)",
+        "assembly": "Montage und Installation"
+      }
+    },
+    "capabilities": {
+      "title": "Vollständige Fertigungsfähigkeiten",
+      "description": "Komplette hauseigene Fertigung vom Konzept bis zur Fertigstellung",
+      "items": {
+        "cutting": {
+          "title": "Multiprozess-Schneiden",
+          "description": "Laser-, Plasma- und mechanisches Schneiden für alle Materialien"
+        },
+        "forming": {
+          "title": "Fortschrittliche Umformung",
+          "description": "CNC-Abkanten, Runden und Abkantpressen-Operationen"
+        },
+        "welding": {
+          "title": "Fachkundiges Schweißen",
+          "description": "MIG-, WIG- und Lichtbogenschweißen durch zertifizierte Fachkräfte"
+        },
+        "machining": {
+          "title": "Präzisionsbearbeitung",
+          "description": "CNC-Bearbeitung für enge Toleranzen"
+        },
+        "finishing": {
+          "title": "Oberflächenveredelung",
+          "description": "Schleifen, Polieren, Pulverbeschichtung und Lackierung"
+        },
+        "assembly": {
+          "title": "Komplette Montage",
+          "description": "Vollständige Produktmontage und Prüfdienste"
+        }
+      }
+    },
+    "process": {
+      "title": "Unser Fertigungsprozess",
+      "description": "Umfassender Ansatz vom Konzept bis zur Fertigstellung",
+      "steps": {
+        "consultation": {
+          "title": "Erstberatung",
+          "description": "Verständnis Ihrer Anforderungen und Projektziele"
+        },
+        "design": {
+          "title": "Entwurf & Konstruktion",
+          "description": "Erstellung detaillierter Zeichnungen und Spezifikationen"
+        },
+        "prototyping": {
+          "title": "Prototyping",
+          "description": "Bau und Prüfung von Prototypen zur Freigabe"
+        },
+        "production": {
+          "title": "Vollproduktion",
+          "description": "Fertigung mit optimierten Prozessen"
+        },
+        "qa": {
+          "title": "Qualitätssicherung",
+          "description": "Strenge Prüf- und Inspektionsprotokolle"
+        },
+        "delivery": {
+          "title": "Lieferung & Support",
+          "description": "Pünktliche Lieferung mit fortlaufendem Support"
+        }
+      }
+    },
+    "industries": {
+      "title": "Branchen, die wir bedienen",
+      "description": "Vertraut von verschiedenen Branchen",
+      "items": {
+        "construction": "Bau & Infrastruktur",
+        "automotive": "Automobil & Transport",
+        "industrial": "Industrieanlagen",
+        "agriculture": "Landwirtschaft & Ackerbau",
+        "food": "Lebensmittel- & Getränkeverarbeitung",
+        "energy": "Energie & Versorgung",
+        "hvac": "HLK-Systeme",
+        "architectural": "Architektonischer Metallbau"
+      }
+    },
+    "advantages": {
+      "title": "Warum Maßanfertigung wählen",
+      "items": {
+        "tailored": {
+          "title": "Maßgeschneiderte Lösungen",
+          "description": "Jedes Projekt wird speziell auf Ihre Anforderungen zugeschnitten"
+        },
+        "expertise": {
+          "title": "Technische Expertise",
+          "description": "Über 60 Jahre Fertigungserfahrung"
+        },
+        "efficiency": {
+          "title": "Alles aus einer Hand",
+          "description": "Alle Prozesse unter einem Dach für mehr Effizienz"
+        },
+        "scalability": {
+          "title": "Skalierbare Produktion",
+          "description": "Vom Prototyp bis zur Großserienproduktion"
+        }
+      }
+    },
+    "gallery": {
+      "title": "Projektgalerie",
+      "imageAlt": "Arbeitsproben Maßanfertigung - MSADDI"
+    },
+    "cta": {
+      "title": "Haben Sie ein individuelles Projekt?",
+      "description": "Kontaktieren Sie uns, um Ihre Anforderungen zu besprechen",
+      "button": "Starten Sie Ihr Projekt"
+    },
+    "faq": {
+      "title": "Maßgeschneiderte Metallverarbeitung — Häufig gestellte Fragen",
+      "items": [
+        {
+          "q": "Was umfasst Ihre maßgeschneiderte Metallverarbeitung?",
+          "a": "Durchgängige Blechfertigung: Laserschneiden, CNC-Abkanten, Bördeln & Wölben, Schweißen, Montage und Veredeln — gefertigt nach Ihren Zeichnungen."
+        },
+        {
+          "q": "Können Sie Teile nach meinen eigenen Zeichnungen fertigen?",
+          "a": "Ja. Senden Sie CAD-Dateien oder Zeichnungen und wir fertigen nach Spezifikation in Stahl, Edelstahl, Aluminium, Kupfer oder Bronze."
+        },
+        {
+          "q": "Welche Branchen bedienen Sie?",
+          "a": "Bau, Fertigung, Automobil, HLK, Energie und allgemeine Industrie."
+        },
+        {
+          "q": "Wo befinden Sie sich und wie erhalte ich ein Angebot?",
+          "a": "Wir sind in Aleppo ansässig und bedienen Sie, wo immer Sie sind. Fordern Sie ein Angebot an per WhatsApp, Telefon (+963 944 244 604) oder E-Mail (info@msaddi.com)."
+        }
+      ]
+    }
+  }
+}

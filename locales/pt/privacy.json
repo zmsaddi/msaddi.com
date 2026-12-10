@@ -1,1 +1,37 @@
-{}
+{
+  "page": {
+    "title": "Política de Privacidade - MSADDI.EST",
+    "description": "Política de privacidade dos serviços de fabricação de metal da MSADDI.EST na Síria",
+    "lastUpdated": "Última atualização"
+  },
+  "sections": {
+    "introduction": {
+      "title": "Introdução",
+      "content": "Na MSADDI.EST, estamos empenhados em proteger a sua privacidade e em garantir a segurança dos seus dados pessoais. Esta política de privacidade explica como recolhemos, utilizamos e protegemos os seus dados quando utiliza o nosso site ou os nossos serviços."
+    },
+    "dataCollection": {
+      "title": "Informações que recolhemos",
+      "content": "Recolhemos as seguintes informações quando nos contacta ou solicita um orçamento:",
+      "items": {
+        "name": "Nome e nome da empresa",
+        "email": "Endereço de e-mail",
+        "phone": "Número de telefone",
+        "message": "Detalhes e requisitos do projeto"
+      }
+    },
+    "dataUse": {
+      "title": "Como utilizamos as suas informações",
+      "content": "Utilizamos as suas informações exclusivamente para responder aos seus pedidos, fornecer orçamentos de serviços de fabricação de metal e comunicar sobre os seus projetos. Nunca vendemos nem partilhamos os seus dados pessoais com terceiros para fins de marketing."
+    },
+    "dataProtection": {
+      "title": "Proteção de dados",
+      "content": "Aplicamos medidas de segurança padrão da indústria para proteger os seus dados pessoais contra o acesso não autorizado, a divulgação ou a utilização indevida. Os seus dados são armazenados de forma segura e acedidos apenas por pessoal autorizado."
+    },
+    "contact": {
+      "title": "Contacte-nos",
+      "content": "Se tiver alguma questão sobre a nossa política de privacidade ou sobre a forma como tratamos os seus dados, contacte-nos:",
+      "email": "E-mail",
+      "phone": "Telefone"
+    }
+  }
+}

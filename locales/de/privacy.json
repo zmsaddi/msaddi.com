@@ -1,1 +1,37 @@
-{}
+{
+  "page": {
+    "title": "Datenschutzerklärung - MSADDI.EST",
+    "description": "Datenschutzerklärung für die Metallverarbeitungsdienste von MSADDI.EST in Syrien",
+    "lastUpdated": "Zuletzt aktualisiert"
+  },
+  "sections": {
+    "introduction": {
+      "title": "Einleitung",
+      "content": "Bei MSADDI.EST verpflichten wir uns, Ihre Privatsphäre zu schützen und die Sicherheit Ihrer personenbezogenen Daten zu gewährleisten. Diese Datenschutzerklärung erläutert, wie wir Ihre Daten erheben, verwenden und schützen, wenn Sie unsere Website oder Dienste nutzen."
+    },
+    "dataCollection": {
+      "title": "Von uns erhobene Informationen",
+      "content": "Wir erheben die folgenden Informationen, wenn Sie uns kontaktieren oder ein Angebot anfordern:",
+      "items": {
+        "name": "Name und Firmenname",
+        "email": "E-Mail-Adresse",
+        "phone": "Telefonnummer",
+        "message": "Projektdetails und Anforderungen"
+      }
+    },
+    "dataUse": {
+      "title": "Wie wir Ihre Informationen verwenden",
+      "content": "Wir verwenden Ihre Informationen ausschließlich, um auf Ihre Anfragen zu reagieren, Angebote für Metallverarbeitungsdienste zu erstellen und über Ihre Projekte zu kommunizieren. Wir verkaufen oder teilen Ihre personenbezogenen Daten niemals zu Marketingzwecken an Dritte."
+    },
+    "dataProtection": {
+      "title": "Datenschutz",
+      "content": "Wir setzen branchenübliche Sicherheitsmaßnahmen ein, um Ihre personenbezogenen Daten vor unbefugtem Zugriff, Offenlegung oder Missbrauch zu schützen. Ihre Daten werden sicher gespeichert und nur von autorisiertem Personal abgerufen."
+    },
+    "contact": {
+      "title": "Kontaktieren Sie uns",
+      "content": "Wenn Sie Fragen zu unserer Datenschutzerklärung oder zum Umgang mit Ihren Daten haben, kontaktieren Sie uns bitte:",
+      "email": "E-Mail",
+      "phone": "Telefon"
+    }
+  }
+}

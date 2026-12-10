@@ -1,0 +1,575 @@
+{
+  "laserCutting": {
+    "meta": {
+      "title": "Servicios de Corte Láser - MSADDI | MSADDI.EST",
+      "description": "Servicios de corte láser de alta precisión hasta 40mm de espesor con área de trabajo de 6000×2500mm. Tecnología avanzada de láser de fibra para metales en Alepo, Siria."
+    },
+    "hero": {
+      "title": "Corte Láser",
+      "subtitle": "Tecnología de corte avanzada con alta precisión",
+      "description": "Ofrecemos servicios de corte láser con la última tecnología de láser de fibra para materiales de hasta 40mm de espesor con un área de trabajo de 6000×2500mm"
+    },
+    "features": {
+      "title": "Características del servicio de corte láser",
+      "items": {
+        "precision": {
+          "title": "Precisión superior",
+          "description": "Precisión de corte de hasta ±0.1mm con bordes limpios"
+        },
+        "capacity": {
+          "title": "Gran capacidad",
+          "description": "Área de trabajo de 6000×2500mm y espesor de hasta 40mm"
+        },
+        "speed": {
+          "title": "Alta velocidad",
+          "description": "Alta productividad con calidad constante"
+        },
+        "materials": {
+          "title": "Versatilidad de materiales",
+          "description": "Corte de todo tipo de metales ferrosos y no ferrosos"
+        }
+      }
+    },
+    "specs": {
+      "title": "Especificaciones técnicas",
+      "maxThickness": "Espesor máximo",
+      "workArea": "Área de trabajo",
+      "laserType": "Tipo de láser",
+      "precision": "Precisión",
+      "materials": "Materiales compatibles",
+      "values": {
+        "thickness": "40mm",
+        "area": "6000×2500mm",
+        "type": "Láser de fibra",
+        "precisionValue": "±0.1mm",
+        "materialsList": "Acero, acero inoxidable, aluminio, cobre, bronce"
+      }
+    },
+    "applications": {
+      "title": "Aplicaciones e industrias",
+      "description": "Nuestros servicios de corte láser son ideales para diversas industrias y aplicaciones",
+      "items": {
+        "automotive": "Componentes y piezas de automoción",
+        "construction": "Metalistería de construcción y arquitectura",
+        "manufacturing": "Fabricación industrial y maquinaria",
+        "hvac": "Sistemas y conductos de climatización (HVAC)",
+        "aerospace": "Componentes aeroespaciales de precisión",
+        "custom": "Proyectos de fabricación de metal a medida"
+      }
+    },
+    "process": {
+      "title": "Nuestro proceso",
+      "description": "Flujo de trabajo profesional del diseño a la entrega",
+      "steps": {
+        "design": {
+          "title": "Revisión del diseño",
+          "description": "Revisamos tus archivos CAD y especificaciones para garantizar los parámetros de corte óptimos"
+        },
+        "optimization": {
+          "title": "Optimización del material",
+          "description": "Algoritmos de anidado eficientes para minimizar el desperdicio de material y reducir costes"
+        },
+        "cutting": {
+          "title": "Corte de precisión",
+          "description": "Corte con láser de fibra de última generación con control de calidad en tiempo real"
+        },
+        "inspection": {
+          "title": "Inspección de calidad",
+          "description": "Inspección exhaustiva para garantizar que las piezas cumplen tus especificaciones exactas"
+        },
+        "delivery": {
+          "title": "Entrega rápida",
+          "description": "Entrega puntual con un embalaje cuidadoso para proteger tus piezas"
+        }
+      }
+    },
+    "advantages": {
+      "title": "Por qué elegir nuestros servicios de corte láser",
+      "items": {
+        "noContact": {
+          "title": "Corte sin contacto",
+          "description": "El corte láser es un proceso sin contacto, que elimina el desgaste de las herramientas y la deformación del material"
+        },
+        "flexibility": {
+          "title": "Flexibilidad de diseño",
+          "description": "Las formas complejas y los diseños intrincados se cortan con facilidad"
+        },
+        "speed": {
+          "title": "Entrega rápida",
+          "description": "Las altas velocidades de corte suponen plazos de entrega más cortos para tus proyectos"
+        },
+        "quality": {
+          "title": "Calidad constante",
+          "description": "La precisión controlada por ordenador garantiza la repetibilidad en todas las piezas"
+        },
+        "minimal": {
+          "title": "Acabado mínimo",
+          "description": "Los cortes limpios reducen o eliminan la necesidad de operaciones secundarias"
+        },
+        "versatile": {
+          "title": "Versatilidad de materiales",
+          "description": "Funciona con diversos tipos y espesores de metal"
+        }
+      }
+    },
+    "gallery": {
+      "title": "Galería de proyectos",
+      "imageAlt": "Muestras de trabajos de corte láser - MSADDI"
+    },
+    "cta": {
+      "title": "¿Necesitas servicios de corte láser?",
+      "description": "Obtén un presupuesto gratuito para tu proyecto",
+      "button": "Solicitar presupuesto"
+    },
+    "faq": {
+      "title": "Corte láser — Preguntas frecuentes",
+      "items": [
+        {
+          "q": "¿Cuál es el espesor máximo que puede cortar con láser MSADDI?",
+          "a": "Cortamos con láser hasta 40 mm de espesor sobre una mesa de láser de fibra de 6000×2500 mm, con precisión de ±0.1 mm — suficiente para piezas precisas y series de producción."
+        },
+        {
+          "q": "¿Qué materiales podéis cortar con láser?",
+          "a": "Cortamos con láser acero, acero inoxidable, aluminio, cobre y bronce — chapa ferrosa y no ferrosa."
+        },
+        {
+          "q": "¿Qué precisión tiene vuestro corte láser?",
+          "a": "La precisión de corte es de ±0.1 mm con bordes limpios y sin rebabas, adecuados para piezas de precisión y series de producción."
+        },
+        {
+          "q": "¿Ofrecéis corte láser para clientes fuera de Alepo?",
+          "a": "Sí; estamos en Alepo y atendemos a clientes estén donde estén. Envía tu plano para obtener un presupuesto por WhatsApp, teléfono (+963 944 244 604) o correo electrónico (info@msaddi.com)."
+        }
+      ]
+    }
+  },
+  "cncBending": {
+    "meta": {
+      "title": "Servicios de Plegado CNC - MSADDI | MSADDI.EST",
+      "description": "Servicios profesionales de plegado CNC con capacidad de 135T/3200mm. Plegado de metal preciso con tecnología CNC en Alepo, Siria."
+    },
+    "hero": {
+      "title": "Plegado CNC",
+      "subtitle": "Plegado preciso con control digital total",
+      "description": "Ofrecemos servicios de plegado de metal con tecnología CNC con 135T de fuerza y 3200mm de longitud de plegado con alta precisión"
+    },
+    "features": {
+      "title": "Características del servicio de plegado CNC",
+      "items": {
+        "precision": {
+          "title": "Precisión angular",
+          "description": "Plegado preciso con ángulos predefinidos de hasta ±0.5°"
+        },
+        "capacity": {
+          "title": "Alta fuerza",
+          "description": "Fuerza de plegado de 135T con longitud de trabajo de 3200mm"
+        },
+        "automation": {
+          "title": "Automatización total",
+          "description": "Control CNC para una producción constante y repetible"
+        },
+        "flexibility": {
+          "title": "Alta flexibilidad",
+          "description": "Capaz de plegar formas complejas con múltiples ángulos"
+        }
+      }
+    },
+    "specs": {
+      "title": "Especificaciones técnicas",
+      "bendingForce": "Fuerza de plegado",
+      "workLength": "Longitud de trabajo",
+      "maxThickness": "Espesor máximo",
+      "precision": "Precisión",
+      "materials": "Materiales compatibles",
+      "values": {
+        "force": "135T",
+        "length": "3200mm",
+        "thickness": "20mm (acero)",
+        "precisionValue": "±0.5°",
+        "materialsList": "Acero, acero inoxidable, aluminio"
+      }
+    },
+    "capabilities": {
+      "title": "Capacidades de plegado",
+      "description": "Tecnología avanzada de prensa plegadora para diversas aplicaciones",
+      "items": {
+        "airBending": "Plegado al aire para diversos materiales",
+        "bottomBending": "Plegado a fondo para ángulos pronunciados",
+        "coining": "Acuñado para piezas de precisión",
+        "hemming": "Engatillado para acabado de bordes",
+        "offset": "Plegado en Z para perfiles complejos",
+        "wipe": "Plegado por arrastre para radios cerrados"
+      }
+    },
+    "process": {
+      "title": "Nuestro proceso de plegado",
+      "description": "Enfoque experto del conformado de metal",
+      "steps": {
+        "design": {
+          "title": "Análisis de ingeniería",
+          "description": "Revisión del diseño de la pieza para la secuencia de plegado y la selección del utillaje"
+        },
+        "setup": {
+          "title": "Programación CNC",
+          "description": "Programación precisa de todos los parámetros y ángulos de plegado"
+        },
+        "forming": {
+          "title": "Conformado CNC",
+          "description": "Plegado automatizado con verificación del ángulo en tiempo real"
+        },
+        "inspection": {
+          "title": "Control dimensional",
+          "description": "Medición exhaustiva para garantizar la precisión"
+        }
+      }
+    },
+    "advantages": {
+      "title": "Ventajas del plegado CNC",
+      "items": {
+        "repeatability": {
+          "title": "Repetibilidad perfecta",
+          "description": "El control CNC garantiza piezas idénticas en todo momento"
+        },
+        "complex": {
+          "title": "Geometrías complejas",
+          "description": "Múltiples plegados en una sola preparación sin reposicionar"
+        },
+        "efficiency": {
+          "title": "Alta eficiencia",
+          "description": "Preparación y producción más rápidas que el plegado manual"
+        },
+        "precision": {
+          "title": "Precisión superior",
+          "description": "Tolerancias ajustadas y ángulos constantes en todas las piezas"
+        }
+      }
+    },
+    "gallery": {
+      "title": "Galería de proyectos",
+      "imageAlt": "Muestras de trabajos de plegado CNC - MSADDI"
+    },
+    "cta": {
+      "title": "¿Necesitas servicios de plegado CNC?",
+      "description": "Obtén un presupuesto gratuito para tu proyecto",
+      "button": "Solicitar presupuesto"
+    },
+    "faq": {
+      "title": "Plegado CNC — Preguntas frecuentes",
+      "items": [
+        {
+          "q": "¿Cuál es vuestra capacidad máxima de plegado CNC?",
+          "a": "Nuestra prensa plegadora CNC ofrece 135 toneladas de fuerza sobre una longitud de trabajo de 3200 mm, plegando acero de hasta 20 mm de espesor con una precisión de ±0.5°."
+        },
+        {
+          "q": "¿Qué materiales podéis plegar?",
+          "a": "Plegamos chapa y plancha de acero, acero inoxidable y aluminio en nuestra prensa plegadora CNC."
+        },
+        {
+          "q": "¿Qué longitud de pieza podéis plegar?",
+          "a": "Hasta 3200 mm de longitud de plegado en una prensa plegadora de 135 toneladas — en un solo plegado, sin uniones."
+        },
+        {
+          "q": "¿Cómo consigo un presupuesto de plegado CNC?",
+          "a": "Envía tus planos o una muestra de la pieza y te responderemos con el precio y el plazo de entrega. Contáctanos por WhatsApp, teléfono (+963 944 244 604) o correo electrónico (info@msaddi.com)."
+        }
+      ]
+    }
+  },
+  "flangingDishing": {
+    "meta": {
+      "title": "Servicios de Rebordeado y Abombado - MSADDI | MSADDI.EST",
+      "description": "Servicios profesionales de rebordeado y abombado de metales. Conformado preciso de bordes y modelado de metal en Alepo, Siria."
+    },
+    "hero": {
+      "title": "Rebordeado y Abombado",
+      "subtitle": "Conformado profesional de bordes de metal",
+      "description": "Ofrecemos servicios especializados de rebordeado y abombado para el conformado y plegado precisos de bordes de metal con alta exactitud"
+    },
+    "features": {
+      "title": "Características del servicio de rebordeado y abombado",
+      "items": {
+        "flanging": {
+          "title": "Rebordeado preciso",
+          "description": "Conformado y plegado de bordes de metal en ángulos determinados"
+        },
+        "dishing": {
+          "title": "Abombado experto",
+          "description": "Creación de curvaturas circulares y cóncavas"
+        },
+        "quality": {
+          "title": "Alta calidad",
+          "description": "Excelente acabado superficial sin deformación"
+        },
+        "custom": {
+          "title": "Soluciones a medida",
+          "description": "Diseños a la medida de cualquier aplicación industrial"
+        }
+      }
+    },
+    "specs": {
+      "title": "Especificaciones técnicas",
+      "flangeAngle": "Ángulo de rebordeado",
+      "maxDiameter": "Diámetro máximo",
+      "thickness": "Rango de espesor",
+      "materials": "Materiales compatibles",
+      "values": {
+        "angle": "30°-180°",
+        "diameter": "2000mm",
+        "thicknessValue": "1-10mm",
+        "materialsList": "Acero, acero inoxidable, aluminio, cobre"
+      }
+    },
+    "applications": {
+      "title": "Aplicaciones",
+      "description": "Ideal para diversos requisitos industriales",
+      "items": {
+        "tanks": "Tanques de almacenamiento y recipientes a presión",
+        "heads": "Fondos abombados y tapas",
+        "containers": "Contenedores industriales y tolvas",
+        "ductwork": "Conductos de climatización (HVAC) e industriales",
+        "architectural": "Elementos metálicos arquitectónicos",
+        "custom": "Componentes conformados a medida"
+      }
+    },
+    "process": {
+      "title": "Proceso de conformado",
+      "description": "Técnica de conformado de metal en dos etapas",
+      "steps": {
+        "design": {
+          "title": "Evaluación del diseño",
+          "description": "Evaluación de la geometría de la pieza y los requisitos del material"
+        },
+        "dishing": {
+          "title": "Operación de abombado",
+          "description": "Conformado de la forma de cúpula o fondo mediante prensa hidráulica"
+        },
+        "flanging": {
+          "title": "Operación de rebordeado",
+          "description": "Creación del reborde o borde con el ángulo especificado"
+        },
+        "finishing": {
+          "title": "Acabado superficial",
+          "description": "Toques finales para un aspecto liso y profesional"
+        }
+      }
+    },
+    "advantages": {
+      "title": "Ventajas del servicio",
+      "items": {
+        "structural": {
+          "title": "Integridad estructural",
+          "description": "Mayor resistencia y rigidez de las piezas conformadas"
+        },
+        "seamless": {
+          "title": "Conformado sin costuras",
+          "description": "Construcción de una sola pieza sin soldadura"
+        },
+        "versatility": {
+          "title": "Versatilidad de diseño",
+          "description": "Diversas formas, incluidas planas, cónicas y elípticas"
+        },
+        "economy": {
+          "title": "Rentable",
+          "description": "Proceso eficiente que reduce el desperdicio de material"
+        }
+      }
+    },
+    "gallery": {
+      "title": "Galería de proyectos",
+      "imageAlt": "Muestras de trabajos de rebordeado y abombado - MSADDI"
+    },
+    "cta": {
+      "title": "¿Necesitas servicios de rebordeado y abombado?",
+      "description": "Obtén un presupuesto gratuito para tu proyecto",
+      "button": "Solicitar presupuesto"
+    },
+    "faq": {
+      "title": "Rebordeado y abombado — Preguntas frecuentes",
+      "items": [
+        {
+          "q": "¿Qué tamaños podéis rebordear y abombar?",
+          "a": "Rebordeamos y abombamos fondos de hasta 2000 mm de diámetro, en espesores de material de 1–10 mm, con ángulos de conformado de 30° a 180°."
+        },
+        {
+          "q": "¿Qué materiales podéis rebordear y abombar?",
+          "a": "Acero, acero inoxidable, aluminio y cobre."
+        },
+        {
+          "q": "¿Para qué se utiliza el rebordeado y abombado?",
+          "a": "Conforma fondos abombados y fondos rebordeados para tanques, recipientes a presión, calderas y fabricaciones similares."
+        },
+        {
+          "q": "¿Dónde ofrecéis los servicios de rebordeado y abombado?",
+          "a": "Los fabricamos en nuestro taller de Alepo y te atendemos estés donde estés. Contáctanos por WhatsApp, teléfono (+963 944 244 604) o correo electrónico (info@msaddi.com)."
+        }
+      ]
+    }
+  },
+  "customFabrication": {
+    "meta": {
+      "title": "Fabricación de Metal a Medida - MSADDI | MSADDI.EST",
+      "description": "Servicios de fabricación de metal a medida. Diseño y fabricación de piezas metálicas a medida en Alepo, Siria."
+    },
+    "hero": {
+      "title": "Fabricación a Medida",
+      "subtitle": "Soluciones de fabricación completas para tus necesidades",
+      "description": "Ofrecemos servicios integrales de fabricación de metal, desde el diseño hasta la entrega final, según tus especificaciones exactas"
+    },
+    "features": {
+      "title": "Características del servicio de fabricación a medida",
+      "items": {
+        "design": {
+          "title": "Diseño de ingeniería",
+          "description": "Equipo de ingeniería especializado para convertir tus ideas en realidad"
+        },
+        "manufacturing": {
+          "title": "Fabricación integrada",
+          "description": "Corte, plegado, soldadura y acabado en una sola instalación"
+        },
+        "quality": {
+          "title": "Control de calidad",
+          "description": "Inspección exhaustiva para garantizar el cumplimiento total"
+        },
+        "delivery": {
+          "title": "Entrega rápida",
+          "description": "Compromiso con los plazos con alta calidad"
+        }
+      }
+    },
+    "specs": {
+      "title": "Servicios disponibles",
+      "services": {
+        "cutting": "Corte (láser, plasma, mecánico)",
+        "bending": "Plegado (CNC, hidráulico)",
+        "welding": "Soldadura (MIG, TIG, arco)",
+        "finishing": "Acabado (recubrimiento, amolado, pulido)",
+        "assembly": "Montaje e instalación"
+      }
+    },
+    "capabilities": {
+      "title": "Capacidades completas de fabricación",
+      "description": "Fabricación interna completa desde el concepto hasta la finalización",
+      "items": {
+        "cutting": {
+          "title": "Corte multiproceso",
+          "description": "Corte por láser, plasma y mecánico para todos los materiales"
+        },
+        "forming": {
+          "title": "Conformado avanzado",
+          "description": "Operaciones de plegado CNC, curvado y prensa plegadora"
+        },
+        "welding": {
+          "title": "Soldadura experta",
+          "description": "Soldadura MIG, TIG y por arco por profesionales certificados"
+        },
+        "machining": {
+          "title": "Mecanizado de precisión",
+          "description": "Mecanizado CNC para tolerancias ajustadas"
+        },
+        "finishing": {
+          "title": "Acabado superficial",
+          "description": "Amolado, pulido, recubrimiento en polvo y pintura"
+        },
+        "assembly": {
+          "title": "Montaje completo",
+          "description": "Servicios completos de montaje y prueba de productos"
+        }
+      }
+    },
+    "process": {
+      "title": "Nuestro proceso de fabricación",
+      "description": "Enfoque integral desde el concepto hasta la finalización",
+      "steps": {
+        "consultation": {
+          "title": "Consulta inicial",
+          "description": "Comprensión de tus requisitos y objetivos del proyecto"
+        },
+        "design": {
+          "title": "Diseño e ingeniería",
+          "description": "Creación de planos y especificaciones detallados"
+        },
+        "prototyping": {
+          "title": "Prototipado",
+          "description": "Construcción y prueba de prototipos para su aprobación"
+        },
+        "production": {
+          "title": "Producción completa",
+          "description": "Fabricación mediante procesos optimizados"
+        },
+        "qa": {
+          "title": "Garantía de calidad",
+          "description": "Protocolos rigurosos de prueba e inspección"
+        },
+        "delivery": {
+          "title": "Entrega y soporte",
+          "description": "Entrega puntual con soporte continuo"
+        }
+      }
+    },
+    "industries": {
+      "title": "Industrias a las que servimos",
+      "description": "La confianza de diversas industrias",
+      "items": {
+        "construction": "Construcción e infraestructura",
+        "automotive": "Automoción y transporte",
+        "industrial": "Equipos industriales",
+        "agriculture": "Agricultura y ganadería",
+        "food": "Procesamiento de alimentos y bebidas",
+        "energy": "Energía y servicios públicos",
+        "hvac": "Sistemas de climatización (HVAC)",
+        "architectural": "Metalistería arquitectónica"
+      }
+    },
+    "advantages": {
+      "title": "Por qué elegir la fabricación a medida",
+      "items": {
+        "tailored": {
+          "title": "Soluciones a medida",
+          "description": "Cada proyecto diseñado específicamente para tus necesidades"
+        },
+        "expertise": {
+          "title": "Experiencia técnica",
+          "description": "Más de 60 años de experiencia en fabricación"
+        },
+        "efficiency": {
+          "title": "Solución integral",
+          "description": "Todos los procesos bajo un mismo techo para mayor eficiencia"
+        },
+        "scalability": {
+          "title": "Producción escalable",
+          "description": "Desde prototipos hasta producción de gran volumen"
+        }
+      }
+    },
+    "gallery": {
+      "title": "Galería de proyectos",
+      "imageAlt": "Muestras de trabajos de fabricación a medida - MSADDI"
+    },
+    "cta": {
+      "title": "¿Tienes un proyecto a medida?",
+      "description": "Contáctanos para hablar de tus necesidades",
+      "button": "Inicia tu proyecto"
+    },
+    "faq": {
+      "title": "Fabricación de metal a medida — Preguntas frecuentes",
+      "items": [
+        {
+          "q": "¿Qué incluye vuestra fabricación de metal a medida?",
+          "a": "Fabricación de chapa de principio a fin: corte láser, plegado CNC, rebordeado y abombado, soldadura, montaje y acabado — fabricado según tus planos."
+        },
+        {
+          "q": "¿Podéis fabricar piezas a partir de mis propios planos?",
+          "a": "Sí. Envía archivos CAD o planos y fabricamos según especificación en acero, acero inoxidable, aluminio, cobre o bronce."
+        },
+        {
+          "q": "¿A qué industrias servís?",
+          "a": "Construcción, fabricación, automoción, climatización (HVAC), energía e industria general."
+        },
+        {
+          "q": "¿Dónde estáis ubicados y cómo consigo un presupuesto?",
+          "a": "Estamos en Alepo y te atendemos estés donde estés. Solicita un presupuesto por WhatsApp, teléfono (+963 944 244 604) o correo electrónico (info@msaddi.com)."
+        }
+      ]
+    }
+  }
+}

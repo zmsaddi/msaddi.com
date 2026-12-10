@@ -1,22 +1,103 @@
 {
   "page": {
-    "title": "Kontakt MSADDI - Angebot Blechverarbeitung"
+    "title": "Kontakt MSADDI.EST - Metallverarbeitung Syrien",
+    "subtitle": "Angebot für Laserschneiden & Blechbearbeitung erhalten",
+    "description": "Kontaktieren Sie MSADDI.EST für professionelle Metallverarbeitungsdienste in Aleppo, Syrien. Erhalten Sie Angebote für Laserschneiden bis 40mm, CNC-Abkanten und maßgeschneiderte Blechlösungen.",
+    "imageAlt": "Kontakt MSADDI - Professionelle Metallverarbeitungsdienste Aleppo Syrien"
   },
   "form": {
-    "title": "Angebotsanfrage",
-    "submit": "Senden",
+    "title": "Angebot für Metallverarbeitung anfordern",
+    "subtitle": "Erhalten Sie Angebote für Laserschneiden und Blech innerhalb von 24 Stunden",
+    "fields": {
+      "name": {
+        "label": "Vollständiger Name",
+        "placeholder": "Max Mustermann",
+        "error": "Name ist erforderlich"
+      },
+      "email": {
+        "label": "E-Mail-Adresse",
+        "placeholder": "max@beispiel.com",
+        "error": "Gültige E-Mail ist erforderlich"
+      },
+      "phone": {
+        "label": "Telefonnummer",
+        "placeholder": "+1234567890",
+        "error": "Telefonnummer ist erforderlich"
+      },
+      "subject": {
+        "label": "Betreff",
+        "placeholder": "Projektanfrage",
+        "error": "Betreff ist erforderlich"
+      },
+      "message": {
+        "label": "Projektdetails",
+        "placeholder": "Beschreiben Sie Ihre Anforderungen an die Metallverarbeitung (Materialart, Dicke, Menge, Abmessungen)...",
+        "error": "Die Nachricht muss mindestens 20 Zeichen lang sein"
+      }
+    },
+    "submit": "Nachricht senden",
+    "sending": "Wird gesendet...",
+    "success": {
+      "title": "Nachricht erfolgreich gesendet!",
+      "description": "Vielen Dank für Ihre Kontaktaufnahme. Wir melden uns bald bei Ihnen."
+    },
+    "error": {
+      "title": "Senden der Nachricht fehlgeschlagen",
+      "description": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut oder kontaktieren Sie uns direkt."
+    },
     "attachment": {
       "label": "Anhang (optional)",
       "upload": "Zum Hochladen einer Datei klicken (max. 20 MB)",
       "supported": "Unterstützt: Bilder, PDF, Word, Excel, CSV, CAD-Dateien (AutoCAD, SolidWorks, Inventor, STEP, IGES, STL), Archive — max. 20 MB",
       "errorSize": "Die Dateigröße muss kleiner als 20 MB sein",
-      "errorType": "Dateityp nicht unterstützt. Bitte laden Sie Bilder, PDF, Dokumente, CAD-Dateien oder komprimierte Archive hoch."
+      "errorType": "Dateityp nicht unterstützt. Bitte laden Sie Bilder, PDF, Dokumente, CAD-Dateien oder komprimierte Archive hoch.",
+      "errorTooMany": "Maximal 10 Dateien.",
+      "errorTotalSize": "Die Gesamtgröße der Dateien überschreitet 40 MB.",
+      "addMore": "Weitere Dateien hinzufügen",
+      "remove": "Datei entfernen"
+    }
+  },
+  "info": {
+    "title": "Kontaktinformationen",
+    "subtitle": "Nehmen Sie direkt Kontakt mit uns auf",
+    "phone": "+963 944 244 604",
+    "email": "info@msaddi.com",
+    "items": {
+      "email": {
+        "label": "E-Mail",
+        "value": "info@msaddi.com"
+      },
+      "phone": {
+        "label": "Telefon",
+        "value": "+963 944 244 604"
+      },
+      "whatsapp": {
+        "label": "WhatsApp",
+        "value": "+963 944 244 604"
+      },
+      "address": {
+        "label": "Adresse",
+        "value": "Al-Shaqeef Industriezone, Aleppo, Syrien"
+      }
+    }
+  },
+  "hours": {
+    "title": "Öffnungszeiten",
+    "days": {
+      "weekdays": "Samstag - Donnerstag",
+      "weekend": "Freitag"
+    },
+    "times": {
+      "weekdays": "8:00 - 18:00 Uhr",
+      "weekend": "Geschlossen"
     }
   },
   "map": {
-    "address": "Al-Shaqeef Industriegebiet, Aleppo, Syrien",
+    "title": "Unser Standort",
+    "subtitle": "Besuchen Sie unseren Betrieb",
+    "address": "Al-Shaqeef Industriezone, Aleppo, Syrien",
     "companyName": "MSADDI.EST Metallverarbeitung",
-    "getDirections": "Route abrufen",
+    "getDirections": "Route berechnen",
     "location": "Standort",
     "alShaqeef": "Al-Shaqeef Zone",
     "zoneType": "Zonentyp",
@@ -26,5 +107,11 @@
   },
   "accessibility": {
     "mapTitle": "MSADDI.EST Standortkarte"
+  },
+  "cta": {
+    "title": "Bereit, Ihr Metallverarbeitungsprojekt zu starten?",
+    "subtitle": "Erhalten Sie professionelle Laserschneid- und Blechbearbeitungsdienste in Syrien",
+    "whatsapp": "Auf WhatsApp chatten",
+    "call": "Jetzt anrufen"
   }
 }

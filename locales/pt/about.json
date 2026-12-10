@@ -1,8 +1,89 @@
 {
   "page": {
-    "title": "About MSADDI"
+    "title": "Sobre a MSADDI.EST - Fabricação de Metal na Síria",
+    "subtitle": "Serviços líderes de fabricação de chapa e corte a laser desde 1960",
+    "imageAlt": "História da empresa MSADDI — Mais de 60 anos de experiência em fabricação de metal, Alepo, Síria"
   },
   "intro": {
-    "title": "Excellence in Metal Fabrication"
+    "title": "Mais de 60 anos de excelência em fabricação de metal na Síria",
+    "description": "A MSADDI.EST é uma empresa de referência em fabricação de metal em Alepo, Síria, especializada em serviços de corte a laser, dobragem CNC e soluções personalizadas em chapa metálica. Com mais de 60 anos de experiência, a nossa capacidade de corte a laser de 6000×2500mm e a prensa dobradeira de 135T servem os setores da construção, automóvel e industrial em toda a Síria e no Médio Oriente."
+  },
+  "mission": {
+    "title": "A Nossa Missão",
+    "description": "Fornecer serviços superiores de fabricação de chapa metálica e corte a laser na Síria, entregando peças metálicas de precisão com tecnologia CNC avançada, mão de obra qualificada e padrões de qualidade internacionais."
+  },
+  "vision": {
+    "title": "A Nossa Visão",
+    "description": "Ser o principal fornecedor de serviços de fabricação de metal e corte a laser na Síria e no Médio Oriente, reconhecido pela capacidade de corte de 40mm, tolerâncias de precisão e soluções metálicas industriais fiáveis."
+  },
+  "values": {
+    "title": "Os Nossos Valores Fundamentais",
+    "items": {
+      "quality": {
+        "title": "Excelência na Qualidade",
+        "description": "Mantemos os mais elevados padrões em cada projeto, garantindo precisão e durabilidade em todos os nossos produtos."
+      },
+      "innovation": {
+        "title": "Inovação",
+        "description": "Investimos continuamente em tecnologia e técnicas de ponta para oferecer as melhores soluções aos nossos clientes."
+      },
+      "integrity": {
+        "title": "Integridade",
+        "description": "Construímos relações duradouras através de uma comunicação honesta, preços transparentes e um serviço fiável."
+      },
+      "safety": {
+        "title": "Segurança em Primeiro Lugar",
+        "description": "Damos prioridade à segurança da nossa equipa e mantemos protocolos de segurança rigorosos em todas as operações."
+      }
+    }
+  },
+  "timeline": {
+    "title": "O Nosso Percurso",
+    "milestones": [
+      {
+        "year": "1960",
+        "title": "Fundação",
+        "description": "MSADDI.EST estabelecida em Alepo com a visão de revolucionar a fabricação de metal"
+      },
+      {
+        "year": "2005",
+        "title": "Expansão",
+        "description": "Grande ampliação das instalações e introdução de tecnologia avançada de corte a laser"
+      },
+      {
+        "year": "2015",
+        "title": "Inovação",
+        "description": "Implementação de maquinaria CNC de última geração e sistemas de gestão da qualidade"
+      },
+      {
+        "year": "2020",
+        "title": "Excelência",
+        "description": "Padrões de qualidade reforçados e serviços alargados a mercados internacionais"
+      },
+      {
+        "year": "2024",
+        "title": "Futuro",
+        "description": "A continuar o nosso legado com tecnologia de ponta e práticas sustentáveis"
+      }
+    ]
+  },
+  "expertise": {
+    "title": "A Nossa Especialização",
+    "description": "Com mais de seis décadas de experiência, trazemos uma especialização incomparável a cada projeto",
+    "stats": {
+      "years": "60+",
+      "yearsLabel": "Anos de experiência",
+      "projects": "Centenas",
+      "projectsLabel": "Projetos concluídos",
+      "clients": "Dezenas",
+      "clientsLabel": "Clientes",
+      "team": "50+",
+      "teamLabel": "Equipa de especialistas"
+    }
+  },
+  "cta": {
+    "title": "Pronto para trabalhar connosco?",
+    "subtitle": "Vamos falar sobre como podemos ajudar no seu próximo projeto",
+    "button": "Entre em contacto"
   }
 }

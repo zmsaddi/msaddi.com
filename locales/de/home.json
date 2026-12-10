@@ -2,47 +2,98 @@
   "hero": {
     "title": "Präzisions-Laserschneiddienste",
     "subtitle": "Exzellenz in der Blechbearbeitung",
-    "description": "Führend in der Metallverarbeitung in Syrien mit fortschrittlichem Laserschneiden bis 40mm, CNC-Biegen 135T/3200mm und maßgeschneiderten Blechlösungen für industrielle Anwendungen",
-    "cta1": "Kostenloses Angebot Anfordern",
-    "cta2": "Dienste Ansehen",
+    "description": "Führend in der Metallverarbeitung in Syrien mit fortschrittlichem Laserschneiden bis 40mm, CNC-Abkanten 135T/3200mm und maßgeschneiderten Blechlösungen für industrielle Anwendungen",
+    "imageAlt": "MSADDI Metallverarbeitungswerkstatt - Professionelle Laserschneiddienste Aleppo Syrien",
+    "cta1": "Kostenloses Angebot anfordern",
+    "cta2": "Dienste ansehen",
     "stats": {
-      "years": "60+ Jahre",
-      "yearsLabel": "Erfahrung in der Metallverarbeitung",
-      "projects": "40mm",
-      "projectsLabel": "Max. Schnittstärke",
+      "years": "60+",
+      "yearsLabel": "Jahre Erfahrung",
+      "cuttingArea": "6000×2500",
+      "cuttingAreaLabel": "Schneidbereich",
+      "bendingForce": "135T",
+      "bendingForceLabel": "Abkantkraft",
       "satisfaction": "Priorität",
-      "satisfactionLabel": "Kundenzufriedenheit"
+      "satisfactionLabel": "Kundenzufriedenheit",
+      "projects": "40mm",
+      "projectsLabel": "Max. Schnittstärke"
     }
   },
   "about": {
     "title": "MSADDI.EST - Metallverarbeitung Syrien",
     "subtitle": "Führende Blechbearbeitung und Laserschneiddienste",
-    "description": "MSADDI.EST spezialisiert auf industrielle Metallverarbeitung, bietet Laserschneiddienste für Edelstahl, Aluminium, Kupfer und Messing. Unsere Laserschneidkapazitäten von 6000×2500mm und CNC-Biegemaschinen 135T produzieren präzise Metallteile für die Bau-, Automobil- und Fertigungsindustrie in Aleppo und Syrien.",
+    "description": "MSADDI.EST ist spezialisiert auf industrielle Metallverarbeitung und bietet Laserschneiddienste für Edelstahl, Aluminium, Kupfer und Messing. Unsere Laserschneidkapazität von 6000x2500mm und unsere CNC-Abkantpressen mit 135T liefern präzise Metallteile für die Bau-, Automobil- und Fertigungsindustrie in Aleppo und ganz Syrien.",
     "features": {
       "quality": "Premium-Qualität Metallverarbeitung",
       "technology": "40mm Laserschneidtechnologie",
       "team": "Metallverarbeitungsexperten",
-      "delivery": "Schnelle und pünktliche Lieferung"
+      "delivery": "Schnelle Bearbeitung und Lieferung"
     },
     "cta": "Unsere Fähigkeiten entdecken"
   },
   "services": {
     "title": "Metallverarbeitungsdienste",
-    "subtitle": "Laserschneiden, CNC-Biegen und maßgeschneiderte Blechlösungen",
+    "subtitle": "Laserschneiden, CNC-Abkanten und maßgeschneiderte Blechlösungen",
     "learnMore": "Mehr erfahren"
   },
   "capabilities": {
     "title": "Fortschrittliche Metallverarbeitungsfähigkeiten",
-    "subtitle": "Laserschneiden 6000×2500mm und CNC-Presse 135T",
-    "description": "Vollständige Metallverarbeitungsanlage, die Edelstahl bis 40mm, Aluminiumplatten und maßgeschneiderte Metallteile mit hoher Präzision für industrielle Anwendungen verarbeitet"
+    "subtitle": "Laserschneiden 6000x2500mm und CNC-Abkantpresse 135T",
+    "description": "Vollständige Metallverarbeitungsanlage, die Edelstahl bis 40mm, Aluminiumbleche und maßgeschneiderte Metallteile mit präzisen Toleranzen für industrielle Anwendungen verarbeitet"
   },
   "clients": {
     "title": "Zuverlässiger Metallverarbeitungspartner in Syrien",
-    "subtitle": "Bedient Bau-, Automobil- und Fertigungsindustrie mit hochwertigen Blechlösungen"
+    "subtitle": "Bedient die Bau-, Automobil- und Fertigungsindustrie mit hochwertigen Blechlösungen"
   },
   "cta": {
     "title": "Starten Sie Ihr Metallverarbeitungsprojekt",
     "subtitle": "Erhalten Sie maßgeschneiderte Angebote für Laserschneiden und Blechbearbeitung",
     "button": "Kostenloses Angebot anfordern"
+  },
+  "how": {
+    "eyebrow": "So funktioniert es",
+    "title": "Von der Datei zum Preis in drei Schritten",
+    "subtitle": "Laden Sie Ihr Design hoch — unser System erledigt den Rest.",
+    "step1": {
+      "title": "Datei hochladen",
+      "desc": "Senden Sie Ihre Teilezeichnung als DXF, DWG, STEP oder STL."
+    },
+    "step2": {
+      "title": "Das System schachtelt und berechnet",
+      "desc": "Unser Schachtelungssystem ordnet die Teile auf dem Blech an und berechnet Ausnutzung, Blechanzahl und Kosten."
+    },
+    "step3": {
+      "title": "Kostenvoranschlag erhalten",
+      "desc": "Sie erhalten einen geschätzten Preis — und wenn er für Sie passt, erreicht uns Ihre Bestellung direkt."
+    }
+  },
+  "estimate": {
+    "eyebrow": "Schnelle Schätzung",
+    "title": "Schätzen Sie Ihr Teil",
+    "subtitle": "Laden Sie Ihre Designdatei hoch und wir senden Ihnen unseren Kostenvoranschlag.",
+    "name": "Name",
+    "namePlaceholder": "Ihr vollständiger Name",
+    "email": "E-Mail",
+    "emailPlaceholder": "sie@beispiel.com",
+    "phone": "Telefon",
+    "phonePlaceholder": "Eine Nummer, unter der wir Sie erreichen",
+    "note": "Hinweis (optional)",
+    "notePlaceholder": "Material, Dicke, Menge…",
+    "uploadTitle": "Designdateien hochladen",
+    "uploadHint": "Klicken Sie, um eine oder mehrere auszuwählen · bis zu 20 MB je Datei",
+    "addMore": "Weitere Dateien hinzufügen",
+    "tooManyFiles": "Maximal 10 Dateien.",
+    "totalTooLarge": "Die Gesamtgröße der Dateien überschreitet 40 MB.",
+    "supported": "Unterstützt: DXF · DWG · STEP · STL · PDF",
+    "disclaimer": "Sofortige Preisberechnung kommt bald — vorerst senden wir Ihnen schnell unseren Kostenvoranschlag, ohne automatisierte Zahl.",
+    "submit": "Anfrage an uns senden",
+    "sending": "Wird gesendet…",
+    "successTitle": "Wir haben Ihre Anfrage erhalten",
+    "successDesc": "Unser Kostenvoranschlag erreicht Sie in Kürze per E-Mail.",
+    "errorTitle": "Senden fehlgeschlagen",
+    "errorDesc": "Bitte versuchen Sie es erneut oder kontaktieren Sie uns direkt.",
+    "fileRequired": "Bitte fügen Sie Ihre Designdatei bei.",
+    "fileTooLarge": "Datei überschreitet 20 MB.",
+    "fileType": "Nicht unterstütztes Format. Verwenden Sie DXF, DWG, STEP, STL oder PDF."
   }
 }

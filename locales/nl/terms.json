@@ -1,1 +1,45 @@
-{}
+{
+  "page": {
+    "title": "Servicevoorwaarden - MSADDI.EST",
+    "description": "Servicevoorwaarden voor de metaalbewerkingsdiensten van MSADDI.EST in Syrië",
+    "lastUpdated": "Laatst bijgewerkt"
+  },
+  "sections": {
+    "acceptance": {
+      "title": "Aanvaarding van de voorwaarden",
+      "content": "Door onze website of diensten te gebruiken, gaat u akkoord met deze servicevoorwaarden. Als u niet akkoord gaat met deze voorwaarden, gebruik onze diensten dan niet."
+    },
+    "services": {
+      "title": "Onze diensten",
+      "content": "MSADDI.EST biedt professionele metaalbewerkingsdiensten, waaronder:",
+      "items": {
+        "laser": "Lasersnijden tot 40mm dikte",
+        "bending": "CNC-kanten met een capaciteit van 135T/3200mm",
+        "flanging": "Flens- en boldiensten",
+        "custom": "Op maat gemaakte metaalbewerkingsoplossingen"
+      }
+    },
+    "ordering": {
+      "title": "Bestelproces",
+      "content": "Alle bestellingen zijn onder voorbehoud van aanvaarding en beschikbaarheid. Wij behouden ons het recht voor om de dienstverlening aan iedereen te weigeren. Offertes zijn 30 dagen geldig, tenzij anders vermeld. De uiteindelijke prijs kan variëren op basis van materiaalkosten en projectspecificaties."
+    },
+    "pricing": {
+      "title": "Prijzen en betaling",
+      "content": "Prijzen kunnen zonder voorafgaande kennisgeving worden gewijzigd. De betalingstermijn is 30 dagen netto, tenzij anders overeengekomen. Wij accepteren bankoverschrijvingen en contante betalingen. Voor grote bestellingen kan een aanbetaling worden gevraagd."
+    },
+    "warranty": {
+      "title": "Kwaliteit en garantie",
+      "content": "Wij garanderen de kwaliteit van ons vakmanschap volgens de industrienormen. Eventuele gebreken die het gevolg zijn van ons productieproces worden kosteloos verholpen. Deze garantie dekt geen normale slijtage of schade door verkeerd gebruik."
+    },
+    "liability": {
+      "title": "Beperking van aansprakelijkheid",
+      "content": "MSADDI.EST is niet aansprakelijk voor enige indirecte, incidentele of gevolgschade die voortvloeit uit het gebruik van onze diensten. Onze totale aansprakelijkheid overschrijdt nooit het bedrag dat voor de betreffende dienst is betaald."
+    },
+    "contact": {
+      "title": "Contactgegevens",
+      "content": "Voor vragen over deze servicevoorwaarden kunt u contact met ons opnemen via:",
+      "email": "E-mail",
+      "phone": "Telefoon"
+    }
+  }
+}

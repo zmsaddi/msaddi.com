@@ -1,8 +1,89 @@
 {
   "page": {
-    "title": "About MSADDI"
+    "title": "Chi è MSADDI.EST - Lavorazione Metalli Siria",
+    "subtitle": "Servizi leader di lavorazione lamiera e taglio laser dal 1960",
+    "imageAlt": "Storia dell'azienda MSADDI - Oltre 60 anni di esperienza nella lavorazione metalli ad Aleppo, Siria"
   },
   "intro": {
-    "title": "Excellence in Metal Fabrication"
+    "title": "Oltre 60 anni di eccellenza nella lavorazione metalli in Siria",
+    "description": "MSADDI.EST è un'azienda leader nella lavorazione dei metalli ad Aleppo, in Siria, specializzata in servizi di taglio laser, piegatura CNC e soluzioni di lamiera su misura. Con oltre 60 anni di esperienza, la nostra capacità di taglio laser 6000×2500mm e la pressa piegatrice 135T servono i settori edile, automobilistico e industriale in tutta la Siria e il Medio Oriente."
+  },
+  "mission": {
+    "title": "La nostra missione",
+    "description": "Fornire servizi superiori di lavorazione lamiera e taglio laser in Siria, realizzando parti metalliche ingegnerizzate con precisione grazie a tecnologia CNC avanzata, maestria artigianale e standard di qualità internazionali."
+  },
+  "vision": {
+    "title": "La nostra visione",
+    "description": "Essere il principale fornitore di servizi di lavorazione metalli e taglio laser in Siria e in Medio Oriente, riconosciuto per la capacità di taglio di 40mm, le tolleranze di precisione e le soluzioni metalliche industriali affidabili."
+  },
+  "values": {
+    "title": "I nostri valori fondamentali",
+    "items": {
+      "quality": {
+        "title": "Eccellenza qualitativa",
+        "description": "Manteniamo i più alti standard in ogni progetto, garantendo precisione e durabilità in tutti i nostri prodotti."
+      },
+      "innovation": {
+        "title": "Innovazione",
+        "description": "Investiamo costantemente in tecnologie e tecniche all'avanguardia per offrire le migliori soluzioni ai nostri clienti."
+      },
+      "integrity": {
+        "title": "Integrità",
+        "description": "Costruiamo relazioni durature attraverso una comunicazione onesta, prezzi trasparenti e un servizio affidabile."
+      },
+      "safety": {
+        "title": "La sicurezza prima di tutto",
+        "description": "Diamo priorità alla sicurezza del nostro personale e manteniamo rigorosi protocolli di sicurezza in tutte le operazioni."
+      }
+    }
+  },
+  "timeline": {
+    "title": "Il nostro percorso",
+    "milestones": [
+      {
+        "year": "1960",
+        "title": "Fondazione",
+        "description": "MSADDI.EST viene fondata ad Aleppo con la visione di rivoluzionare la lavorazione dei metalli"
+      },
+      {
+        "year": "2005",
+        "title": "Espansione",
+        "description": "Importante ampliamento dello stabilimento e introduzione di tecnologia avanzata di taglio laser"
+      },
+      {
+        "year": "2015",
+        "title": "Innovazione",
+        "description": "Implementazione di macchinari CNC all'avanguardia e sistemi di gestione della qualità"
+      },
+      {
+        "year": "2020",
+        "title": "Eccellenza",
+        "description": "Standard di qualità rafforzati e servizi ampliati ai mercati internazionali"
+      },
+      {
+        "year": "2024",
+        "title": "Futuro",
+        "description": "Proseguiamo la nostra tradizione con tecnologia all'avanguardia e pratiche sostenibili"
+      }
+    ]
+  },
+  "expertise": {
+    "title": "La nostra competenza",
+    "description": "Con oltre sei decenni di esperienza, portiamo una competenza senza pari in ogni progetto",
+    "stats": {
+      "years": "60+",
+      "yearsLabel": "Anni di esperienza",
+      "projects": "Centinaia",
+      "projectsLabel": "Progetti completati",
+      "clients": "Decine",
+      "clientsLabel": "Clienti",
+      "team": "50+",
+      "teamLabel": "Team di esperti"
+    }
+  },
+  "cta": {
+    "title": "Pronto a lavorare con noi?",
+    "subtitle": "Parliamo di come possiamo aiutarti con il tuo prossimo progetto",
+    "button": "Contattaci"
   }
 }

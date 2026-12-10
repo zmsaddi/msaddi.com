@@ -4,23 +4,58 @@
     "services": "Serviços",
     "about": "Sobre",
     "blog": "Artigos",
-    "contact": "Contato",
+    "contact": "Contacto",
     "requestQuote": "Solicitar orçamento",
+    "estimate": "Calcule o seu preço",
+    "darkMode": "Modo escuro",
+    "lightMode": "Modo claro",
     "language": "Idioma"
   },
   "footer": {
-    "companyDescription": "MSADDI.EST - Líder em fabricação de chapas metálicas com mais de 60 anos.",
-    "location": "Zona Industrial Al-Shaqeef, Alepo, Síria",
-    "companyName": "MSADDI.EST"
+    "companyName": "MSADDI.EST",
+    "companyDescription": "MSADDI.EST - Empresa líder em fabricação de chapa metálica com mais de 60 anos de excelência em fabrico de precisão.",
+    "quickLinks": "Ligações rápidas",
+    "contactInfo": "Informações de contacto",
+    "businessHours": "Horário de funcionamento",
+    "workDays": "Sábado - Quinta-feira",
+    "friday": "Sexta-feira",
+    "closed": "Fechado",
+    "followUs": "Siga-nos",
+    "allRightsReserved": "Todos os direitos reservados",
+    "copyright": "MSADDI.EST — Todos os direitos reservados",
+    "developer": "Design e desenvolvimento por Imprexus.es",
+    "privacyPolicy": "Política de Privacidade",
+    "termsOfService": "Termos de Serviço",
+    "email": "E-mail",
+    "phone": "Telefone",
+    "address": "Morada",
+    "location": "Zona Industrial Al-Shaqeef, Alepo, Síria"
+  },
+  "buttons": {
+    "learnMore": "Saber mais",
+    "viewAll": "Ver tudo",
+    "getStarted": "Começar",
+    "submit": "Enviar",
+    "send": "Enviar mensagem",
+    "close": "Fechar",
+    "back": "Voltar",
+    "next": "Seguinte"
+  },
+  "status": {
+    "loading": "A carregar...",
+    "success": "Sucesso!",
+    "error": "Erro",
+    "sending": "A enviar...",
+    "sent": "Mensagem enviada com sucesso!"
   },
   "whatsapp": {
     "button": "WhatsApp",
     "label": "Conversar no WhatsApp",
-    "tooltip": "Converse conosco no WhatsApp",
-    "quickQuote": "Obtenha orçamento instantâneo e suporte",
+    "tooltip": "Converse connosco no WhatsApp",
+    "quickQuote": "Obtenha orçamento instantâneo e apoio",
     "chatNow": "Iniciar conversa",
     "quickResponse": "Resposta rápida garantida",
-    "message": "Olá, estou interessado em seus serviços de fabricação de metal."
+    "message": "Olá, estou interessado nos vossos serviços de fabricação de metal."
   },
   "theme": {
     "lightMode": "Modo claro",
@@ -28,7 +63,7 @@
     "switchTo": "Mudar para"
   },
   "map": {
-    "title": "Nossa localização",
+    "title": "A nossa localização",
     "getDirections": "Obter direções",
     "location": "Localização",
     "zoneType": "Tipo de zona",
@@ -36,17 +71,24 @@
     "transportation": "Transporte",
     "easyAccess": "Acesso fácil",
     "alShaqeef": "Zona Al-Shaqeef",
-    "address": "Zona Industrial Al-Shaqeef, Aleppo, Síria",
-    "companyName": "MSADDI.EST Fabricação de Metais"
+    "address": "Zona Industrial Al-Shaqeef, Alepo, Síria",
+    "companyName": "MSADDI.EST Fabricação de Metal"
   },
   "accessibility": {
-    "contactWhatsApp": "Contato no WhatsApp",
+    "contactWhatsApp": "Contacto no WhatsApp",
     "selectLanguage": "Selecionar idioma",
     "toggleMenu": "Alternar menu",
     "mapTitle": "Mapa de localização MSADDI.EST",
-    "companyLogo": "MSADDI.EST"
+    "companyLogo": "MSADDI.EST",
+    "closeTooltip": "Fechar dica",
+    "skipToContent": "Saltar para o conteúdo"
   },
   "placeholders": {
     "workshopImage": "Imagem da oficina"
+  },
+  "errors": {
+    "title": "Ups! Algo correu mal",
+    "description": "Ocorreu um erro inesperado. Por favor, tente novamente.",
+    "persist": "Se o problema persistir, por favor"
   }
 }

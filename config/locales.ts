@@ -52,6 +52,12 @@ export function isRTL(locale: Locale): boolean {
 const ogLocales: Partial<Record<string, string>> = {
   ar: 'ar_SY',
   tr: 'tr_TR',
+  fr: 'fr_FR',
+  de: 'de_DE',
+  es: 'es_ES',
+  it: 'it_IT',
+  pt: 'pt_PT',
+  nl: 'nl_NL',
 };
 
 /**

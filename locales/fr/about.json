@@ -1,44 +1,75 @@
 {
   "page": {
-    "title": "À Propos de MSADDI - Fabrication Métallique Syrie",
-    "subtitle": "Leaders en découpe laser et fabrication de tôles depuis 1960"
+    "title": "À propos de MSADDI.EST - Fabrication Métallique en Syrie",
+    "subtitle": "Services de tôlerie et de découpe laser de premier plan depuis 1960",
+    "imageAlt": "Histoire de MSADDI - Plus de 60 ans d'expérience en fabrication métallique à Alep, Syrie"
   },
   "intro": {
-    "title": "Plus de 60 Ans d'Excellence en Fabrication Métallique en Syrie",
-    "description": "MSADDI.EST est une entreprise leader dans la fabrication métallique à Alep, Syrie, spécialisée dans la découpe laser, le pliage CNC et les solutions de tôlerie sur mesure. Avec plus de 60 ans d'expérience, notre capacité de découpe laser 6000×2500mm et notre presse 135T servent les secteurs de la construction, automobile et industriel en Syrie et au Moyen-Orient."
+    "title": "Plus de 60 ans d'excellence en fabrication métallique en Syrie",
+    "description": "MSADDI.EST est une entreprise de fabrication métallique de premier plan à Alep, Syrie, spécialisée dans les services de découpe laser, le pliage CNC et les solutions de tôlerie sur mesure. Avec plus de 60 ans d'expérience, notre capacité de découpe laser 6000×2500mm et notre presse plieuse 135T servent les secteurs de la construction, de l'automobile et de l'industrie en Syrie et au Moyen-Orient."
   },
   "mission": {
     "title": "Notre Mission",
-    "description": "Fournir des services supérieurs de fabrication de tôles et de découpe laser en Syrie, offrant des pièces métalliques conçues avec précision grâce à la technologie CNC avancée, l'artisanat qualifié et les normes de qualité international quality."
+    "description": "Fournir des services supérieurs de tôlerie et de découpe laser en Syrie, en livrant des pièces métalliques conçues avec précision grâce à une technologie CNC avancée, un savoir-faire qualifié et des normes de qualité internationales."
   },
   "vision": {
     "title": "Notre Vision",
-    "description": "Être le principal fournisseur de services de fabrication métallique et de découpe laser en Syrie et au Moyen-Orient, reconnu pour notre capacité de découpe de 40mm, notre haute précision et nos solutions métalliques industrielles fiables."
+    "description": "Être le principal fournisseur de services de fabrication métallique et de découpe laser en Syrie et au Moyen-Orient, reconnu pour notre capacité de découpe de 40mm, nos tolérances de précision et nos solutions métalliques industrielles fiables."
   },
   "values": {
-    "title": "Nos Valeurs",
+    "title": "Nos Valeurs Fondamentales",
     "items": {
       "quality": {
         "title": "Excellence Qualité",
-        "description": "Nous maintenons les normes les plus élevées dans chaque projet."
+        "description": "Nous maintenons les normes les plus élevées dans chaque projet, en garantissant la précision et la durabilité de tous nos produits."
       },
       "innovation": {
         "title": "Innovation",
-        "description": "Investissement continu dans les dernières technologies."
+        "description": "Nous investissons continuellement dans les technologies et techniques de pointe pour offrir les meilleures solutions à nos clients."
       },
       "integrity": {
         "title": "Intégrité",
-        "description": "Relations durables basées sur la confiance."
+        "description": "Nous bâtissons des relations durables grâce à une communication honnête, une tarification transparente et un service fiable."
       },
       "safety": {
-        "title": "Sécurité",
-        "description": "Priorité à la sécurité dans toutes les opérations."
+        "title": "La Sécurité d'Abord",
+        "description": "Nous accordons la priorité à la sécurité de notre personnel et maintenons des protocoles de sécurité stricts dans toutes nos opérations."
       }
     }
   },
+  "timeline": {
+    "title": "Notre Parcours",
+    "milestones": [
+      {
+        "year": "1960",
+        "title": "Fondation",
+        "description": "MSADDI.EST est fondée à Alep avec l'ambition de révolutionner la fabrication métallique"
+      },
+      {
+        "year": "2005",
+        "title": "Expansion",
+        "description": "Agrandissement majeur de l'atelier et introduction d'une technologie de découpe laser avancée"
+      },
+      {
+        "year": "2015",
+        "title": "Innovation",
+        "description": "Mise en place de machines CNC à la pointe de la technologie et de systèmes de gestion de la qualité"
+      },
+      {
+        "year": "2020",
+        "title": "Excellence",
+        "description": "Renforcement des normes de qualité et extension des services aux marchés internationaux"
+      },
+      {
+        "year": "2024",
+        "title": "Avenir",
+        "description": "Nous poursuivons notre héritage avec une technologie de pointe et des pratiques durables"
+      }
+    ]
+  },
   "expertise": {
     "title": "Notre Expertise",
-    "description": "Avec trois décennies d'expérience, nous apportons une expertise inégalée",
+    "description": "Avec plus de six décennies d'expérience, nous apportons une expertise inégalée à chaque projet",
     "stats": {
       "years": "60+",
       "yearsLabel": "Années d'expérience",
@@ -51,8 +82,8 @@
     }
   },
   "cta": {
-    "title": "Prêt à travailler avec nous?",
-    "subtitle": "Discutons de votre prochain projet",
+    "title": "Prêt à travailler avec nous ?",
+    "subtitle": "Discutons de la façon dont nous pouvons vous aider pour votre prochain projet",
     "button": "Contactez-nous"
   }
 }

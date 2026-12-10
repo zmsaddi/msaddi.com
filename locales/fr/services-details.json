@@ -1,0 +1,575 @@
+{
+  "laserCutting": {
+    "meta": {
+      "title": "Services de Découpe Laser - MSADDI | MSADDI.EST",
+      "description": "Services de découpe laser de haute précision jusqu'à 40mm d'épaisseur avec une surface de travail de 6000×2500mm. Technologie laser fibre avancée pour les métaux à Alep, Syrie."
+    },
+    "hero": {
+      "title": "Découpe Laser",
+      "subtitle": "Technologie de découpe avancée et haute précision",
+      "description": "Nous proposons des services de découpe laser utilisant la dernière technologie laser fibre pour des matériaux jusqu'à 40mm d'épaisseur avec une surface de travail de 6000×2500mm"
+    },
+    "features": {
+      "title": "Caractéristiques du service de découpe laser",
+      "items": {
+        "precision": {
+          "title": "Précision supérieure",
+          "description": "Précision de découpe jusqu'à ±0.1mm avec des bords nets"
+        },
+        "capacity": {
+          "title": "Grande capacité",
+          "description": "Surface de travail de 6000×2500mm et épaisseur jusqu'à 40mm"
+        },
+        "speed": {
+          "title": "Grande vitesse",
+          "description": "Haute productivité avec une qualité constante"
+        },
+        "materials": {
+          "title": "Polyvalence des matériaux",
+          "description": "Découpe de tous types de métaux ferreux et non ferreux"
+        }
+      }
+    },
+    "specs": {
+      "title": "Spécifications techniques",
+      "maxThickness": "Épaisseur maximale",
+      "workArea": "Surface de travail",
+      "laserType": "Type de laser",
+      "precision": "Précision",
+      "materials": "Matériaux pris en charge",
+      "values": {
+        "thickness": "40mm",
+        "area": "6000×2500mm",
+        "type": "Laser fibre",
+        "precisionValue": "±0.1mm",
+        "materialsList": "Acier, acier inoxydable, aluminium, cuivre, bronze"
+      }
+    },
+    "applications": {
+      "title": "Applications et secteurs",
+      "description": "Nos services de découpe laser sont idéals pour divers secteurs et applications",
+      "items": {
+        "automotive": "Composants et pièces automobiles",
+        "construction": "Construction et ferronnerie architecturale",
+        "manufacturing": "Fabrication industrielle et machines",
+        "hvac": "Systèmes CVC et gaines",
+        "aerospace": "Composants de précision pour l'aéronautique",
+        "custom": "Projets de fabrication métallique sur mesure"
+      }
+    },
+    "process": {
+      "title": "Notre Processus",
+      "description": "Flux de travail professionnel de la conception à la livraison",
+      "steps": {
+        "design": {
+          "title": "Examen de la conception",
+          "description": "Nous examinons vos fichiers CAO et vos spécifications pour garantir des paramètres de découpe optimaux"
+        },
+        "optimization": {
+          "title": "Optimisation des matériaux",
+          "description": "Des algorithmes d'imbrication efficaces pour minimiser les pertes de matière et réduire les coûts"
+        },
+        "cutting": {
+          "title": "Découpe de précision",
+          "description": "Découpe laser fibre à la pointe de la technologie avec contrôle qualité en temps réel"
+        },
+        "inspection": {
+          "title": "Contrôle qualité",
+          "description": "Inspection approfondie pour garantir que les pièces respectent précisément vos spécifications"
+        },
+        "delivery": {
+          "title": "Livraison rapide",
+          "description": "Livraison dans les délais avec un emballage soigné pour protéger vos pièces"
+        }
+      }
+    },
+    "advantages": {
+      "title": "Pourquoi choisir nos services de découpe laser",
+      "items": {
+        "noContact": {
+          "title": "Découpe sans contact",
+          "description": "La découpe laser est un procédé sans contact, éliminant l'usure des outils et la déformation du matériau"
+        },
+        "flexibility": {
+          "title": "Flexibilité de conception",
+          "description": "Les formes complexes et les motifs détaillés peuvent être découpés avec aisance"
+        },
+        "speed": {
+          "title": "Délais rapides",
+          "description": "Des vitesses de découpe élevées signifient des délais plus courts pour vos projets"
+        },
+        "quality": {
+          "title": "Qualité constante",
+          "description": "La précision pilotée par ordinateur garantit la répétabilité sur toutes les pièces"
+        },
+        "minimal": {
+          "title": "Finition minimale",
+          "description": "Des coupes nettes réduisent ou éliminent le besoin d'opérations secondaires"
+        },
+        "versatile": {
+          "title": "Polyvalence des matériaux",
+          "description": "Compatible avec divers types de métaux et épaisseurs"
+        }
+      }
+    },
+    "gallery": {
+      "title": "Galerie de projets",
+      "imageAlt": "Échantillons de travaux de découpe laser - MSADDI"
+    },
+    "cta": {
+      "title": "Besoin de services de découpe laser ?",
+      "description": "Obtenez un devis gratuit pour votre projet",
+      "button": "Demander un devis"
+    },
+    "faq": {
+      "title": "Découpe laser — Foire aux questions",
+      "items": [
+        {
+          "q": "Quelle est l'épaisseur maximale que MSADDI peut découper au laser ?",
+          "a": "Nous découpons au laser jusqu'à 40 mm d'épaisseur sur une table laser fibre de 6000×2500 mm, avec une précision de ±0.1 mm — suffisant pour des pièces précises et des séries de production."
+        },
+        {
+          "q": "Quels matériaux pouvez-vous découper au laser ?",
+          "a": "Nous découpons au laser l'acier, l'acier inoxydable, l'aluminium, le cuivre et le bronze — tôles ferreuses et non ferreuses."
+        },
+        {
+          "q": "Quelle est la précision de votre découpe laser ?",
+          "a": "La précision de découpe est de ±0.1 mm avec des bords nets, sans bavure, adaptés aux pièces de précision et aux séries de production."
+        },
+        {
+          "q": "Proposez-vous la découpe laser pour les clients hors d'Alep ?",
+          "a": "Oui ; nous sommes basés à Alep et nous servons nos clients où qu'ils soient. Envoyez votre plan pour obtenir un devis via WhatsApp, par téléphone (+963 944 244 604) ou par email (info@msaddi.com)."
+        }
+      ]
+    }
+  },
+  "cncBending": {
+    "meta": {
+      "title": "Services de Pliage CNC - MSADDI | MSADDI.EST",
+      "description": "Services professionnels de pliage CNC d'une capacité de 135T/3200mm. Pliage de métal précis avec technologie CNC à Alep, Syrie."
+    },
+    "hero": {
+      "title": "Pliage CNC",
+      "subtitle": "Pliage précis avec contrôle numérique complet",
+      "description": "Nous offrons des services de pliage de métal utilisant la technologie CNC avec une force de 135T et une longueur de pliage de 3200mm avec une haute précision"
+    },
+    "features": {
+      "title": "Caractéristiques du service de pliage CNC",
+      "items": {
+        "precision": {
+          "title": "Précision d'angle",
+          "description": "Pliage précis avec des angles prédéfinis jusqu'à ±0.5°"
+        },
+        "capacity": {
+          "title": "Force élevée",
+          "description": "Force de pliage de 135T avec une longueur de travail de 3200mm"
+        },
+        "automation": {
+          "title": "Automatisation complète",
+          "description": "Contrôle CNC pour une production constante et répétable"
+        },
+        "flexibility": {
+          "title": "Grande flexibilité",
+          "description": "Capable de plier des formes complexes avec plusieurs angles"
+        }
+      }
+    },
+    "specs": {
+      "title": "Spécifications techniques",
+      "bendingForce": "Force de pliage",
+      "workLength": "Longueur de travail",
+      "maxThickness": "Épaisseur maximale",
+      "precision": "Précision",
+      "materials": "Matériaux pris en charge",
+      "values": {
+        "force": "135T",
+        "length": "3200mm",
+        "thickness": "20mm (acier)",
+        "precisionValue": "±0.5°",
+        "materialsList": "Acier, acier inoxydable, aluminium"
+      }
+    },
+    "capabilities": {
+      "title": "Capacités de pliage",
+      "description": "Technologie de presse plieuse avancée pour des applications variées",
+      "items": {
+        "airBending": "Pliage en l'air pour divers matériaux",
+        "bottomBending": "Pliage en frappe pour des angles vifs",
+        "coining": "Frappe à fond pour des pièces de précision",
+        "hemming": "Ourlage pour la finition des bords",
+        "offset": "Pliage en Z pour des profils complexes",
+        "wipe": "Pliage par essuyage pour des rayons serrés"
+      }
+    },
+    "process": {
+      "title": "Notre processus de pliage",
+      "description": "Approche experte du formage des métaux",
+      "steps": {
+        "design": {
+          "title": "Analyse technique",
+          "description": "Examen de la conception de la pièce pour la séquence de pliage et le choix de l'outillage"
+        },
+        "setup": {
+          "title": "Programmation CNC",
+          "description": "Programmation précise de tous les paramètres et angles de pliage"
+        },
+        "forming": {
+          "title": "Formage CNC",
+          "description": "Pliage automatisé avec vérification de l'angle en temps réel"
+        },
+        "inspection": {
+          "title": "Contrôle dimensionnel",
+          "description": "Mesure complète pour garantir la précision"
+        }
+      }
+    },
+    "advantages": {
+      "title": "Avantages du pliage CNC",
+      "items": {
+        "repeatability": {
+          "title": "Répétabilité parfaite",
+          "description": "Le contrôle CNC garantit des pièces identiques à chaque fois"
+        },
+        "complex": {
+          "title": "Géométries complexes",
+          "description": "Plusieurs plis en une seule prise sans repositionnement"
+        },
+        "efficiency": {
+          "title": "Grande efficacité",
+          "description": "Réglage et production plus rapides par rapport au pliage manuel"
+        },
+        "precision": {
+          "title": "Précision supérieure",
+          "description": "Tolérances serrées et angles constants sur toutes les pièces"
+        }
+      }
+    },
+    "gallery": {
+      "title": "Galerie de projets",
+      "imageAlt": "Échantillons de travaux de pliage CNC - MSADDI"
+    },
+    "cta": {
+      "title": "Besoin de services de pliage CNC ?",
+      "description": "Obtenez un devis gratuit pour votre projet",
+      "button": "Demander un devis"
+    },
+    "faq": {
+      "title": "Pliage CNC — Foire aux questions",
+      "items": [
+        {
+          "q": "Quelle est votre capacité maximale de pliage CNC ?",
+          "a": "Notre presse plieuse CNC délivre une force de 135 tonnes sur une longueur de travail de 3200 mm, pliant l'acier jusqu'à 20 mm d'épaisseur avec une précision de ±0.5°."
+        },
+        {
+          "q": "Quels matériaux pouvez-vous plier ?",
+          "a": "Nous plions l'acier, l'acier inoxydable et l'aluminium, en tôle et en forte épaisseur, sur notre presse plieuse CNC."
+        },
+        {
+          "q": "Quelle longueur de pièce pouvez-vous plier ?",
+          "a": "Jusqu'à 3200 mm de longueur de pli sur une presse plieuse de 135 tonnes — en un seul pli, sans jointure."
+        },
+        {
+          "q": "Comment obtenir un devis de pliage CNC ?",
+          "a": "Envoyez vos plans ou un échantillon de la pièce et nous vous communiquerons le prix et le délai. Contactez-nous via WhatsApp, par téléphone (+963 944 244 604) ou par email (info@msaddi.com)."
+        }
+      ]
+    }
+  },
+  "flangingDishing": {
+    "meta": {
+      "title": "Services de Bordage et Emboutissage - MSADDI | MSADDI.EST",
+      "description": "Services professionnels de bordage et emboutissage pour métaux. Formage de bords précis et mise en forme des métaux à Alep, Syrie."
+    },
+    "hero": {
+      "title": "Bordage et Emboutissage",
+      "subtitle": "Formage professionnel des bords métalliques",
+      "description": "Nous fournissons des services spécialisés de bordage et d'emboutissage pour le formage et le pliage précis des bords métalliques avec une grande exactitude"
+    },
+    "features": {
+      "title": "Caractéristiques du service de bordage et emboutissage",
+      "items": {
+        "flanging": {
+          "title": "Bordage précis",
+          "description": "Formage et pliage des bords métalliques selon des angles spécifiés"
+        },
+        "dishing": {
+          "title": "Emboutissage expert",
+          "description": "Création de courbures circulaires et concaves"
+        },
+        "quality": {
+          "title": "Haute qualité",
+          "description": "Excellent état de surface sans déformation"
+        },
+        "custom": {
+          "title": "Solutions sur mesure",
+          "description": "Conceptions adaptées à toute application industrielle"
+        }
+      }
+    },
+    "specs": {
+      "title": "Spécifications techniques",
+      "flangeAngle": "Angle de bordage",
+      "maxDiameter": "Diamètre maximal",
+      "thickness": "Plage d'épaisseur",
+      "materials": "Matériaux pris en charge",
+      "values": {
+        "angle": "30°-180°",
+        "diameter": "2000mm",
+        "thicknessValue": "1-10mm",
+        "materialsList": "Acier, acier inoxydable, aluminium, cuivre"
+      }
+    },
+    "applications": {
+      "title": "Applications",
+      "description": "Idéal pour divers besoins industriels",
+      "items": {
+        "tanks": "Réservoirs de stockage et appareils à pression",
+        "heads": "Fonds bombés et fonds de fermeture",
+        "containers": "Conteneurs industriels et trémies",
+        "ductwork": "Gaines CVC et industrielles",
+        "architectural": "Éléments métalliques architecturaux",
+        "custom": "Composants formés sur mesure"
+      }
+    },
+    "process": {
+      "title": "Processus de formage",
+      "description": "Technique de formage métallique en deux étapes",
+      "steps": {
+        "design": {
+          "title": "Évaluation de la conception",
+          "description": "Évaluation de la géométrie de la pièce et des exigences en matériaux"
+        },
+        "dishing": {
+          "title": "Opération d'emboutissage",
+          "description": "Formage de la forme bombée ou concave à l'aide d'une presse hydraulique"
+        },
+        "flanging": {
+          "title": "Opération de bordage",
+          "description": "Création de la bordure ou du bord avec l'angle spécifié"
+        },
+        "finishing": {
+          "title": "Finition de surface",
+          "description": "Touches finales pour un aspect lisse et professionnel"
+        }
+      }
+    },
+    "advantages": {
+      "title": "Avantages du service",
+      "items": {
+        "structural": {
+          "title": "Intégrité structurelle",
+          "description": "Résistance et rigidité améliorées des pièces formées"
+        },
+        "seamless": {
+          "title": "Formage sans soudure",
+          "description": "Construction monobloc sans soudage"
+        },
+        "versatility": {
+          "title": "Polyvalence de conception",
+          "description": "Formes variées, notamment plates, coniques et elliptiques"
+        },
+        "economy": {
+          "title": "Économique",
+          "description": "Procédé efficace réduisant les pertes de matière"
+        }
+      }
+    },
+    "gallery": {
+      "title": "Galerie de projets",
+      "imageAlt": "Échantillons de travaux de bordage et emboutissage - MSADDI"
+    },
+    "cta": {
+      "title": "Besoin de services de bordage et emboutissage ?",
+      "description": "Obtenez un devis gratuit pour votre projet",
+      "button": "Demander un devis"
+    },
+    "faq": {
+      "title": "Bordage et emboutissage — Foire aux questions",
+      "items": [
+        {
+          "q": "Quelles dimensions pouvez-vous border et emboutir ?",
+          "a": "Nous bordons et emboutissons des fonds jusqu'à 2000 mm de diamètre, dans une épaisseur de matériau de 1–10 mm, avec des angles de formage de 30° à 180°."
+        },
+        {
+          "q": "Quels matériaux pouvez-vous border et emboutir ?",
+          "a": "Acier, acier inoxydable, aluminium et cuivre."
+        },
+        {
+          "q": "À quoi sert le bordage et l'emboutissage ?",
+          "a": "Ils forment des fonds emboutis et des fonds bordés pour les réservoirs, les appareils à pression, les chaudières et fabrications similaires."
+        },
+        {
+          "q": "Où fournissez-vous les services de bordage et emboutissage ?",
+          "a": "Nous les réalisons dans notre atelier d'Alep et nous vous servons où que vous soyez. Contactez-nous via WhatsApp, par téléphone (+963 944 244 604) ou par email (info@msaddi.com)."
+        }
+      ]
+    }
+  },
+  "customFabrication": {
+    "meta": {
+      "title": "Fabrication Métallique Sur Mesure - MSADDI | MSADDI.EST",
+      "description": "Services de fabrication métallique sur mesure. Conception et fabrication de pièces métalliques sur mesure à Alep, Syrie."
+    },
+    "hero": {
+      "title": "Fabrication Sur Mesure",
+      "subtitle": "Solutions de fabrication complètes pour vos besoins",
+      "description": "Nous offrons des services complets de fabrication métallique, de la conception à la livraison finale, selon vos spécifications exactes"
+    },
+    "features": {
+      "title": "Caractéristiques du service de fabrication sur mesure",
+      "items": {
+        "design": {
+          "title": "Conception technique",
+          "description": "Une équipe d'ingénierie spécialisée pour transformer vos idées en réalité"
+        },
+        "manufacturing": {
+          "title": "Fabrication intégrée",
+          "description": "Découpe, pliage, soudage et finition dans un même atelier"
+        },
+        "quality": {
+          "title": "Contrôle qualité",
+          "description": "Inspection complète pour garantir une conformité totale"
+        },
+        "delivery": {
+          "title": "Livraison rapide",
+          "description": "Respect des délais avec une haute qualité"
+        }
+      }
+    },
+    "specs": {
+      "title": "Services disponibles",
+      "services": {
+        "cutting": "Découpe (laser, plasma, mécanique)",
+        "bending": "Pliage (CNC, hydraulique)",
+        "welding": "Soudage (MIG, TIG, à l'arc)",
+        "finishing": "Finition (revêtement, meulage, polissage)",
+        "assembly": "Assemblage et installation"
+      }
+    },
+    "capabilities": {
+      "title": "Capacités de fabrication complètes",
+      "description": "Fabrication interne complète, du concept à l'achèvement",
+      "items": {
+        "cutting": {
+          "title": "Découpe multi-procédés",
+          "description": "Découpe laser, plasma et mécanique pour tous les matériaux"
+        },
+        "forming": {
+          "title": "Formage avancé",
+          "description": "Opérations de pliage CNC, de roulage et de presse plieuse"
+        },
+        "welding": {
+          "title": "Soudage expert",
+          "description": "Soudage MIG, TIG et à l'arc par des professionnels certifiés"
+        },
+        "machining": {
+          "title": "Usinage de précision",
+          "description": "Usinage CNC pour des tolérances serrées"
+        },
+        "finishing": {
+          "title": "Finition de surface",
+          "description": "Meulage, polissage, thermolaquage et peinture"
+        },
+        "assembly": {
+          "title": "Assemblage complet",
+          "description": "Services complets d'assemblage et de test de produits"
+        }
+      }
+    },
+    "process": {
+      "title": "Notre processus de fabrication",
+      "description": "Approche complète du concept à l'achèvement",
+      "steps": {
+        "consultation": {
+          "title": "Consultation initiale",
+          "description": "Compréhension de vos besoins et des objectifs du projet"
+        },
+        "design": {
+          "title": "Conception et ingénierie",
+          "description": "Création de plans et de spécifications détaillés"
+        },
+        "prototyping": {
+          "title": "Prototypage",
+          "description": "Fabrication et test de prototypes pour approbation"
+        },
+        "production": {
+          "title": "Production complète",
+          "description": "Fabrication selon des processus optimisés"
+        },
+        "qa": {
+          "title": "Assurance qualité",
+          "description": "Protocoles rigoureux de test et d'inspection"
+        },
+        "delivery": {
+          "title": "Livraison et assistance",
+          "description": "Livraison dans les délais avec un suivi continu"
+        }
+      }
+    },
+    "industries": {
+      "title": "Les secteurs que nous servons",
+      "description": "La confiance de divers secteurs",
+      "items": {
+        "construction": "Construction et infrastructures",
+        "automotive": "Automobile et transport",
+        "industrial": "Équipements industriels",
+        "agriculture": "Agriculture et exploitation agricole",
+        "food": "Transformation agroalimentaire",
+        "energy": "Énergie et services publics",
+        "hvac": "Systèmes CVC",
+        "architectural": "Ferronnerie architecturale"
+      }
+    },
+    "advantages": {
+      "title": "Pourquoi choisir la fabrication sur mesure",
+      "items": {
+        "tailored": {
+          "title": "Solutions sur mesure",
+          "description": "Chaque projet conçu spécifiquement pour vos besoins"
+        },
+        "expertise": {
+          "title": "Expertise technique",
+          "description": "Plus de 60 ans d'expérience en fabrication"
+        },
+        "efficiency": {
+          "title": "Guichet unique",
+          "description": "Tous les procédés sous un même toit pour plus d'efficacité"
+        },
+        "scalability": {
+          "title": "Production évolutive",
+          "description": "Du prototype à la production en grande série"
+        }
+      }
+    },
+    "gallery": {
+      "title": "Galerie de projets",
+      "imageAlt": "Échantillons de travaux de fabrication sur mesure - MSADDI"
+    },
+    "cta": {
+      "title": "Vous avez un projet sur mesure ?",
+      "description": "Contactez-nous pour discuter de vos besoins",
+      "button": "Démarrer votre projet"
+    },
+    "faq": {
+      "title": "Fabrication métallique sur mesure — Foire aux questions",
+      "items": [
+        {
+          "q": "Que comprend votre fabrication métallique sur mesure ?",
+          "a": "Une fabrication de tôlerie de bout en bout : découpe laser, pliage CNC, bordage et emboutissage, soudage, assemblage et finition — réalisée d'après vos plans."
+        },
+        {
+          "q": "Pouvez-vous fabriquer des pièces à partir de mes propres plans ?",
+          "a": "Oui. Envoyez vos fichiers CAO ou vos plans et nous fabriquons selon les spécifications en acier, acier inoxydable, aluminium, cuivre ou bronze."
+        },
+        {
+          "q": "Quels secteurs servez-vous ?",
+          "a": "Construction, fabrication, automobile, CVC, énergie et industrie générale."
+        },
+        {
+          "q": "Où êtes-vous situés et comment obtenir un devis ?",
+          "a": "Nous sommes basés à Alep et nous vous servons où que vous soyez. Demandez un devis via WhatsApp, par téléphone (+963 944 244 604) ou par email (info@msaddi.com)."
+        }
+      ]
+    }
+  }
+}

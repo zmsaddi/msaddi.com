@@ -1,16 +1,117 @@
 {
+  "page": {
+    "title": "Contacto MSADDI.EST - Fabricación de Metal en Siria",
+    "subtitle": "Obtén tu presupuesto de corte láser y fabricación de chapa",
+    "description": "Contacta con MSADDI.EST para servicios profesionales de fabricación de metal en Alepo, Siria. Obtén presupuestos de corte láser hasta 40mm, plegado CNC y soluciones de chapa a medida.",
+    "imageAlt": "Contacto MSADDI - Servicios profesionales de fabricación de metal en Alepo, Siria"
+  },
+  "form": {
+    "title": "Solicita tu presupuesto de fabricación de metal",
+    "subtitle": "Obtén presupuestos de corte láser y chapa en 24 horas",
+    "fields": {
+      "name": {
+        "label": "Nombre completo",
+        "placeholder": "Juan Pérez",
+        "error": "El nombre es obligatorio"
+      },
+      "email": {
+        "label": "Correo electrónico",
+        "placeholder": "juan@ejemplo.com",
+        "error": "Se requiere un correo electrónico válido"
+      },
+      "phone": {
+        "label": "Número de teléfono",
+        "placeholder": "+1234567890",
+        "error": "El número de teléfono es obligatorio"
+      },
+      "subject": {
+        "label": "Asunto",
+        "placeholder": "Consulta de proyecto",
+        "error": "El asunto es obligatorio"
+      },
+      "message": {
+        "label": "Detalles del proyecto",
+        "placeholder": "Describe tus necesidades de fabricación de metal (tipo de material, espesor, cantidad, dimensiones)...",
+        "error": "El mensaje debe tener al menos 20 caracteres"
+      }
+    },
+    "submit": "Enviar mensaje",
+    "sending": "Enviando...",
+    "success": {
+      "title": "¡Mensaje enviado correctamente!",
+      "description": "Gracias por contactarnos. Te responderemos pronto."
+    },
+    "error": {
+      "title": "No se pudo enviar el mensaje",
+      "description": "Algo salió mal. Inténtalo de nuevo o contáctanos directamente."
+    },
+    "attachment": {
+      "label": "Adjunto (opcional)",
+      "upload": "Haz clic para subir un archivo (máx. 20 MB)",
+      "supported": "Compatibles: imágenes, PDF, Word, Excel, CSV, archivos CAD (AutoCAD, SolidWorks, Inventor, STEP, IGES, STL), archivos comprimidos — máx. 20 MB",
+      "errorSize": "El tamaño del archivo debe ser inferior a 20 MB",
+      "errorType": "Tipo de archivo no compatible. Sube imágenes, PDF, documentos, archivos CAD o archivos comprimidos.",
+      "errorTooMany": "Máximo de 10 archivos.",
+      "errorTotalSize": "El tamaño total de los archivos supera los 40 MB.",
+      "addMore": "Añadir más archivos",
+      "remove": "Eliminar archivo"
+    }
+  },
+  "info": {
+    "title": "Información de contacto",
+    "subtitle": "Contáctanos directamente",
+    "phone": "+963 944 244 604",
+    "email": "info@msaddi.com",
+    "items": {
+      "email": {
+        "label": "Correo electrónico",
+        "value": "info@msaddi.com"
+      },
+      "phone": {
+        "label": "Teléfono",
+        "value": "+963 944 244 604"
+      },
+      "whatsapp": {
+        "label": "WhatsApp",
+        "value": "+963 944 244 604"
+      },
+      "address": {
+        "label": "Dirección",
+        "value": "Zona Industrial Al-Shaqeef, Alepo, Siria"
+      }
+    }
+  },
+  "hours": {
+    "title": "Horario comercial",
+    "days": {
+      "weekdays": "Sábado - Jueves",
+      "weekend": "Viernes"
+    },
+    "times": {
+      "weekdays": "8:00 - 18:00",
+      "weekend": "Cerrado"
+    }
+  },
   "map": {
+    "title": "Nuestra ubicación",
+    "subtitle": "Visita nuestras instalaciones",
     "address": "Zona Industrial Al-Shaqeef, Alepo, Siria",
     "companyName": "MSADDI.EST Fabricación de Metal",
     "getDirections": "Obtener direcciones",
     "location": "Ubicación",
     "alShaqeef": "Zona Al-Shaqeef",
     "zoneType": "Tipo de zona",
-    "industrialArea": "Zona industrial",
+    "industrialArea": "Área industrial",
     "transportation": "Transporte",
-    "easyAccess": "Fácil acceso"
+    "easyAccess": "Acceso fácil"
   },
   "accessibility": {
-    "mapTitle": "Mapa de ubicación MSADDI.EST"
+    "mapTitle": "Mapa de ubicación de MSADDI.EST"
+  },
+  "cta": {
+    "title": "¿Listo para empezar tu proyecto de fabricación de metal?",
+    "subtitle": "Obtén servicios profesionales de corte láser y fabricación de chapa en Siria",
+    "whatsapp": "Chatear en WhatsApp",
+    "call": "Llamar ahora"
   }
 }

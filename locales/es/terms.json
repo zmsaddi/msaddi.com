@@ -1,1 +1,45 @@
-{}
+{
+  "page": {
+    "title": "Términos del Servicio - MSADDI.EST",
+    "description": "Términos del servicio de los servicios de fabricación de metal de MSADDI.EST en Siria",
+    "lastUpdated": "Última actualización"
+  },
+  "sections": {
+    "acceptance": {
+      "title": "Aceptación de los términos",
+      "content": "Al usar nuestro sitio web o nuestros servicios, aceptas estos términos del servicio. Si no estás de acuerdo con estos términos, no utilices nuestros servicios."
+    },
+    "services": {
+      "title": "Nuestros servicios",
+      "content": "MSADDI.EST ofrece servicios profesionales de fabricación de metal, entre ellos:",
+      "items": {
+        "laser": "Corte láser hasta 40mm de espesor",
+        "bending": "Plegado CNC con capacidad de 135T/3200mm",
+        "flanging": "Servicios de rebordeado y abombado",
+        "custom": "Soluciones de fabricación de metal a medida"
+      }
+    },
+    "ordering": {
+      "title": "Proceso de pedido",
+      "content": "Todos los pedidos están sujetos a aceptación y disponibilidad. Nos reservamos el derecho de rechazar el servicio a cualquier persona. Los presupuestos son válidos durante 30 días salvo que se indique lo contrario. El precio final puede variar según el coste de los materiales y las especificaciones del proyecto."
+    },
+    "pricing": {
+      "title": "Precios y pago",
+      "content": "Los precios están sujetos a cambios sin previo aviso. Las condiciones de pago son a 30 días netos salvo acuerdo contrario. Aceptamos transferencias bancarias y pagos en efectivo. Para pedidos grandes puede requerirse un depósito."
+    },
+    "warranty": {
+      "title": "Calidad y garantía",
+      "content": "Garantizamos la calidad de nuestra mano de obra conforme a los estándares del sector. Cualquier defecto derivado de nuestro proceso de fabricación se corregirá sin coste adicional. Esta garantía no cubre el desgaste normal ni los daños por uso indebido."
+    },
+    "liability": {
+      "title": "Limitación de responsabilidad",
+      "content": "MSADDI.EST no será responsable de daños indirectos, incidentales o consecuentes derivados del uso de nuestros servicios. Nuestra responsabilidad total no superará el importe pagado por el servicio concreto en cuestión."
+    },
+    "contact": {
+      "title": "Información de contacto",
+      "content": "Si tienes preguntas sobre estos términos del servicio, contáctanos en:",
+      "email": "Correo electrónico",
+      "phone": "Teléfono"
+    }
+  }
+}

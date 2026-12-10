@@ -1,31 +1,140 @@
 {
+  "page": {
+    "title": "Servicios de Fabricación de Metal en Siria",
+    "subtitle": "Corte Láser y Fabricación de Chapa Profesionales",
+    "description": "Servicios completos de fabricación de metal en Alepo: corte láser de precisión hasta 40mm, plegado CNC y soluciones de chapa a medida para aplicaciones industriales",
+    "imageAlt": "Servicios de corte láser y CNC MSADDI - Taller industrial en Alepo, Siria"
+  },
   "services": {
     "laserCutting": {
-      "title": "Corte Láser",
-      "description": "Corte láser hasta 40mm acero"
+      "title": "Servicios de Corte Láser",
+      "description": "Servicios de corte láser industrial con capacidad de 6000×2500mm para chapas de acero inoxidable, aluminio, cobre y latón de hasta 40mm de espesor",
+      "features": {
+        "workSize": "Gran formato: corte láser 6000×2500mm",
+        "materials": "Materiales: acero inoxidable, acero al carbono, aluminio, cobre, latón",
+        "thickness": {
+          "title": "Espesor máximo de corte:",
+          "steel": "40mm - Acero inoxidable y acero al carbono",
+          "aluminum": "20mm - Chapas de aluminio",
+          "copper": "12mm - Cobre y latón"
+        }
+      },
+      "benefits": [
+        "Corte láser CNC de precisión con tolerancia de ±0.1mm",
+        "Mínimo desperdicio de material y bordes limpios",
+        "Formas complejas y piezas metálicas a medida",
+        "Entrega rápida para proyectos industriales"
+      ]
     },
     "bending": {
-      "title": "Plegado CNC",
-      "description": "Prensa plegadora 135T"
+      "title": "Servicios de Plegado CNC",
+      "description": "Plegado profesional de chapa con prensa plegadora CNC de 135T para fabricación metálica de precisión hasta 3200mm",
+      "features": {
+        "equipment": "Prensa plegadora CNC 135T/3200mm",
+        "capacity": "Capacidad de fuerza de plegado de 135 toneladas",
+        "length": "Longitud máxima de plegado de 3200mm"
+      },
+      "benefits": [
+        "Plegado angular de precisión con exactitud de ±0.5°",
+        "Repetibilidad constante para series de producción",
+        "Chapa de hasta 20mm de espesor",
+        "Piezas metálicas a medida con múltiples plegados"
+      ]
     },
     "flanging": {
-      "title": "Rebordeado",
-      "description": "Cabezales de tanques y silos",
+      "title": "Servicios de Rebordeado y Abombado",
+      "description": "Conformado industrial de metal para tanques, recipientes a presión y fabricación de equipos pesados en Siria",
+      "applications": [
+        "Fabricación de fondos de tanque para petróleo y gas",
+        "Silos industriales y tanques de almacenamiento",
+        "Componentes de cisternas de carretera y ferrocarril",
+        "Fondos de recipientes a presión y fondos abombados",
+        "Piezas de equipos industriales pesados"
+      ],
       "benefits": [
-        "Soluciones de conformado personalizadas",
-        "Capacidades de gran diámetro",
-        "Varios grados de material",
-        "Procesos certificados de calidad"
+        "Soluciones de conformado de metal a medida",
+        "Fondos de tanque de gran diámetro",
+        "Grados de acero inoxidable y acero al carbono",
+        "Fabricación de metal de primera calidad"
       ]
     },
     "customFabrication": {
-      "title": "Fabricación a Medida",
-      "description": "Soluciones completas"
+      "title": "Fabricación de Chapa a Medida",
+      "description": "Servicios completos de fabricación de metal a medida en Siria: desde el diseño CAD hasta las piezas metálicas industriales terminadas",
+      "process": [
+        "Diseño CAD y asesoramiento de ingeniería",
+        "Selección de material (acero, inoxidable, aluminio)",
+        "Corte láser de precisión y mecanizado CNC",
+        "Inspección de calidad y verificación de tolerancias",
+        "Acabado de superficie y recubrimiento en polvo",
+        "Entrega y soporte de instalación en toda Siria"
+      ],
+      "benefits": [
+        "Fabricación de piezas metálicas a medida",
+        "Soporte de ingeniería y servicios CAD",
+        "Capacidad desde prototipo hasta producción",
+        "Desde series pequeñas hasta producción en masa"
+      ]
     },
     "labels": {
       "features": "Características:",
       "applications": "Aplicaciones:",
       "process": "Nuestro proceso:"
     }
+  },
+  "industries": {
+    "title": "Industrias a las que servimos en Siria y Oriente Medio",
+    "list": [
+      "Industria del petróleo y gas",
+      "Construcción e infraestructura",
+      "Equipos agrícolas",
+      "Transporte y automoción",
+      "Fabricación industrial",
+      "Energía y generación eléctrica"
+    ]
+  },
+  "cta": {
+    "title": "¿Necesitas fabricación de metal a medida en Siria?",
+    "subtitle": "Obtén presupuestos profesionales de corte láser y fabricación de chapa de MSADDI.EST",
+    "button": "Obtener presupuesto gratuito"
+  },
+  "capabilities": {
+    "title": "Capacidades de Fabricación",
+    "subtitle": "Espesor máximo de corte láser y especificaciones clave de las máquinas. Los valores son orientativos y varían según el tipo y el estado del material.",
+    "materialHeader": "Material",
+    "thicknessHeader": "Espesor máx. de corte láser",
+    "materials": [
+      {
+        "name": "Acero inoxidable",
+        "max": "hasta 40 mm"
+      },
+      {
+        "name": "Acero al carbono (dulce)",
+        "max": "hasta 40 mm"
+      },
+      {
+        "name": "Aluminio",
+        "max": "hasta 20 mm"
+      },
+      {
+        "name": "Cobre / latón",
+        "max": "hasta 12 mm"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Área de corte",
+        "value": "6000 × 2500 mm"
+      },
+      {
+        "label": "Fuerza de plegado CNC",
+        "value": "135 T / 3200 mm"
+      },
+      {
+        "label": "Precisión de corte",
+        "value": "±0.1 mm"
+      }
+    ],
+    "note": "Envíanos tu plano o tus dimensiones para confirmar la viabilidad y el espesor adecuado para tu proyecto."
   }
 }

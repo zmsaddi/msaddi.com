@@ -1,3 +1,37 @@
 {
-  "sections": {}
+  "page": {
+    "title": "Politique de confidentialité - MSADDI.EST",
+    "description": "Politique de confidentialité des services de fabrication métallique MSADDI.EST en Syrie",
+    "lastUpdated": "Dernière mise à jour"
+  },
+  "sections": {
+    "introduction": {
+      "title": "Introduction",
+      "content": "Chez MSADDI.EST, nous nous engageons à protéger votre vie privée et à garantir la sécurité de vos informations personnelles. Cette politique de confidentialité explique comment nous collectons, utilisons et protégeons vos données lorsque vous utilisez notre site web ou nos services."
+    },
+    "dataCollection": {
+      "title": "Informations que nous collectons",
+      "content": "Nous collectons les informations suivantes lorsque vous nous contactez ou demandez un devis :",
+      "items": {
+        "name": "Nom et nom de l'entreprise",
+        "email": "Adresse email",
+        "phone": "Numéro de téléphone",
+        "message": "Détails et exigences du projet"
+      }
+    },
+    "dataUse": {
+      "title": "Comment nous utilisons vos informations",
+      "content": "Nous utilisons vos informations uniquement pour répondre à vos demandes, fournir des devis de services de fabrication métallique et communiquer au sujet de vos projets. Nous ne vendons ni ne partageons jamais vos informations personnelles avec des tiers à des fins marketing."
+    },
+    "dataProtection": {
+      "title": "Protection des données",
+      "content": "Nous mettons en œuvre des mesures de sécurité conformes aux normes du secteur pour protéger vos informations personnelles contre tout accès, divulgation ou usage abusif non autorisé. Vos données sont stockées en toute sécurité et accessibles uniquement par le personnel autorisé."
+    },
+    "contact": {
+      "title": "Contactez-nous",
+      "content": "Si vous avez des questions sur notre politique de confidentialité ou sur la façon dont nous traitons vos données, veuillez nous contacter :",
+      "email": "Email",
+      "phone": "Téléphone"
+    }
+  }
 }

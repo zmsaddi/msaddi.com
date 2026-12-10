@@ -6,15 +6,47 @@
     "blog": "Artikel",
     "contact": "Kontakt",
     "requestQuote": "Angebot anfordern",
+    "estimate": "Preis schätzen",
+    "darkMode": "Dunkler Modus",
+    "lightMode": "Heller Modus",
     "language": "Sprache"
   },
   "footer": {
-    "companyDescription": "MSADDI.EST - Führender Blechverarbeiter mit über 60 Jahren Erfahrung.",
-    "location": "Al-Shaqeef Industriezone, Aleppo, Syrien",
+    "companyName": "MSADDI.EST",
+    "companyDescription": "MSADDI.EST - Führender Blechverarbeiter mit über 60 Jahren Erfahrung in der Präzisionsfertigung.",
+    "quickLinks": "Schnelllinks",
+    "contactInfo": "Kontaktinformationen",
+    "businessHours": "Öffnungszeiten",
+    "workDays": "Samstag - Donnerstag",
+    "friday": "Freitag",
+    "closed": "Geschlossen",
+    "followUs": "Folgen Sie uns",
+    "allRightsReserved": "Alle Rechte vorbehalten",
+    "copyright": "MSADDI.EST — Alle Rechte vorbehalten",
+    "developer": "Design & Entwicklung von Imprexus.es",
+    "privacyPolicy": "Datenschutzerklärung",
+    "termsOfService": "Nutzungsbedingungen",
     "email": "E-Mail",
     "phone": "Telefon",
     "address": "Adresse",
-    "companyName": "MSADDI.EST"
+    "location": "Al-Shaqeef Industriezone, Aleppo, Syrien"
+  },
+  "buttons": {
+    "learnMore": "Mehr erfahren",
+    "viewAll": "Alle ansehen",
+    "getStarted": "Loslegen",
+    "submit": "Absenden",
+    "send": "Nachricht senden",
+    "close": "Schließen",
+    "back": "Zurück",
+    "next": "Weiter"
+  },
+  "status": {
+    "loading": "Wird geladen...",
+    "success": "Erfolgreich!",
+    "error": "Fehler",
+    "sending": "Wird gesendet...",
+    "sent": "Nachricht erfolgreich gesendet!"
   },
   "whatsapp": {
     "button": "WhatsApp",
@@ -47,9 +79,16 @@
     "selectLanguage": "Sprache auswählen",
     "toggleMenu": "Menü umschalten",
     "mapTitle": "MSADDI.EST Standortkarte",
-    "companyLogo": "MSADDI.EST"
+    "companyLogo": "MSADDI.EST",
+    "closeTooltip": "Tooltip schließen",
+    "skipToContent": "Zum Inhalt springen"
   },
   "placeholders": {
     "workshopImage": "Werkstattbild"
+  },
+  "errors": {
+    "title": "Ups! Etwas ist schiefgelaufen",
+    "description": "Es ist ein unerwarteter Fehler aufgetreten. Bitte versuchen Sie es erneut.",
+    "persist": "Wenn das Problem weiterhin besteht, bitte"
   }
 }

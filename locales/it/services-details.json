@@ -1,0 +1,575 @@
+{
+  "laserCutting": {
+    "meta": {
+      "title": "Servizi di Taglio Laser - MSADDI | MSADDI.EST",
+      "description": "Servizi di taglio laser ad alta precisione fino a 40mm di spessore con area di lavoro 6000×2500mm. Tecnologia Fiber Laser avanzata per i metalli ad Aleppo, Siria."
+    },
+    "hero": {
+      "title": "Taglio Laser",
+      "subtitle": "Tecnologia di Taglio Avanzata ad Alta Precisione",
+      "description": "Offriamo servizi di taglio laser con la più recente tecnologia Fiber Laser per materiali fino a 40mm di spessore con un'area di lavoro di 6000×2500mm"
+    },
+    "features": {
+      "title": "Caratteristiche del servizio di taglio laser",
+      "items": {
+        "precision": {
+          "title": "Precisione superiore",
+          "description": "Accuratezza di taglio fino a ±0.1mm con bordi puliti"
+        },
+        "capacity": {
+          "title": "Grande capacità",
+          "description": "Area di lavoro di 6000×2500mm e spessore fino a 40mm"
+        },
+        "speed": {
+          "title": "Alta velocità",
+          "description": "Elevata produttività con qualità costante"
+        },
+        "materials": {
+          "title": "Versatilità dei materiali",
+          "description": "Taglio di ogni tipo di metallo ferroso e non ferroso"
+        }
+      }
+    },
+    "specs": {
+      "title": "Specifiche tecniche",
+      "maxThickness": "Spessore massimo",
+      "workArea": "Area di lavoro",
+      "laserType": "Tipo di laser",
+      "precision": "Precisione",
+      "materials": "Materiali supportati",
+      "values": {
+        "thickness": "40mm",
+        "area": "6000×2500mm",
+        "type": "Fiber Laser",
+        "precisionValue": "±0.1mm",
+        "materialsList": "Acciaio, acciaio inossidabile, alluminio, rame, bronzo"
+      }
+    },
+    "applications": {
+      "title": "Applicazioni e settori",
+      "description": "I nostri servizi di taglio laser sono ideali per diversi settori e applicazioni",
+      "items": {
+        "automotive": "Componenti e parti automobilistiche",
+        "construction": "Carpenteria metallica per edilizia e architettura",
+        "manufacturing": "Produzione industriale e macchinari",
+        "hvac": "Sistemi HVAC e condotte",
+        "aerospace": "Componenti aerospaziali di precisione",
+        "custom": "Progetti di lavorazione metalli su misura"
+      }
+    },
+    "process": {
+      "title": "Il nostro processo",
+      "description": "Flusso di lavoro professionale dalla progettazione alla consegna",
+      "steps": {
+        "design": {
+          "title": "Analisi del progetto",
+          "description": "Esaminiamo i tuoi file CAD e le specifiche per garantire parametri di taglio ottimali"
+        },
+        "optimization": {
+          "title": "Ottimizzazione del materiale",
+          "description": "Algoritmi di nesting efficienti per ridurre al minimo gli scarti di materiale e i costi"
+        },
+        "cutting": {
+          "title": "Taglio di precisione",
+          "description": "Taglio laser in fibra all'avanguardia con monitoraggio della qualità in tempo reale"
+        },
+        "inspection": {
+          "title": "Controllo qualità",
+          "description": "Ispezione accurata per garantire che le parti soddisfino le tue specifiche esatte"
+        },
+        "delivery": {
+          "title": "Consegna rapida",
+          "description": "Consegna puntuale con imballaggio accurato per proteggere le tue parti"
+        }
+      }
+    },
+    "advantages": {
+      "title": "Perché scegliere i nostri servizi di taglio laser",
+      "items": {
+        "noContact": {
+          "title": "Taglio senza contatto",
+          "description": "Il taglio laser è un processo senza contatto, che elimina l'usura degli utensili e la deformazione del materiale"
+        },
+        "flexibility": {
+          "title": "Flessibilità di progettazione",
+          "description": "Forme complesse e disegni intricati possono essere tagliati con facilità"
+        },
+        "speed": {
+          "title": "Tempi di consegna rapidi",
+          "description": "Le elevate velocità di taglio significano tempi di realizzazione più brevi per i tuoi progetti"
+        },
+        "quality": {
+          "title": "Qualità costante",
+          "description": "La precisione controllata dal computer garantisce la ripetibilità su tutte le parti"
+        },
+        "minimal": {
+          "title": "Finitura minima",
+          "description": "I tagli puliti riducono o eliminano la necessità di lavorazioni secondarie"
+        },
+        "versatile": {
+          "title": "Versatilità dei materiali",
+          "description": "Funziona con vari tipi di metallo e spessori"
+        }
+      }
+    },
+    "gallery": {
+      "title": "Galleria progetti",
+      "imageAlt": "Esempi di lavori di taglio laser - MSADDI"
+    },
+    "cta": {
+      "title": "Hai bisogno di servizi di taglio laser?",
+      "description": "Richiedi un preventivo gratuito per il tuo progetto",
+      "button": "Richiedi preventivo"
+    },
+    "faq": {
+      "title": "Taglio Laser — Domande frequenti",
+      "items": [
+        {
+          "q": "Qual è lo spessore massimo che MSADDI può tagliare al laser?",
+          "a": "Tagliamo al laser fino a 40 mm di spessore su un piano fiber-laser da 6000×2500 mm, con precisione di ±0.1 mm — sufficiente per parti precise e produzioni di serie."
+        },
+        {
+          "q": "Quali materiali potete tagliare al laser?",
+          "a": "Tagliamo al laser acciaio, acciaio inossidabile, alluminio, rame e bronzo — lamiera sia ferrosa che non ferrosa."
+        },
+        {
+          "q": "Quanto è precisa la vostra lavorazione di taglio laser?",
+          "a": "L'accuratezza di taglio è di ±0.1 mm con bordi puliti e privi di bave, adatta a parti di precisione e produzioni di serie."
+        },
+        {
+          "q": "Offrite il taglio laser anche ai clienti fuori Aleppo?",
+          "a": "Sì; abbiamo sede ad Aleppo e serviamo i clienti ovunque si trovino. Invia il tuo disegno per ricevere un preventivo via WhatsApp, telefono (+963 944 244 604) o email (info@msaddi.com)."
+        }
+      ]
+    }
+  },
+  "cncBending": {
+    "meta": {
+      "title": "Servizi di Piegatura CNC - MSADDI | MSADDI.EST",
+      "description": "Servizi professionali di piegatura CNC con capacità 135T/3200mm. Piegatura precisa dei metalli con tecnologia CNC ad Aleppo, Siria."
+    },
+    "hero": {
+      "title": "Piegatura CNC",
+      "subtitle": "Piegatura Precisa con Pieno Controllo Digitale",
+      "description": "Offriamo servizi di piegatura dei metalli con tecnologia CNC con forza di 135T e lunghezza di piegatura di 3200mm ad alta precisione"
+    },
+    "features": {
+      "title": "Caratteristiche del servizio di piegatura CNC",
+      "items": {
+        "precision": {
+          "title": "Precisione angolare",
+          "description": "Piegatura accurata con angoli predefiniti fino a ±0.5°"
+        },
+        "capacity": {
+          "title": "Elevata forza",
+          "description": "Forza di piegatura di 135T con lunghezza di lavoro di 3200mm"
+        },
+        "automation": {
+          "title": "Piena automazione",
+          "description": "Controllo CNC per una produzione costante e ripetibile"
+        },
+        "flexibility": {
+          "title": "Elevata flessibilità",
+          "description": "Capace di piegare forme complesse con angoli multipli"
+        }
+      }
+    },
+    "specs": {
+      "title": "Specifiche tecniche",
+      "bendingForce": "Forza di piegatura",
+      "workLength": "Lunghezza di lavoro",
+      "maxThickness": "Spessore massimo",
+      "precision": "Precisione",
+      "materials": "Materiali supportati",
+      "values": {
+        "force": "135T",
+        "length": "3200mm",
+        "thickness": "20mm (acciaio)",
+        "precisionValue": "±0.5°",
+        "materialsList": "Acciaio, acciaio inossidabile, alluminio"
+      }
+    },
+    "capabilities": {
+      "title": "Capacità di piegatura",
+      "description": "Tecnologia avanzata di pressa piegatrice per diverse applicazioni",
+      "items": {
+        "airBending": "Piegatura in aria per vari materiali",
+        "bottomBending": "Piegatura a fondo per angoli netti",
+        "coining": "Coniatura per parti di precisione",
+        "hemming": "Aggraffatura per la finitura dei bordi",
+        "offset": "Piegatura a gradino per profili complessi",
+        "wipe": "Piegatura a strisciamento per raggi stretti"
+      }
+    },
+    "process": {
+      "title": "Il nostro processo di piegatura",
+      "description": "Approccio esperto alla formatura dei metalli",
+      "steps": {
+        "design": {
+          "title": "Analisi ingegneristica",
+          "description": "Esame del disegno del pezzo per la sequenza di piegatura e la scelta degli utensili"
+        },
+        "setup": {
+          "title": "Programmazione CNC",
+          "description": "Programmazione precisa di tutti i parametri e gli angoli di piegatura"
+        },
+        "forming": {
+          "title": "Formatura CNC",
+          "description": "Piegatura automatizzata con verifica dell'angolo in tempo reale"
+        },
+        "inspection": {
+          "title": "Controllo dimensionale",
+          "description": "Misurazione completa per garantire l'accuratezza"
+        }
+      }
+    },
+    "advantages": {
+      "title": "Vantaggi della piegatura CNC",
+      "items": {
+        "repeatability": {
+          "title": "Ripetibilità perfetta",
+          "description": "Il controllo CNC garantisce parti identiche ogni volta"
+        },
+        "complex": {
+          "title": "Geometrie complesse",
+          "description": "Pieghe multiple in un unico setup senza riposizionamento"
+        },
+        "efficiency": {
+          "title": "Elevata efficienza",
+          "description": "Setup e produzione più rapidi rispetto alla piegatura manuale"
+        },
+        "precision": {
+          "title": "Precisione superiore",
+          "description": "Tolleranze strette e angoli costanti su tutte le parti"
+        }
+      }
+    },
+    "gallery": {
+      "title": "Galleria progetti",
+      "imageAlt": "Esempi di lavori di piegatura CNC - MSADDI"
+    },
+    "cta": {
+      "title": "Hai bisogno di servizi di piegatura CNC?",
+      "description": "Richiedi un preventivo gratuito per il tuo progetto",
+      "button": "Richiedi preventivo"
+    },
+    "faq": {
+      "title": "Piegatura CNC — Domande frequenti",
+      "items": [
+        {
+          "q": "Qual è la vostra capacità massima di piegatura CNC?",
+          "a": "La nostra pressa piegatrice CNC eroga 135 tonnellate di forza su una lunghezza di lavoro di 3200 mm, piegando acciaio fino a 20 mm di spessore con accuratezza di ±0.5°."
+        },
+        {
+          "q": "Quali materiali potete piegare?",
+          "a": "Pieghiamo lamiera e lastra di acciaio, acciaio inossidabile e alluminio sulla nostra pressa piegatrice CNC."
+        },
+        {
+          "q": "Quanto può essere lungo il pezzo che riuscite a piegare?",
+          "a": "Fino a 3200 mm di lunghezza di piegatura su una pressa piegatrice da 135 tonnellate — in un'unica piega, senza giunzioni."
+        },
+        {
+          "q": "Come posso ottenere un preventivo per la piegatura CNC?",
+          "a": "Invia i tuoi disegni o un campione del pezzo e ti risponderemo con il prezzo e i tempi di consegna. Contattaci via WhatsApp, telefono (+963 944 244 604) o email (info@msaddi.com)."
+        }
+      ]
+    }
+  },
+  "flangingDishing": {
+    "meta": {
+      "title": "Servizi di Bordatura e Bombatura - MSADDI | MSADDI.EST",
+      "description": "Servizi professionali di bordatura e bombatura dei metalli. Formatura precisa dei bordi e modellatura dei metalli ad Aleppo, Siria."
+    },
+    "hero": {
+      "title": "Bordatura e Bombatura",
+      "subtitle": "Formatura Professionale dei Bordi Metallici",
+      "description": "Offriamo servizi specializzati di bordatura e bombatura per la formatura e la piegatura precisa dei bordi metallici con elevata accuratezza"
+    },
+    "features": {
+      "title": "Caratteristiche del servizio di bordatura e bombatura",
+      "items": {
+        "flanging": {
+          "title": "Bordatura precisa",
+          "description": "Formatura e piegatura dei bordi metallici con angoli specificati"
+        },
+        "dishing": {
+          "title": "Bombatura esperta",
+          "description": "Realizzazione di curvature circolari e concave"
+        },
+        "quality": {
+          "title": "Alta qualità",
+          "description": "Eccellente finitura superficiale senza deformazioni"
+        },
+        "custom": {
+          "title": "Soluzioni su misura",
+          "description": "Progetti personalizzati per qualsiasi applicazione industriale"
+        }
+      }
+    },
+    "specs": {
+      "title": "Specifiche tecniche",
+      "flangeAngle": "Angolo di bordatura",
+      "maxDiameter": "Diametro massimo",
+      "thickness": "Intervallo di spessore",
+      "materials": "Materiali supportati",
+      "values": {
+        "angle": "30°-180°",
+        "diameter": "2000mm",
+        "thicknessValue": "1-10mm",
+        "materialsList": "Acciaio, acciaio inossidabile, alluminio, rame"
+      }
+    },
+    "applications": {
+      "title": "Applicazioni",
+      "description": "Ideale per varie esigenze industriali",
+      "items": {
+        "tanks": "Serbatoi di stoccaggio e recipienti in pressione",
+        "heads": "Fondi bombati e tappi di chiusura",
+        "containers": "Contenitori industriali e tramogge",
+        "ductwork": "Condotte HVAC e industriali",
+        "architectural": "Elementi metallici architettonici",
+        "custom": "Componenti formati su misura"
+      }
+    },
+    "process": {
+      "title": "Processo di formatura",
+      "description": "Tecnica di formatura dei metalli in due fasi",
+      "steps": {
+        "design": {
+          "title": "Valutazione del progetto",
+          "description": "Valutazione della geometria del pezzo e dei requisiti del materiale"
+        },
+        "dishing": {
+          "title": "Operazione di bombatura",
+          "description": "Formatura della cupola o della concavità mediante pressa idraulica"
+        },
+        "flanging": {
+          "title": "Operazione di bordatura",
+          "description": "Realizzazione della flangia o del bordo con l'angolo specificato"
+        },
+        "finishing": {
+          "title": "Finitura superficiale",
+          "description": "Ritocchi finali per un aspetto liscio e professionale"
+        }
+      }
+    },
+    "advantages": {
+      "title": "Vantaggi del servizio",
+      "items": {
+        "structural": {
+          "title": "Integrità strutturale",
+          "description": "Maggiore resistenza e rigidità delle parti formate"
+        },
+        "seamless": {
+          "title": "Formatura senza saldature",
+          "description": "Costruzione in un unico pezzo senza saldatura"
+        },
+        "versatility": {
+          "title": "Versatilità di progettazione",
+          "description": "Varie forme, tra cui piatte, coniche ed ellittiche"
+        },
+        "economy": {
+          "title": "Conveniente",
+          "description": "Processo efficiente che riduce gli scarti di materiale"
+        }
+      }
+    },
+    "gallery": {
+      "title": "Galleria progetti",
+      "imageAlt": "Esempi di lavori di bordatura e bombatura - MSADDI"
+    },
+    "cta": {
+      "title": "Hai bisogno di servizi di bordatura e bombatura?",
+      "description": "Richiedi un preventivo gratuito per il tuo progetto",
+      "button": "Richiedi preventivo"
+    },
+    "faq": {
+      "title": "Bordatura e Bombatura — Domande frequenti",
+      "items": [
+        {
+          "q": "Quali dimensioni potete bordare e bombare?",
+          "a": "Bordiamo e bombiamo fondi fino a 2000 mm di diametro, in spessori di materiale di 1–10 mm, con angoli di formatura da 30° a 180°."
+        },
+        {
+          "q": "Quali materiali potete bordare e bombare?",
+          "a": "Acciaio, acciaio inossidabile, alluminio e rame."
+        },
+        {
+          "q": "A cosa servono la bordatura e la bombatura?",
+          "a": "Formano fondi bombati e fondi flangiati per serbatoi, recipienti in pressione, caldaie e lavorazioni simili."
+        },
+        {
+          "q": "Dove fornite i servizi di bordatura e bombatura?",
+          "a": "Li realizziamo nella nostra officina di Aleppo e ti serviamo ovunque tu sia. Contattaci via WhatsApp, telefono (+963 944 244 604) o email (info@msaddi.com)."
+        }
+      ]
+    }
+  },
+  "customFabrication": {
+    "meta": {
+      "title": "Fabbricazione Metalli su Misura - MSADDI | MSADDI.EST",
+      "description": "Servizi di fabbricazione metalli su misura. Progettazione e produzione di parti metalliche personalizzate ad Aleppo, Siria."
+    },
+    "hero": {
+      "title": "Fabbricazione su Misura",
+      "subtitle": "Soluzioni di Produzione Complete per le Tue Esigenze",
+      "description": "Offriamo servizi completi di lavorazione metalli dalla progettazione alla consegna finale secondo le tue specifiche esatte"
+    },
+    "features": {
+      "title": "Caratteristiche del servizio di fabbricazione su misura",
+      "items": {
+        "design": {
+          "title": "Progettazione ingegneristica",
+          "description": "Team ingegneristico specializzato per trasformare le tue idee in realtà"
+        },
+        "manufacturing": {
+          "title": "Produzione integrata",
+          "description": "Taglio, piegatura, saldatura e finitura in un unico stabilimento"
+        },
+        "quality": {
+          "title": "Controllo qualità",
+          "description": "Ispezione completa per garantire la piena conformità"
+        },
+        "delivery": {
+          "title": "Consegna rapida",
+          "description": "Rispetto delle scadenze con elevata qualità"
+        }
+      }
+    },
+    "specs": {
+      "title": "Servizi disponibili",
+      "services": {
+        "cutting": "Taglio (laser, plasma, meccanico)",
+        "bending": "Piegatura (CNC, idraulica)",
+        "welding": "Saldatura (MIG, TIG, ad arco)",
+        "finishing": "Finitura (rivestimento, molatura, lucidatura)",
+        "assembly": "Assemblaggio e installazione"
+      }
+    },
+    "capabilities": {
+      "title": "Capacità complete di fabbricazione",
+      "description": "Produzione interna completa dal concept al completamento",
+      "items": {
+        "cutting": {
+          "title": "Taglio multi-processo",
+          "description": "Taglio laser, plasma e meccanico per tutti i materiali"
+        },
+        "forming": {
+          "title": "Formatura avanzata",
+          "description": "Piegatura CNC, calandratura e lavorazioni con pressa piegatrice"
+        },
+        "welding": {
+          "title": "Saldatura esperta",
+          "description": "Saldatura MIG, TIG e ad arco da professionisti certificati"
+        },
+        "machining": {
+          "title": "Lavorazione di precisione",
+          "description": "Lavorazione CNC per tolleranze strette"
+        },
+        "finishing": {
+          "title": "Finitura superficiale",
+          "description": "Molatura, lucidatura, verniciatura a polvere e verniciatura"
+        },
+        "assembly": {
+          "title": "Assemblaggio completo",
+          "description": "Servizi completi di assemblaggio e collaudo del prodotto"
+        }
+      }
+    },
+    "process": {
+      "title": "Il nostro processo di fabbricazione",
+      "description": "Approccio completo dal concept al completamento",
+      "steps": {
+        "consultation": {
+          "title": "Consulenza iniziale",
+          "description": "Comprensione dei tuoi requisiti e degli obiettivi del progetto"
+        },
+        "design": {
+          "title": "Progettazione e ingegneria",
+          "description": "Creazione di disegni e specifiche dettagliate"
+        },
+        "prototyping": {
+          "title": "Prototipazione",
+          "description": "Realizzazione e collaudo di prototipi per l'approvazione"
+        },
+        "production": {
+          "title": "Produzione completa",
+          "description": "Produzione mediante processi ottimizzati"
+        },
+        "qa": {
+          "title": "Garanzia di qualità",
+          "description": "Rigorosi protocolli di collaudo e ispezione"
+        },
+        "delivery": {
+          "title": "Consegna e supporto",
+          "description": "Consegna puntuale con supporto continuativo"
+        }
+      }
+    },
+    "industries": {
+      "title": "Settori che serviamo",
+      "description": "Scelti da settori diversi",
+      "items": {
+        "construction": "Edilizia e infrastrutture",
+        "automotive": "Automotive e trasporti",
+        "industrial": "Attrezzature industriali",
+        "agriculture": "Agricoltura e coltivazione",
+        "food": "Lavorazione alimenti e bevande",
+        "energy": "Energia e servizi di pubblica utilità",
+        "hvac": "Sistemi HVAC",
+        "architectural": "Carpenteria metallica architettonica"
+      }
+    },
+    "advantages": {
+      "title": "Perché scegliere la fabbricazione su misura",
+      "items": {
+        "tailored": {
+          "title": "Soluzioni su misura",
+          "description": "Ogni progetto è pensato specificamente per le tue esigenze"
+        },
+        "expertise": {
+          "title": "Competenza tecnica",
+          "description": "Oltre 60 anni di esperienza nella fabbricazione"
+        },
+        "efficiency": {
+          "title": "Soluzione completa",
+          "description": "Tutti i processi sotto lo stesso tetto per la massima efficienza"
+        },
+        "scalability": {
+          "title": "Produzione scalabile",
+          "description": "Dai prototipi alla produzione ad alto volume"
+        }
+      }
+    },
+    "gallery": {
+      "title": "Galleria progetti",
+      "imageAlt": "Esempi di lavori di fabbricazione su misura - MSADDI"
+    },
+    "cta": {
+      "title": "Hai un progetto su misura?",
+      "description": "Contattaci per discutere le tue esigenze",
+      "button": "Inizia il tuo progetto"
+    },
+    "faq": {
+      "title": "Fabbricazione Metalli su Misura — Domande frequenti",
+      "items": [
+        {
+          "q": "Cosa include la vostra fabbricazione metalli su misura?",
+          "a": "Lavorazione lamiera end-to-end: taglio laser, piegatura CNC, bordatura e bombatura, saldatura, assemblaggio e finitura — realizzata sui tuoi disegni."
+        },
+        {
+          "q": "Potete produrre parti dai miei disegni?",
+          "a": "Sì. Invia i file CAD o i disegni e fabbrichiamo secondo specifica in acciaio, acciaio inossidabile, alluminio, rame o bronzo."
+        },
+        {
+          "q": "Quali settori servite?",
+          "a": "Edilizia, produzione, automotive, HVAC, energia e industria in generale."
+        },
+        {
+          "q": "Dove avete sede e come posso ottenere un preventivo?",
+          "a": "Abbiamo sede ad Aleppo e ti serviamo ovunque tu sia. Richiedi un preventivo via WhatsApp, telefono (+963 944 244 604) o email (info@msaddi.com)."
+        }
+      ]
+    }
+  }
+}

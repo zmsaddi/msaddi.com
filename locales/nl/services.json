@@ -1,31 +1,140 @@
 {
+  "page": {
+    "title": "Metaalbewerkingsdiensten Syrië",
+    "subtitle": "Professioneel lasersnijden en plaatbewerking",
+    "description": "Complete metaalbewerkingsdiensten in Aleppo: precisielasersnijden tot 40mm, CNC-kanten, op maat gemaakte plaatwerkoplossingen voor industriële toepassingen",
+    "imageAlt": "MSADDI lasersnij- en CNC-diensten - industriële werkplaats Aleppo Syrië"
+  },
   "services": {
     "laserCutting": {
-      "title": "Lasersnijden",
-      "description": "Lasersnijden tot 40mm staal"
+      "title": "Lasersnijdiensten",
+      "description": "Industriële lasersnijdiensten met een capaciteit van 6000×2500mm voor platen van roestvast staal, aluminium, koper en messing tot 40mm dikte",
+      "features": {
+        "workSize": "Groot formaat: 6000×2500mm lasersnijden",
+        "materials": "Materialen: roestvast staal, koolstofstaal, aluminium, koper, messing",
+        "thickness": {
+          "title": "Maximale snijdikte:",
+          "steel": "40mm - roestvast staal en koolstofstaal",
+          "aluminum": "20mm - aluminiumplaat",
+          "copper": "12mm - koper en messing"
+        }
+      },
+      "benefits": [
+        "CNC-precisielasersnijden met ±0.1mm tolerantie",
+        "Minimaal materiaalverlies en schone snijkanten",
+        "Complexe vormen en metalen onderdelen op maat",
+        "Snelle doorlooptijd voor industriële projecten"
+      ]
     },
     "bending": {
-      "title": "CNC Buigen",
-      "description": "Kantpers 135T"
+      "title": "CNC-kantdiensten voor metaal",
+      "description": "Professioneel plaatkanten met een 135T CNC-kantbank voor precieze metaalbewerking tot 3200mm",
+      "features": {
+        "equipment": "CNC-kantbank 135T/3200mm",
+        "capacity": "135 ton kantkracht",
+        "length": "3200mm maximale kantlengte"
+      },
+      "benefits": [
+        "Precieze hoekkanten met ±0.5° nauwkeurigheid",
+        "Consistente herhaalbaarheid voor productieseries",
+        "Plaatwerk tot 20mm dikte",
+        "Complexe metalen onderdelen op maat met meerdere buigingen"
+      ]
     },
     "flanging": {
-      "title": "Flensen",
-      "description": "Tankbodems en silo's",
+      "title": "Flens- en boldiensten",
+      "description": "Industrieel metaalvormen voor tanks, drukvaten en de productie van zwaar materieel in Syrië",
+      "applications": [
+        "Productie van tankbodems voor olie en gas",
+        "Industriële silo's en opslagtanks",
+        "Onderdelen voor weg- en spoortankwagens",
+        "Drukvatbodems en bolle einden",
+        "Onderdelen voor zwaar industrieel materieel"
+      ],
       "benefits": [
-        "Op maat gemaakte vormoplossingen",
-        "Grote diameter mogelijkheden",
-        "Verschillende materiaalkwaliteiten",
-        "Kwaliteitsgecertificeerde processen"
+        "Op maat gemaakte metaalvormoplossingen",
+        "Tankbodems met grote diameter",
+        "Kwaliteiten in roestvast staal en koolstofstaal",
+        "Hoogwaardige metaalbewerking"
       ]
     },
     "customFabrication": {
-      "title": "Maatwerk",
-      "description": "Complete oplossingen"
+      "title": "Plaatbewerking op maat",
+      "description": "Complete metaalbewerkingsdiensten op maat in Syrië - van CAD-ontwerp tot afgewerkte industriële metalen onderdelen",
+      "process": [
+        "CAD-ontwerp en engineeringadvies",
+        "Materiaalkeuze (staal, roestvast staal, aluminium)",
+        "Precisielasersnijden en CNC-verspaning",
+        "Kwaliteitsinspectie en tolerantiecontrole",
+        "Oppervlakteafwerking en poedercoating",
+        "Levering en installatieondersteuning in heel Syrië"
+      ],
+      "benefits": [
+        "Productie van metalen onderdelen op maat",
+        "Engineeringondersteuning en CAD-diensten",
+        "Van prototype tot productie",
+        "Van kleine series tot massaproductie"
+      ]
     },
     "labels": {
       "features": "Kenmerken:",
       "applications": "Toepassingen:",
       "process": "Ons proces:"
     }
+  },
+  "industries": {
+    "title": "Sectoren die wij bedienen in Syrië en het Midden-Oosten",
+    "list": [
+      "Olie- en gasindustrie",
+      "Bouw en infrastructuur",
+      "Landbouwmachines",
+      "Transport en automobiel",
+      "Industriële productie",
+      "Energie en energieopwekking"
+    ]
+  },
+  "cta": {
+    "title": "Metaalbewerking op maat nodig in Syrië?",
+    "subtitle": "Vraag professionele offertes voor lasersnijden en plaatbewerking aan bij MSADDI.EST",
+    "button": "Gratis offerte aanvragen"
+  },
+  "capabilities": {
+    "title": "Productiemogelijkheden",
+    "subtitle": "Maximale lasersnijdikte en belangrijkste machinespecificaties. Waarden zijn indicatief en variëren met het materiaaltype en de conditie.",
+    "materialHeader": "Materiaal",
+    "thicknessHeader": "Max. lasersnijdikte",
+    "materials": [
+      {
+        "name": "Roestvast staal",
+        "max": "tot 40 mm"
+      },
+      {
+        "name": "Koolstofstaal",
+        "max": "tot 40 mm"
+      },
+      {
+        "name": "Aluminium",
+        "max": "tot 20 mm"
+      },
+      {
+        "name": "Koper / messing",
+        "max": "tot 12 mm"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Snijoppervlak",
+        "value": "6000 × 2500 mm"
+      },
+      {
+        "label": "CNC-kantkracht",
+        "value": "135 T / 3200 mm"
+      },
+      {
+        "label": "Snijnauwkeurigheid",
+        "value": "±0.1 mm"
+      }
+    ],
+    "note": "Stuur ons uw tekening of afmetingen om de haalbaarheid en de juiste dikte voor uw project te bevestigen."
   }
 }

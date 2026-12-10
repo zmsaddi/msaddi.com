@@ -1,21 +1,67 @@
 {
   "page": {
-    "title": "Contactez MSADDI - Devis Fabrication Métallique",
-    "subtitle": "Obtenez un devis pour vos projets de découpe laser et pliage"
+    "title": "Contactez MSADDI.EST - Fabrication Métallique en Syrie",
+    "subtitle": "Obtenez un devis de découpe laser et de tôlerie",
+    "description": "Contactez MSADDI.EST pour des services de fabrication métallique professionnels à Alep, Syrie. Obtenez des devis pour la découpe laser jusqu'à 40mm, le pliage CNC et les solutions de tôlerie sur mesure.",
+    "imageAlt": "Contactez MSADDI - Services de fabrication métallique professionnels à Alep, Syrie"
   },
   "form": {
-    "title": "Demande de Devis",
-    "submit": "Envoyer",
+    "title": "Demande de Devis de Fabrication Métallique",
+    "subtitle": "Obtenez des devis de découpe laser et de tôlerie sous 24 heures",
+    "fields": {
+      "name": {
+        "label": "Nom complet",
+        "placeholder": "Jean Dupont",
+        "error": "Le nom est requis"
+      },
+      "email": {
+        "label": "Adresse email",
+        "placeholder": "jean@exemple.com",
+        "error": "Un email valide est requis"
+      },
+      "phone": {
+        "label": "Numéro de téléphone",
+        "placeholder": "+1234567890",
+        "error": "Le numéro de téléphone est requis"
+      },
+      "subject": {
+        "label": "Objet",
+        "placeholder": "Demande de projet",
+        "error": "L'objet est requis"
+      },
+      "message": {
+        "label": "Détails du projet",
+        "placeholder": "Décrivez vos besoins en fabrication métallique (type de matériau, épaisseur, quantité, dimensions)...",
+        "error": "Le message doit comporter au moins 20 caractères"
+      }
+    },
+    "submit": "Envoyer le message",
+    "sending": "Envoi...",
+    "success": {
+      "title": "Message envoyé avec succès !",
+      "description": "Merci de nous avoir contactés. Nous vous répondrons bientôt."
+    },
+    "error": {
+      "title": "Échec de l'envoi du message",
+      "description": "Une erreur s'est produite. Veuillez réessayer ou nous contacter directement."
+    },
     "attachment": {
       "label": "Pièce jointe (facultatif)",
       "upload": "Cliquez pour téléverser un fichier (max 20 Mo)",
       "supported": "Pris en charge : images, PDF, Word, Excel, CSV, fichiers CAO (AutoCAD, SolidWorks, Inventor, STEP, IGES, STL), archives — max 20 Mo",
       "errorSize": "La taille du fichier doit être inférieure à 20 Mo",
-      "errorType": "Type de fichier non pris en charge. Veuillez téléverser des images, un PDF, des documents, des fichiers CAO ou des archives compressées."
+      "errorType": "Type de fichier non pris en charge. Veuillez téléverser des images, un PDF, des documents, des fichiers CAO ou des archives compressées.",
+      "errorTooMany": "Maximum de 10 fichiers.",
+      "errorTotalSize": "La taille totale des fichiers dépasse 40 Mo.",
+      "addMore": "Ajouter d'autres fichiers",
+      "remove": "Retirer le fichier"
     }
   },
   "info": {
     "title": "Informations de Contact",
+    "subtitle": "Contactez-nous directement",
+    "phone": "+963 944 244 604",
+    "email": "info@msaddi.com",
     "items": {
       "email": {
         "label": "Email",
@@ -25,19 +71,35 @@
         "label": "Téléphone",
         "value": "+963 944 244 604"
       },
+      "whatsapp": {
+        "label": "WhatsApp",
+        "value": "+963 944 244 604"
+      },
       "address": {
         "label": "Adresse",
         "value": "Zone industrielle Al-Shaqeef, Alep, Syrie"
       }
     }
   },
+  "hours": {
+    "title": "Heures d'ouverture",
+    "days": {
+      "weekdays": "Samedi - Jeudi",
+      "weekend": "Vendredi"
+    },
+    "times": {
+      "weekdays": "8h00 - 18h00",
+      "weekend": "Fermé"
+    }
+  },
   "map": {
     "title": "Notre Localisation",
-    "address": "Zone industrielle d'Al-Shaqeef, Alep, Syrie",
+    "subtitle": "Visitez notre atelier",
+    "address": "Zone industrielle Al-Shaqeef, Alep, Syrie",
     "companyName": "MSADDI.EST Fabrication Métallique",
     "getDirections": "Obtenir l'itinéraire",
     "location": "Emplacement",
-    "alShaqeef": "Zone d'Al-Shaqeef",
+    "alShaqeef": "Zone Al-Shaqeef",
     "zoneType": "Type de zone",
     "industrialArea": "Zone industrielle",
     "transportation": "Transport",
@@ -45,5 +107,11 @@
   },
   "accessibility": {
     "mapTitle": "Carte de localisation MSADDI.EST"
+  },
+  "cta": {
+    "title": "Prêt à démarrer votre projet de fabrication métallique ?",
+    "subtitle": "Obtenez des services professionnels de découpe laser et de tôlerie en Syrie",
+    "whatsapp": "Discuter sur WhatsApp",
+    "call": "Appeler maintenant"
   }
 }

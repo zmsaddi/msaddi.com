@@ -6,12 +6,47 @@
     "blog": "Artículos",
     "contact": "Contacto",
     "requestQuote": "Solicitar presupuesto",
+    "estimate": "Calcula tu precio",
+    "darkMode": "Modo oscuro",
+    "lightMode": "Modo claro",
     "language": "Idioma"
   },
   "footer": {
-    "companyDescription": "MSADDI.EST - Líder en fabricación de chapa metálica con más de 60 años.",
-    "location": "Zona Industrial Al-Shaqeef, Alepo, Siria",
-    "companyName": "MSADDI.EST"
+    "companyName": "MSADDI.EST",
+    "companyDescription": "MSADDI.EST - Empresa líder en fabricación de chapa metálica con más de 60 años de excelencia en fabricación de precisión.",
+    "quickLinks": "Enlaces rápidos",
+    "contactInfo": "Información de contacto",
+    "businessHours": "Horario comercial",
+    "workDays": "Sábado - Jueves",
+    "friday": "Viernes",
+    "closed": "Cerrado",
+    "followUs": "Síguenos",
+    "allRightsReserved": "Todos los derechos reservados",
+    "copyright": "MSADDI.EST — Todos los derechos reservados",
+    "developer": "Diseño y desarrollo por Imprexus.es",
+    "privacyPolicy": "Política de privacidad",
+    "termsOfService": "Términos del servicio",
+    "email": "Correo electrónico",
+    "phone": "Teléfono",
+    "address": "Dirección",
+    "location": "Zona Industrial Al-Shaqeef, Alepo, Siria"
+  },
+  "buttons": {
+    "learnMore": "Saber más",
+    "viewAll": "Ver todo",
+    "getStarted": "Comenzar",
+    "submit": "Enviar",
+    "send": "Enviar mensaje",
+    "close": "Cerrar",
+    "back": "Atrás",
+    "next": "Siguiente"
+  },
+  "status": {
+    "loading": "Cargando...",
+    "success": "¡Éxito!",
+    "error": "Error",
+    "sending": "Enviando...",
+    "sent": "¡Mensaje enviado correctamente!"
   },
   "whatsapp": {
     "button": "WhatsApp",
@@ -44,9 +79,16 @@
     "selectLanguage": "Seleccionar idioma",
     "toggleMenu": "Alternar menú",
     "mapTitle": "Mapa de ubicación de MSADDI.EST",
-    "companyLogo": "MSADDI.EST"
+    "companyLogo": "MSADDI.EST",
+    "closeTooltip": "Cerrar información",
+    "skipToContent": "Saltar al contenido"
   },
   "placeholders": {
     "workshopImage": "Imagen del taller"
+  },
+  "errors": {
+    "title": "¡Vaya! Algo salió mal",
+    "description": "Se produjo un error inesperado. Inténtalo de nuevo.",
+    "persist": "Si el problema persiste, por favor"
   }
 }

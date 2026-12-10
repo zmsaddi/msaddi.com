@@ -1,48 +1,99 @@
 {
   "hero": {
-    "title": "Precisie Lasersnijdiensten",
-    "subtitle": "Excellentie in Plaatbewerking",
-    "description": "Leider in metaalbewerking in Syrië met geavanceerd lasersnijden tot 40mm, CNC buigen 135T/3200mm en op maat gemaakte plaatoplossingen voor industriële toepassingen",
-    "cta1": "Gratis Offerte Aanvragen",
-    "cta2": "Bekijk Diensten",
+    "title": "Precisie-lasersnijdiensten",
+    "subtitle": "Excellentie in plaatbewerking",
+    "description": "Toonaangevend in metaalbewerking in Syrië met geavanceerd lasersnijden tot 40mm, CNC-kanten 135T/3200mm en op maat gemaakte plaatwerkoplossingen voor industriële toepassingen",
+    "imageAlt": "MSADDI metaalbewerkingswerkplaats - professionele lasersnijdiensten Aleppo Syrië",
+    "cta1": "Gratis offerte aanvragen",
+    "cta2": "Bekijk diensten",
     "stats": {
-      "years": "60+ jaar",
-      "yearsLabel": "Ervaring in metaalbewerking",
-      "projects": "40mm",
-      "projectsLabel": "Max. snijdikte",
+      "years": "60+",
+      "yearsLabel": "Jaar ervaring",
+      "cuttingArea": "6000×2500",
+      "cuttingAreaLabel": "Snijoppervlak",
+      "bendingForce": "135T",
+      "bendingForceLabel": "Kantkracht",
       "satisfaction": "Prioriteit",
-      "satisfactionLabel": "Klanttevredenheid"
+      "satisfactionLabel": "Klanttevredenheid",
+      "projects": "40mm",
+      "projectsLabel": "Max. snijdikte"
     }
   },
   "about": {
     "title": "MSADDI.EST - Metaalbewerking Syrië",
-    "subtitle": "Toonaangevende plaatbewerking en lasersnijdiensten",
-    "description": "MSADDI.EST gespecialiseerd in industriële metaalbewerking, biedt lasersnijdiensten voor roestvrij staal, aluminium, koper en messing. Onze lasersnijcapaciteiten van 6000×2500mm en CNC buigmachines 135T produceren nauwkeurige metalen onderdelen voor de bouw-, automobiel- en productie-industrieën in Aleppo en Syrië.",
+    "subtitle": "Vooraanstaande plaatbewerking en lasersnijdiensten",
+    "description": "MSADDI.EST is gespecialiseerd in industriële metaalbewerking en biedt lasersnijdiensten voor roestvast staal, aluminium, koper en messing. Onze lasersnijcapaciteit van 6000x2500mm en 135T CNC-kantbanken leveren precieze metalen onderdelen voor de bouw-, automobiel- en productie-industrie in Aleppo en heel Syrië.",
     "features": {
       "quality": "Premium kwaliteit metaalbewerking",
-      "technology": "40mm lasersnij technologie",
-      "team": "Metaalbewerking experts",
-      "delivery": "Snelle en tijdige levering"
+      "technology": "40mm lasersnijtechnologie",
+      "team": "Ervaren plaatbewerkers",
+      "delivery": "Snelle doorlooptijd en levering"
     },
     "cta": "Ontdek onze mogelijkheden"
   },
   "services": {
-    "title": "Metaalbewerking Diensten",
-    "subtitle": "Lasersnijden, CNC buigen en op maat gemaakte plaatoplossingen",
+    "title": "Metaalbewerkingsdiensten",
+    "subtitle": "Lasersnijden, CNC-kanten en op maat gemaakte plaatwerkoplossingen",
     "learnMore": "Meer informatie"
   },
   "capabilities": {
-    "title": "Geavanceerde Metaalverwerkingsmogelijkheden",
-    "subtitle": "Lasersnijden 6000×2500mm en CNC pers 135T",
-    "description": "Volledige metaalbewerkingsfaciliteit die roestvrij staal tot 40mm, aluminium platen en op maat gemaakte metalen onderdelen met hoge precisie verwerkt voor industriële toepassingen"
+    "title": "Geavanceerde metaalverwerkingsmogelijkheden",
+    "subtitle": "Lasersnijden 6000x2500mm en 135T CNC-kantbank",
+    "description": "Volledig uitgeruste metaalbewerkingsfaciliteit die roestvast staal tot 40mm, aluminiumplaat en metalen onderdelen op maat verwerkt met nauwkeurige toleranties voor industriële toepassingen"
   },
   "clients": {
     "title": "Betrouwbare metaalbewerkingspartner in Syrië",
-    "subtitle": "Bedient bouw-, automobiel- en productie-industrieën met hoogwaardige plaatoplossingen"
+    "subtitle": "Bedient de bouw-, automobiel- en productie-industrie met hoogwaardige plaatwerkoplossingen"
   },
   "cta": {
     "title": "Start uw metaalbewerkingsproject",
-    "subtitle": "Ontvang op maat gemaakte offertes voor lasersnijden en plaatbewerking",
-    "button": "Vraag gratis offerte aan"
+    "subtitle": "Vraag offertes aan voor lasersnijden en plaatbewerking op maat",
+    "button": "Gratis offerte aanvragen"
+  },
+  "how": {
+    "eyebrow": "Hoe het werkt",
+    "title": "Van bestand naar prijs in drie stappen",
+    "subtitle": "Upload uw ontwerp — ons systeem doet de rest.",
+    "step1": {
+      "title": "Upload uw bestand",
+      "desc": "Stuur uw onderdeeltekening als DXF, DWG, STEP of STL."
+    },
+    "step2": {
+      "title": "Het systeem nest en berekent",
+      "desc": "Ons nestingsysteem legt de onderdelen op de plaat en berekent de benutting, het aantal platen en de kosten."
+    },
+    "step3": {
+      "title": "Ontvang uw raming",
+      "desc": "U ontvangt een geschatte prijs — en als die u bevalt, bereikt uw bestelling ons rechtstreeks."
+    }
+  },
+  "estimate": {
+    "eyebrow": "Snelle raming",
+    "title": "Raam uw onderdeel",
+    "subtitle": "Upload uw ontwerpbestand en wij sturen u onze raming.",
+    "name": "Naam",
+    "namePlaceholder": "Uw volledige naam",
+    "email": "E-mail",
+    "emailPlaceholder": "u@voorbeeld.com",
+    "phone": "Telefoon",
+    "phonePlaceholder": "Een nummer waarop we u kunnen bereiken",
+    "note": "Opmerking (optioneel)",
+    "notePlaceholder": "Materiaal, dikte, aantal…",
+    "uploadTitle": "Ontwerpbestanden uploaden",
+    "uploadHint": "Klik om er een of meer te kiezen · tot 20 MB per stuk",
+    "addMore": "Meer bestanden toevoegen",
+    "tooManyFiles": "Maximaal 10 bestanden.",
+    "totalTooLarge": "Totale bestandsgrootte overschrijdt 40 MB.",
+    "supported": "Ondersteund: DXF · DWG · STEP · STL · PDF",
+    "disclaimer": "Directe prijsberekening komt binnenkort — voor nu sturen we u snel onze raming, zonder geautomatiseerd getal.",
+    "submit": "Verzoek naar ons verzenden",
+    "sending": "Verzenden…",
+    "successTitle": "We hebben uw verzoek ontvangen",
+    "successDesc": "Onze raming bereikt uw inbox binnenkort.",
+    "errorTitle": "Kon niet verzenden",
+    "errorDesc": "Probeer het opnieuw of neem rechtstreeks contact met ons op.",
+    "fileRequired": "Voeg uw ontwerpbestand toe.",
+    "fileTooLarge": "Bestand overschrijdt 20 MB.",
+    "fileType": "Niet-ondersteund formaat. Gebruik DXF, DWG, STEP, STL of PDF."
   }
 }

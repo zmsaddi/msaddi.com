@@ -1,1 +1,37 @@
-{}
+{
+  "page": {
+    "title": "Privacybeleid - MSADDI.EST",
+    "description": "Privacybeleid voor de metaalbewerkingsdiensten van MSADDI.EST in Syrië",
+    "lastUpdated": "Laatst bijgewerkt"
+  },
+  "sections": {
+    "introduction": {
+      "title": "Inleiding",
+      "content": "Bij MSADDI.EST zetten wij ons in voor de bescherming van uw privacy en de beveiliging van uw persoonsgegevens. Dit privacybeleid legt uit hoe wij uw gegevens verzamelen, gebruiken en beschermen wanneer u onze website of diensten gebruikt."
+    },
+    "dataCollection": {
+      "title": "Gegevens die wij verzamelen",
+      "content": "Wij verzamelen de volgende gegevens wanneer u contact met ons opneemt of een offerte aanvraagt:",
+      "items": {
+        "name": "Naam en bedrijfsnaam",
+        "email": "E-mailadres",
+        "phone": "Telefoonnummer",
+        "message": "Projectdetails en eisen"
+      }
+    },
+    "dataUse": {
+      "title": "Hoe wij uw gegevens gebruiken",
+      "content": "Wij gebruiken uw gegevens uitsluitend om uw vragen te beantwoorden, offertes voor metaalbewerkingsdiensten te verstrekken en te communiceren over uw projecten. Wij verkopen of delen uw persoonsgegevens nooit met derden voor marketingdoeleinden."
+    },
+    "dataProtection": {
+      "title": "Gegevensbescherming",
+      "content": "Wij nemen beveiligingsmaatregelen volgens de industrienormen om uw persoonsgegevens te beschermen tegen ongeoorloofde toegang, openbaarmaking of misbruik. Uw gegevens worden veilig opgeslagen en alleen geraadpleegd door bevoegd personeel."
+    },
+    "contact": {
+      "title": "Neem contact met ons op",
+      "content": "Als u vragen heeft over ons privacybeleid of over hoe wij met uw gegevens omgaan, neem dan contact met ons op:",
+      "email": "E-mail",
+      "phone": "Telefoon"
+    }
+  }
+}
