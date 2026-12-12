@@ -139,13 +139,14 @@ const nextConfig = {
           },
         ],
       },
-      // Cache pages with revalidation
+      // Cache pages at the CDN edge while forcing browsers to revalidate so
+      // deploys take effect immediately without 1-hour stale HTML in browser cache
       {
         source: '/:locale(en|ar|tr|fr|de|es|it|pt|nl)/:path*',
         headers: [
           {
             key: 'Cache-Control',
-            value: 'public, max-age=3600, must-revalidate',
+            value: 'public, max-age=0, s-maxage=3600, stale-while-revalidate=86400',
           },
         ],
       },

@@ -19,7 +19,7 @@ export function generatePageMetadata({
   locale,
   page,
 }: GenerateMetadataProps): Metadata {
-  const baseUrl = "https://www.msaddi.com";
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://www.msaddi.com";
   const url = `${baseUrl}${path}`;
 
   // Get SEO config values

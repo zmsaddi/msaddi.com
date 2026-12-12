@@ -27,7 +27,7 @@ export function StatBar({ items, className }: StatBarProps) {
       {items.map((item, i) => (
         <div key={i} className="relative bg-steel-dark px-6 py-8 text-start">
           <span
-            className="num absolute end-6 top-6 text-xs font-medium text-white/25"
+            className="num absolute end-6 top-6 text-xs font-medium text-steel-light"
             aria-hidden="true"
           >
             {String(i + 1).padStart(2, "0")}

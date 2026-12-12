@@ -33,7 +33,7 @@ export function CapabilitiesSection() {
               transition={{ duration: 0.5, delay: index * 0.1 }}
             >
               <Card className="h-full p-7">
-                <span className="num text-4xl font-semibold text-steel-light">{step.n}</span>
+                <span className="num text-4xl font-semibold text-steel">{step.n}</span>
                 <h3 className="mt-4 text-xl font-bold text-ink">{step.title}</h3>
                 <p className="mt-2 leading-relaxed text-ink-2">{step.desc}</p>
               </Card>

@@ -139,6 +139,3 @@ Allow: /
 # Sitemap: a single index that points to the 9 per-language sitemaps.
 # (Declaring only the index avoids listing the same URLs in several sitemaps.)
 Sitemap: https://www.msaddi.com/sitemap.xml
-
-# Host specification (primary domain)
-Host: https://www.msaddi.com
