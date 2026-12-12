@@ -356,7 +356,7 @@ function ContactFormContent() {
             role="alert"
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
-            className="bg-green-100 dark:bg-green-900/20 border border-green-500 text-green-700 dark:text-green-400 px-4 py-3 rounded"
+            className="rounded-lg border border-ok/40 bg-ok/10 px-4 py-3 text-ink"
           >
             <p className="font-semibold">{t("success.title")}</p>
             <p className="text-sm">{t("success.description")}</p>
@@ -368,7 +368,7 @@ function ContactFormContent() {
             role="alert"
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
-            className="bg-red-100 dark:bg-red-900/20 border border-red-500 text-red-700 dark:text-red-400 px-4 py-3 rounded"
+            className="rounded-lg border border-red-300 bg-red-50 px-4 py-3 text-red-700"
           >
             <p className="font-semibold">{t("error.title")}</p>
             <p className="text-sm">{t("error.description")}</p>

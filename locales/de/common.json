@@ -39,7 +39,9 @@
     "send": "Nachricht senden",
     "close": "Schließen",
     "back": "Zurück",
-    "next": "Weiter"
+    "next": "Weiter",
+    "tryAgain": "Erneut versuchen",
+    "goHome": "Zur Startseite"
   },
   "status": {
     "loading": "Wird geladen...",
@@ -90,5 +92,12 @@
     "title": "Ups! Etwas ist schiefgelaufen",
     "description": "Es ist ein unerwarteter Fehler aufgetreten. Bitte versuchen Sie es erneut.",
     "persist": "Wenn das Problem weiterhin besteht, bitte"
+  },
+  "notFound": {
+    "eyebrow": "Fehler 404",
+    "title": "Seite nicht gefunden",
+    "description": "Die angeforderte Seite existiert nicht oder wurde verschoben.",
+    "backHome": "Zur Startseite",
+    "viewServices": "Leistungen ansehen"
   }
 }

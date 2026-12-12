@@ -45,8 +45,8 @@ export function ServiceDetailProcess({ serviceKey }: ServiceDetailProcessProps) 
     visible: {
       opacity: 1,
       transition: {
-        staggerChildren: 0.15,
-        delayChildren: 0.2,
+        staggerChildren: 0.06,
+        delayChildren: 0.02,
       },
     },
   };
@@ -76,7 +76,7 @@ export function ServiceDetailProcess({ serviceKey }: ServiceDetailProcessProps) 
           variants={containerVariants}
           initial="hidden"
           whileInView="visible"
-          viewport={{ once: true }}
+          viewport={{ once: true, amount: 0.05, margin: "120px" }}
           className="mx-auto max-w-4xl space-y-4"
         >
           {availableSteps.map((stepKey, index) => (

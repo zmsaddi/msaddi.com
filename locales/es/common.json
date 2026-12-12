@@ -39,7 +39,9 @@
     "send": "Enviar mensaje",
     "close": "Cerrar",
     "back": "Atrás",
-    "next": "Siguiente"
+    "next": "Siguiente",
+    "tryAgain": "Intentar de nuevo",
+    "goHome": "Volver al inicio"
   },
   "status": {
     "loading": "Cargando...",
@@ -90,5 +92,12 @@
     "title": "¡Vaya! Algo salió mal",
     "description": "Se produjo un error inesperado. Inténtalo de nuevo.",
     "persist": "Si el problema persiste, por favor"
+  },
+  "notFound": {
+    "eyebrow": "Error 404",
+    "title": "Página no encontrada",
+    "description": "La página solicitada no existe o ha sido movida.",
+    "backHome": "Volver al inicio",
+    "viewServices": "Ver servicios"
   }
 }

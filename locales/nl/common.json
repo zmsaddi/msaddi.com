@@ -39,7 +39,9 @@
     "send": "Bericht verzenden",
     "close": "Sluiten",
     "back": "Terug",
-    "next": "Volgende"
+    "next": "Volgende",
+    "tryAgain": "Opnieuw proberen",
+    "goHome": "Terug naar home"
   },
   "status": {
     "loading": "Laden...",
@@ -90,5 +92,12 @@
     "title": "Oeps! Er is iets misgegaan",
     "description": "We zijn een onverwachte fout tegengekomen. Probeer het opnieuw.",
     "persist": "Als het probleem aanhoudt, neem dan"
+  },
+  "notFound": {
+    "eyebrow": "Fout 404",
+    "title": "Pagina niet gevonden",
+    "description": "De opgevraagde pagina bestaat niet of is verplaatst.",
+    "backHome": "Terug naar home",
+    "viewServices": "Diensten bekijken"
   }
 }

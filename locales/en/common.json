@@ -39,7 +39,9 @@
     "send": "Send Message",
     "close": "Close",
     "back": "Back",
-    "next": "Next"
+    "next": "Next",
+    "tryAgain": "Try Again",
+    "goHome": "Back to Home"
   },
   "status": {
     "loading": "Loading...",
@@ -90,5 +92,12 @@
     "title": "Oops! Something went wrong",
     "description": "We encountered an unexpected error. Please try again.",
     "persist": "If the problem persists, please"
+  },
+  "notFound": {
+    "eyebrow": "Error 404",
+    "title": "Page not found",
+    "description": "The page you requested does not exist or may have been moved.",
+    "backHome": "Back to Home",
+    "viewServices": "View Services"
   }
 }

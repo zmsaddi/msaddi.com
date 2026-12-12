@@ -20,9 +20,9 @@ export function Timeline() {
     <section className="bg-canvas-2 py-16 md:py-24 lg:py-28">
       <div className="mx-auto w-full max-w-[1400px] px-4 sm:px-6 md:px-8 lg:px-12">
         <motion.h2
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 0, y: 12 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
+          viewport={{ once: true, amount: 0.05, margin: "120px" }}
           className="mb-12 text-center text-3xl font-extrabold tracking-tight text-ink sm:text-4xl"
         >
           {t("title")}
@@ -41,10 +41,10 @@ export function Timeline() {
             {milestones.map((milestone, index) => (
               <motion.div
                 key={milestone.year}
-                initial={{ opacity: 0, x: index % 2 === 0 ? -50 : 50 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.5, delay: index * 0.1 }}
+                initial={{ opacity: 0, y: 16 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, amount: 0.05, margin: "120px" }}
+                transition={{ duration: 0.4, delay: index * 0.06 }}
                 className={`relative mb-12 flex items-center ${
                   index % 2 === 0 ? "md:flex-row" : "md:flex-row-reverse"
                 }`}

@@ -49,16 +49,16 @@ html[lang="ar"] h4 {
     -webkit-overflow-scrolling: touch;
     /* Ensure Latin numerals in all contexts */
     font-variant-numeric: lining-nums;
-    /* ⚡ MOBILE: prevent any element from causing horizontal scroll (page sliding left/right) */
-    overflow-x: hidden;
+    /* ⚡ MOBILE: prevent horizontal scroll without creating a scroll container
+       that breaks window IntersectionObserver (whileInView) */
+    overflow-x: clip;
   }
 
   body {
     @apply bg-canvas text-ink;
     font-variant-numeric: lining-nums;
     font-feature-settings: "lnum" 1;
-    /* ⚡ MOBILE: contain width so nothing overflows the viewport horizontally */
-    overflow-x: hidden;
+    overflow-x: clip;
     max-width: 100%;
     position: relative;
   }
@@ -67,12 +67,12 @@ html[lang="ar"] h4 {
   #__next,
   main {
     max-width: 100%;
-    overflow-x: hidden;
+    overflow-x: clip;
   }
 
   /* Redesign 2026-12 · Arabic pages lead with Almarai, then Inter, then sans. */
   html[lang="ar"] body {
-    font-family: var(--font-almarai), "Inter", sans-serif;
+    font-family: var(--font-almarai), var(--font-inter), sans-serif;
   }
 
   /* RTL Support - but numbers stay LTR */
@@ -266,18 +266,16 @@ html[lang="ar"] h4 {
   }
 }
 
-/* Override any Arabic numerals that might appear */
-@font-face {
-  font-family: 'Inter';
-  unicode-range: U+0660-0669, U+06F0-06F9; /* Arabic-Indic digits */
-  src: local('Inter'); /* Force fallback to Inter which uses Latin numerals */
-}
-
 /* ♿ Respect the user's OS "reduce motion" setting (WCAG 2.3.3):
-   near-instant transitions/animations and no smooth scroll. */
+   near-instant transitions/animations, no smooth scroll, and guaranteed visibility. */
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+  [style*="opacity:0"],
+  [style*="opacity: 0"] {
+    opacity: 1 !important;
+    transform: none !important;
   }
   *,
   *::before,

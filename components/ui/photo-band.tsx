@@ -32,7 +32,7 @@ export function PhotoBand({
   eyebrow,
   caption,
   priority = false,
-  aspectClassName = "aspect-[16/9] md:aspect-[21/9]",
+  aspectClassName = "aspect-[16/10] md:aspect-[16/9]",
   className,
 }: PhotoBandProps) {
   return (
@@ -63,7 +63,7 @@ export function PhotoBand({
           fill
           priority={priority}
           sizes="(max-width: 1400px) 100vw, 1400px"
-          className="object-cover"
+          className="object-cover object-[center_85%]"
         />
       )}
       {eyebrow || caption ? (

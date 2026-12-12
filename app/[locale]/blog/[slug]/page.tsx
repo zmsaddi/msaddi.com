@@ -194,7 +194,7 @@ export default async function BlogArticlePage({
             copyLabel={tIndex("copyLabel")}
             pdfLabel={post.download && post.download.lang === locale ? tIndex("copyPdfLabel") : undefined}
           />
-          <div className="article-body prose prose-slate lg:prose-lg max-w-none dark:prose-invert prose-headings:text-ink prose-a:text-steel prose-a:font-bold prose-th:text-start">
+          <div className="article-body prose prose-slate lg:prose-lg max-w-none prose-headings:text-ink prose-p:text-ink-2 prose-li:text-ink-2 prose-strong:text-ink prose-a:text-steel prose-a:font-bold prose-th:text-start">
             <ReactMarkdown
               remarkPlugins={[remarkGfm]}
               remarkRehypeOptions={{

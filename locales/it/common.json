@@ -39,7 +39,9 @@
     "send": "Invia messaggio",
     "close": "Chiudi",
     "back": "Indietro",
-    "next": "Avanti"
+    "next": "Avanti",
+    "tryAgain": "Riprova",
+    "goHome": "Torna alla home"
   },
   "status": {
     "loading": "Caricamento...",
@@ -90,5 +92,12 @@
     "title": "Ops! Qualcosa è andato storto",
     "description": "Si è verificato un errore imprevisto. Riprova.",
     "persist": "Se il problema persiste, ti preghiamo di"
+  },
+  "notFound": {
+    "eyebrow": "Errore 404",
+    "title": "Pagina non trovata",
+    "description": "La pagina richiesta non esiste o è stata spostata.",
+    "backHome": "Torna alla home",
+    "viewServices": "Vedi i servizi"
   }
 }

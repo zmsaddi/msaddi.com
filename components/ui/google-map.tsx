@@ -1,6 +1,9 @@
 "use client";
 
-import { useTranslations } from "next-intl";
+import { useTranslations, useLocale } from "next-intl";
+import { MapPin, Building2, ArrowLeftRight, ExternalLink } from "lucide-react";
+import { Card } from "@/components/ui/card";
+import { buttonClassName } from "@/components/ui/button";
 
 interface GoogleMapProps {
   className?: string;
@@ -8,31 +11,22 @@ interface GoogleMapProps {
 
 export function GoogleMap({ className }: GoogleMapProps) {
   const t = useTranslations("contact");
+  const locale = useLocale();
 
-  // MSADDI.EST Location in Al-Shaqeef Industrial Zone
-  // Coordinates from the provided Google Maps link
-  const _latitude = "36.253684";
-  const _longitude = "37.1688932";
   const mapUrl = "https://maps.app.goo.gl/fJug9ePVizwekFcJA";
-
-  // Embed map URL - Direct embed for MSADDI.EST location
-  const embedUrl = "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d804.3539281240228!2d37.169536930357005!3d36.253685079751314!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x152ff96f2f51de0f%3A0x261c0cb1b2431c52!2z2YXYpNiz2LPYqSDZhdiz2K_Zig!5e0!3m2!1sar!2ses!4v1762063927618!5m2!1sar!2ses";
+  const embedUrl = `https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d804.3539281240228!2d37.169536930357005!3d36.253685079751314!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x152ff96f2f51de0f%3A0x261c0cb1b2431c52!2z2YXYpNiz2LPYqSDZhdiz2K_Zig!5e0!3m2!1s${encodeURIComponent(locale)}!2ssy!4v1762063927618!5m2!1s${encodeURIComponent(locale)}!2ssy`;
 
   return (
     <div className={className}>
-      <div className="bg-white rounded-xl shadow-lg overflow-hidden">
+      <Card className="overflow-hidden">
         {/* Map Header */}
-        <div className="px-6 py-4 bg-gray-50 border-b border-gray-200">
-          <h3 className="text-lg font-semibold text-gray-900">
-            {t("map.title")}
-          </h3>
-          <p className="text-sm text-gray-600 mt-1">
-            {t("map.address")}
-          </p>
+        <div className="border-b border-line bg-canvas-2 px-6 py-4">
+          <h3 className="text-lg font-bold text-ink">{t("map.title")}</h3>
+          <p className="mt-1 text-sm text-ink-2">{t("map.address")}</p>
         </div>
 
-        {/* Google Maps Iframe */}
-        <div className="relative w-full h-[450px]">
+        {/* Google Maps Iframe — muted architectural steel tone */}
+        <div className="relative h-[420px] w-full bg-canvas-2">
           <iframe
             src={embedUrl}
             width="100%"
@@ -41,100 +35,69 @@ export function GoogleMap({ className }: GoogleMapProps) {
             allowFullScreen
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"
-            className="w-full h-full"
+            className="h-full w-full grayscale-[70%] contrast-[1.03]"
             title={t("accessibility.mapTitle")}
           />
         </div>
 
         {/* Map Footer with Directions Button */}
-        <div className="px-6 py-4 bg-gray-50 border-t border-gray-200">
-          <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
-            <div className="text-center sm:text-left">
-              <p className="text-sm font-medium text-gray-900">
-                {t("map.companyName")}
-              </p>
-              <p className="text-xs text-gray-600 mt-0.5">
-                {t("map.address")}
-              </p>
+        <div className="border-t border-line bg-canvas-2 px-6 py-4">
+          <div className="flex flex-col items-center justify-between gap-4 sm:flex-row">
+            <div className="text-center sm:text-start">
+              <p className="text-sm font-bold text-ink">{t("map.companyName")}</p>
+              <p className="mt-0.5 text-xs text-ink-2">{t("map.address")}</p>
             </div>
             <a
               href={mapUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-5 py-2.5 bg-blue-600 hover:bg-blue-700 text-white text-sm font-medium rounded-lg transition-colors duration-200 shadow-md hover:shadow-lg"
+              className={buttonClassName("steel", "md")}
             >
-              <svg
-                className="w-4 h-4"
-                fill="none"
-                stroke="currentColor"
-                viewBox="0 0 24 24"
-              >
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeWidth={2}
-                  d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"
-                />
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeWidth={2}
-                  d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"
-                />
-              </svg>
+              <MapPin className="h-4 w-4" />
               {t("map.getDirections")}
+              <ExternalLink className="h-3.5 w-3.5 opacity-80" />
             </a>
           </div>
         </div>
-      </div>
+      </Card>
 
-      {/* Additional Location Info Cards */}
-      <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-6">
-        {/* Location Type */}
-        <div className="bg-white rounded-lg p-4 shadow-md border border-gray-100">
+      {/* Location Info Cards */}
+      <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-3">
+        <Card className="p-4">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center">
-              <svg className="w-5 h-5 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
-              </svg>
+            <div className="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-lg bg-steel-soft text-steel">
+              <MapPin className="h-5 w-5" />
             </div>
             <div>
-              <p className="text-xs text-gray-500">{t("map.location")}</p>
-              <p className="text-sm font-semibold text-gray-900">{t("map.alShaqeef")}</p>
+              <p className="text-xs text-ink-3">{t("map.location")}</p>
+              <p className="text-sm font-bold text-ink">{t("map.alShaqeef")}</p>
             </div>
           </div>
-        </div>
+        </Card>
 
-        {/* Industrial Zone */}
-        <div className="bg-white rounded-lg p-4 shadow-md border border-gray-100">
+        <Card className="p-4">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center">
-              <svg className="w-5 h-5 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
-              </svg>
+            <div className="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-lg bg-steel-soft text-steel">
+              <Building2 className="h-5 w-5" />
             </div>
             <div>
-              <p className="text-xs text-gray-500">{t("map.zoneType")}</p>
-              <p className="text-sm font-semibold text-gray-900">{t("map.industrialArea")}</p>
+              <p className="text-xs text-ink-3">{t("map.zoneType")}</p>
+              <p className="text-sm font-bold text-ink">{t("map.industrialArea")}</p>
             </div>
           </div>
-        </div>
+        </Card>
 
-        {/* Easy Access */}
-        <div className="bg-white rounded-lg p-4 shadow-md border border-gray-100">
+        <Card className="p-4">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 bg-purple-100 rounded-full flex items-center justify-center">
-              <svg className="w-5 h-5 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4" />
-              </svg>
+            <div className="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-lg bg-steel-soft text-steel">
+              <ArrowLeftRight className="h-5 w-5" />
             </div>
             <div>
-              <p className="text-xs text-gray-500">{t("map.transportation")}</p>
-              <p className="text-sm font-semibold text-gray-900">{t("map.easyAccess")}</p>
+              <p className="text-xs text-ink-3">{t("map.transportation")}</p>
+              <p className="text-sm font-bold text-ink">{t("map.easyAccess")}</p>
             </div>
           </div>
-        </div>
+        </Card>
       </div>
     </div>
   );

@@ -1,7 +1,6 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { motion } from "@/components/ui/motion";
 import { PhotoBand } from "@/components/ui/photo-band";
 
 export function AboutHero() {
@@ -10,20 +9,19 @@ export function AboutHero() {
   return (
     <section className="bg-canvas pb-12 pt-32 lg:pb-16">
       <div className="mx-auto w-full max-w-[1400px] px-4 sm:px-6 md:px-8 lg:px-12">
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6 }}
-          className="mx-auto max-w-4xl text-center"
-        >
+        <div className="mx-auto max-w-4xl text-center">
           <h1 className="text-4xl font-extrabold leading-[1.1] tracking-tight text-ink sm:text-5xl md:text-6xl">
             {t("title")}
           </h1>
           <p className="mt-5 text-lg font-bold text-steel sm:text-xl">{t("subtitle")}</p>
-        </motion.div>
+        </div>
 
         <div className="mt-12">
-          <PhotoBand src="/images/hero-metal-workshop.jpg" alt={t("imageAlt")} priority />
+          <PhotoBand
+            src="/images/blog/covers/cad-to-real-sheet-metal.webp"
+            alt={t("imageAlt")}
+            priority
+          />
         </div>
       </div>
     </section>

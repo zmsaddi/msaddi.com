@@ -39,7 +39,9 @@
     "send": "Envoyer le message",
     "close": "Fermer",
     "back": "Retour",
-    "next": "Suivant"
+    "next": "Suivant",
+    "tryAgain": "Réessayer",
+    "goHome": "Retour à l'accueil"
   },
   "status": {
     "loading": "Chargement...",
@@ -90,5 +92,12 @@
     "title": "Oups ! Une erreur s'est produite",
     "description": "Une erreur inattendue est survenue. Veuillez réessayer.",
     "persist": "Si le problème persiste, veuillez"
+  },
+  "notFound": {
+    "eyebrow": "Erreur 404",
+    "title": "Page introuvable",
+    "description": "La page demandée n'existe pas ou a été déplacée.",
+    "backHome": "Retour à l'accueil",
+    "viewServices": "Voir les services"
   }
 }

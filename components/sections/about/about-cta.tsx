@@ -13,7 +13,7 @@ export function AboutCTA() {
   const isRTL = locale === "ar";
 
   return (
-    <section className="grid-hairline bg-steel-dark py-16 md:py-24 lg:py-28">
+    <section className="grid-hairline border-t border-white/10 bg-steel-dark py-16 md:py-24 lg:py-28">
       <div className="mx-auto w-full max-w-[1400px] px-4 sm:px-6 md:px-8 lg:px-12">
         <motion.div
           initial={{ opacity: 0, y: 20 }}

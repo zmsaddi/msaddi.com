@@ -2,7 +2,6 @@
 
 import { useTranslations, useLocale } from "next-intl";
 import Link from "next/link";
-import { motion } from "@/components/ui/motion";
 import { MessageCircle } from "lucide-react";
 import { CONTACT_PHONE } from "@/components/sections/services/services-data";
 import { buttonClassName } from "@/components/ui/button";
@@ -29,12 +28,8 @@ export function HeroSection() {
       <section className="bg-canvas pb-12 pt-28 sm:pt-32 lg:pb-16 lg:pt-40">
         <div className="mx-auto w-full max-w-[1400px] px-4 sm:px-6 md:px-8 lg:px-12">
           <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
-            {/* Text side */}
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6 }}
-            >
+            {/* Text side — renders immediately above the fold (no opacity:0 delay) */}
+            <div>
               <p className="eyebrow">
                 <span className="num">{t("stats.years")}</span> · {t("stats.yearsLabel")}
               </p>
@@ -57,16 +52,12 @@ export function HeroSection() {
                   {tWhatsApp("button")}
                 </a>
               </div>
-            </motion.div>
+            </div>
 
             {/* Estimate card */}
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.1 }}
-            >
+            <div>
               <EstimateCard />
-            </motion.div>
+            </div>
           </div>
 
           {/* Real workshop photo band */}

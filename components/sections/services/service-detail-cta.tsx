@@ -50,7 +50,7 @@ export function ServiceDetailCTA({ serviceKey }: ServiceDetailCTAProps) {
             {/* Secondary contact options */}
             <div className="flex items-center gap-3">
               <a
-                href={`tel:${tContact("phone")}`}
+                href={`tel:${tContact("phone").replace(/\s/g, "")}`}
                 className="inline-flex min-h-[44px] items-center gap-2 rounded border border-white/25 px-5 py-3 text-[15px] font-bold text-white transition-colors hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/60"
                 aria-label={tContact("phone")}
               >

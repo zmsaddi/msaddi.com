@@ -134,7 +134,7 @@ export default async function TermsPage({ params }: TermsPageProps) {
             {t("page.title")}
           </h1>
 
-          <div className="prose prose-slate prose-lg max-w-none dark:prose-invert prose-headings:text-ink prose-a:text-steel prose-strong:text-ink">
+          <div className="prose prose-slate prose-lg max-w-none prose-headings:text-ink prose-p:text-ink-2 prose-li:text-ink-2 prose-a:text-steel prose-strong:text-ink">
             <p className="mb-8 text-lg text-ink-2">
               {t("page.lastUpdated")}: {formattedEffectiveDate}
             </p>

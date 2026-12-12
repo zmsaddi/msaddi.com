@@ -24,28 +24,28 @@ export function AboutSection() {
         <div className="grid items-center gap-12 lg:grid-cols-2">
           {/* Image side */}
           <motion.div
-            initial={{ opacity: 0, x: -40 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-            className="relative aspect-[4/3] overflow-hidden rounded-xl border border-line bg-steel"
+            initial={{ opacity: 0, y: 16 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.05, margin: "80px" }}
+            transition={{ duration: 0.45 }}
+            className="relative aspect-[16/10] overflow-hidden rounded-xl border border-line bg-steel"
           >
             <Image
-              src="/images/hero-metal-workshop.jpg"
+              src="/images/blog/covers/cad-to-real-sheet-metal.webp"
               alt={t("title")}
               fill
-              quality={70}
+              quality={75}
               sizes="(max-width: 1024px) 100vw, 50vw"
-              className="object-cover object-center"
+              className="object-cover object-[center_85%]"
             />
           </motion.div>
 
           {/* Content side */}
           <motion.div
-            initial={{ opacity: 0, x: 40 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
+            initial={{ opacity: 0, y: 16 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.05, margin: "80px" }}
+            transition={{ duration: 0.45, delay: 0.05 }}
           >
             <h2 className="text-3xl font-extrabold tracking-tight text-ink sm:text-4xl">{t("title")}</h2>
             <p className="mt-3 text-lg font-bold text-steel">{t("subtitle")}</p>

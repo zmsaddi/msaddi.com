@@ -46,8 +46,8 @@ export function ServiceDetailFeatures({ serviceKey }: ServiceDetailFeaturesProps
     visible: {
       opacity: 1,
       transition: {
-        staggerChildren: 0.1,
-        delayChildren: 0.2,
+        staggerChildren: 0.05,
+        delayChildren: 0.02,
       },
     },
   };
@@ -72,7 +72,7 @@ export function ServiceDetailFeatures({ serviceKey }: ServiceDetailFeaturesProps
           variants={containerVariants}
           initial="hidden"
           whileInView="visible"
-          viewport={{ once: true }}
+          viewport={{ once: true, amount: 0.05, margin: "120px" }}
           className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-4"
         >
           {featureKeys.map((featureKey) => {

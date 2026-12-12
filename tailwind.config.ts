@@ -30,8 +30,9 @@ const config: Config = {
         ok: "#4F7A3A",        // muted success (estimate confirmations)
       },
       fontFamily: {
-        // Redesign 2026-12 · Almarai (headings + body), IBM Plex Mono (numbers).
-        // --font-inter is kept as Almarai's Latin fallback only.
+        // Redesign 2026-12 · Almarai for Arabic, Inter (latin + latin-ext) for
+        // Latin/Turkish locales, IBM Plex Mono for numbers (.num).
+        sans: ["var(--font-inter)", "system-ui", "-apple-system", "sans-serif"],
         almarai: ["var(--font-almarai)", "var(--font-inter)", "sans-serif"],
         mono: ["var(--font-mono)", "ui-monospace", "SFMono-Regular", "monospace"],
       },

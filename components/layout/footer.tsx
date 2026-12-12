@@ -18,6 +18,7 @@ export function Footer() {
     { href: `/${locale}`, label: tNav("home") },
     { href: `/${locale}/services`, label: tNav("services") },
     { href: `/${locale}/about`, label: tNav("about") },
+    { href: `/${locale}/blog`, label: tNav("blog") },
     { href: `/${locale}/contact`, label: tNav("contact") },
   ];
 
@@ -47,7 +48,7 @@ export function Footer() {
                 <li key={link.href}>
                   <Link
                     href={link.href}
-                    className="block py-1 text-ink-2 transition-colors duration-200 hover:text-steel"
+                    className="inline-flex min-h-[36px] items-center py-1.5 text-ink-2 transition-colors duration-200 hover:text-steel"
                   >
                     {link.label}
                   </Link>

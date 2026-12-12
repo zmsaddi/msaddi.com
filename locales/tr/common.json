@@ -39,7 +39,9 @@
     "send": "Mesaj Gönder",
     "close": "Kapat",
     "back": "Geri",
-    "next": "İleri"
+    "next": "İleri",
+    "tryAgain": "Tekrar Dene",
+    "goHome": "Ana Sayfaya Dön"
   },
   "status": {
     "loading": "Yükleniyor...",
@@ -90,5 +92,12 @@
     "title": "Hata! Bir şeyler yanlış gitti",
     "description": "Beklenmeyen bir hatayla karşılaştık. Lütfen tekrar deneyin.",
     "persist": "Sorun devam ederse, lütfen"
+  },
+  "notFound": {
+    "eyebrow": "Hata 404",
+    "title": "Sayfa bulunamadı",
+    "description": "Aradığınız sayfa mevcut değil veya taşınmış olabilir.",
+    "backHome": "Ana Sayfaya Dön",
+    "viewServices": "Hizmetleri Görüntüle"
   }
 }

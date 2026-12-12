@@ -71,17 +71,17 @@ export function Header() {
           className={cn("flex items-center", isRTL ? "ml-4 lg:ml-6" : "mr-4 lg:mr-6")}
           href={`/${locale}`}
         >
-          <div className="relative flex items-center justify-center py-4 lg:py-5">
+          <div className="relative flex items-center justify-center py-1">
             <Image
               src="/logo.png"
               alt={tCommon("companyLogo")}
-              width={260}
-              height={94}
+              width={200}
+              height={72}
               className={cn(
                 "object-contain transition-all duration-300",
                 isScrolled
-                  ? "h-[36px] w-[100px] sm:h-[47px] sm:w-[130px] lg:h-[79px] lg:w-[220px]"
-                  : "h-[40px] w-[110px] sm:h-[51px] sm:w-[140px] lg:h-[94px] lg:w-[260px]",
+                  ? "h-[36px] w-[100px] sm:h-[44px] sm:w-[122px] lg:h-[56px] lg:w-[156px]"
+                  : "h-[40px] w-[110px] sm:h-[48px] sm:w-[134px] lg:h-[66px] lg:w-[184px]",
               )}
             />
           </div>

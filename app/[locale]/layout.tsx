@@ -14,25 +14,25 @@ import { isValidLocale, isRTL, locales, type Locale } from "@/config/locales";
 
 // ⚡ PERFORMANCE: Optimized Font Loading — only used weights are loaded.
 
-// Latin fallback for Almarai (kept as the --font-inter variable Almarai falls
-// back to); no font-inter class is used directly anymore.
+// Primary typeface for Latin & Turkish locales (includes latin-ext so Turkish
+// İ, ş, Ş, ğ, Ğ and European diacritics render uniformly without mid-word fallback).
 const inter = Inter({
-  weight: ["400", "600", "700"],
-  subsets: ["latin"],
+  weight: ["400", "500", "600", "700", "800"],
+  subsets: ["latin", "latin-ext"],
   display: "swap",
   variable: "--font-inter",
   preload: true,
   fallback: ["system-ui", "-apple-system", "sans-serif"],
 });
 
-// Redesign 2026-12 · Almarai — primary typeface (Arabic + Latin), headings + body.
+// Redesign 2026-12 · Almarai — primary typeface for Arabic pages, headings + body.
 const almarai = Almarai({
   weight: ["400", "700", "800"],
   subsets: ["arabic"],
   display: "swap",
   variable: "--font-almarai",
   preload: true,
-  fallback: ["Inter", "system-ui", "sans-serif"],
+  fallback: ["system-ui", "sans-serif"],
 });
 
 // Redesign 2026-12 · IBM Plex Mono — numbers, measurements and prices (.num).
@@ -88,13 +88,16 @@ export default async function LocaleLayout({
           <style>{`[style*="opacity:0"],[style*="opacity: 0"]{opacity:1!important}`}</style>
         </noscript>
       </head>
-      <body className="font-almarai antialiased min-h-screen flex flex-col bg-canvas">
+      <body
+        className={`${locale === "ar" ? "font-almarai" : "font-sans"} antialiased min-h-screen flex flex-col bg-canvas text-ink`}
+      >
         <NextIntlClientProvider locale={locale} messages={messages}>
           <MotionConfig reducedMotion="user">
             <ThemeProvider
               attribute="class"
-              defaultTheme="system"
-              enableSystem
+              defaultTheme="light"
+              forcedTheme="light"
+              enableSystem={false}
               disableTransitionOnChange
             >
               <a href="#main" className="skip-to-content">
