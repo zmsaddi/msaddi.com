@@ -1,7 +1,8 @@
 import fs from "fs";
 import path from "path";
 import matter from "gray-matter";
-import { locales, defaultLocale } from "@/config/locales";
+import { locales } from "@/config/locales";
+import { BLOG_SLUGS } from "@/config/blog";
 
 const CONTENT_DIR = path.join(process.cwd(), "content", "blog");
 
@@ -28,16 +29,11 @@ function readFileFor(locale: string, slug: string): string | null {
 }
 
 /**
- * Load a localized article. Falls back to the English Markdown file when a
- * translation does not exist yet, so every locale always renders something.
+ * Load a localized article strictly for the requested locale. Never serves an
+ * untranslated English fallback under another locale's URL (per-locale rollout).
  */
 export function getArticle(locale: string, slug: string): ArticleData | null {
-  let raw = readFileFor(locale, slug);
-  let usedLocale = locale;
-  if (raw === null && locale !== defaultLocale) {
-    raw = readFileFor(defaultLocale, slug);
-    usedLocale = defaultLocale;
-  }
+  const raw = readFileFor(locale, slug);
   if (raw === null) return null;
 
   const { data, content } = matter(raw);
@@ -54,7 +50,7 @@ export function getArticle(locale: string, slug: string): ArticleData | null {
     description: String(data.description ?? ""),
     content: body,
     readTime,
-    locale: usedLocale,
+    locale,
   };
 }
 
@@ -75,10 +71,17 @@ function fileExists(locale: string, slug: string): boolean {
  * alternate), and translations roll out per-slug as they are added.
  */
 export function isArticleAvailable(locale: string, slug: string): boolean {
-  return fileExists(locale, slug) || fileExists(defaultLocale, slug);
+  return fileExists(locale, slug);
 }
 
 /** Locales in which the given article is available, in config order. */
 export function availableLocales(slug: string): string[] {
   return (locales as readonly string[]).filter((l) => isArticleAvailable(l, slug));
+}
+
+/** Locales that have at least one published blog article on disk. */
+export function localesWithBlog(): string[] {
+  return (locales as readonly string[]).filter((l) =>
+    BLOG_SLUGS.some((slug) => fileExists(l, slug))
+  );
 }

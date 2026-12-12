@@ -1,5 +1,5 @@
 import { getTranslations } from "next-intl/server";
-import { seoConfig, generateBreadcrumbData, generateFAQData } from "@/config/seo";
+import { seoConfig, generateBreadcrumbData } from "@/config/seo";
 
 interface StructuredDataProps {
   page: "home" | "services" | "about" | "contact";
@@ -8,7 +8,6 @@ interface StructuredDataProps {
 
 export async function StructuredData({ page, locale }: StructuredDataProps) {
   const tNav = await getTranslations({ locale, namespace: "common.nav" });
-  const tSeo = await getTranslations({ locale, namespace: "seo" });
 
   // Organization structured data (appears on all pages)
   const organizationData = seoConfig.structuredData.organization;
@@ -35,15 +34,15 @@ export async function StructuredData({ page, locale }: StructuredDataProps) {
   const breadcrumbPaths = {
     home: [],
     services: [
-      { name: tNav("home"), url: "/" },
+      { name: tNav("home"), url: "" },
       { name: tNav("services"), url: "/services" }
     ],
     about: [
-      { name: tNav("home"), url: "/" },
+      { name: tNav("home"), url: "" },
       { name: tNav("about"), url: "/about" }
     ],
     contact: [
-      { name: tNav("home"), url: "/" },
+      { name: tNav("home"), url: "" },
       { name: tNav("contact"), url: "/contact" }
     ]
   };
@@ -52,22 +51,14 @@ export async function StructuredData({ page, locale }: StructuredDataProps) {
     ? generateBreadcrumbData(breadcrumbPaths[page], locale)
     : null;
 
-  // FAQ data (appears on home page) - using translated FAQ content
-  const faqData = page === "home" ? generateFAQData(
-    Array.from({ length: 7 }, (_, i) => ({
-      question: tSeo(`faq.items.${i}.question`),
-      answer: tSeo(`faq.items.${i}.answer`)
-    }))
-  ) : null;
-
-  // Combine all structured data
+  // Combine all structured data (note: invisible FAQPage JSON-LD was removed to
+  // comply with Google's Structured Data policy requiring visible on-page parity).
   const structuredDataArray = [
     organizationData,
     websiteData,
     page === "home" || page === "contact" ? localBusinessData : null,
     page === "services" ? servicesData : null,
     breadcrumbData,
-    faqData
   ].filter(Boolean);
 
   // Render JSON-LD as plain <script> tags in the server HTML so crawlers see

@@ -1,6 +1,7 @@
 import { getTranslations, unstable_setRequestLocale } from "next-intl/server";
 import { Metadata } from "next";
 import { locales, getOgLocale } from "@/config/locales";
+import { LEGAL_EFFECTIVE_DATE } from "@/lib/seo-helpers";
 
 interface PrivacyPageProps {
   params: { locale: string };
@@ -39,6 +40,7 @@ export async function generateMetadata({ params }: PrivacyPageProps): Promise<Me
       siteName: "MSADDI.EST",
       locale: getOgLocale(params.locale),
       type: "website",
+      images: [{ url: `${baseUrl}/og-image.png`, width: 1200, height: 630, alt: t("title") }],
     },
     twitter: {
       card: "summary",
@@ -58,6 +60,16 @@ export default async function PrivacyPage({ params }: PrivacyPageProps) {
     locale: params.locale,
     namespace: "privacy"
   });
+  const tNav = await getTranslations({
+    locale: params.locale,
+    namespace: "common.nav"
+  });
+  const formattedEffectiveDate = new Intl.DateTimeFormat(params.locale, {
+    year: "numeric",
+    month: "long",
+    day: "numeric",
+    timeZone: "UTC",
+  }).format(new Date(`${LEGAL_EFFECTIVE_DATE}T00:00:00Z`));
 
   const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://www.msaddi.com";
   const currentUrl = `${baseUrl}/${params.locale}/privacy`;
@@ -70,7 +82,7 @@ export default async function PrivacyPage({ params }: PrivacyPageProps) {
       {
         "@type": "ListItem",
         "position": 1,
-        "name": "Home",
+        "name": tNav("home"),
         "item": `${baseUrl}/${params.locale}`
       },
       {
@@ -120,7 +132,7 @@ export default async function PrivacyPage({ params }: PrivacyPageProps) {
 
           <div className="prose prose-slate prose-lg max-w-none dark:prose-invert prose-headings:text-ink prose-a:text-steel prose-strong:text-ink">
             <p className="mb-8 text-lg text-ink-2">
-              {t("page.lastUpdated")}: {new Date().toLocaleDateString(params.locale)}
+              {t("page.lastUpdated")}: {formattedEffectiveDate}
             </p>
 
             <section className="mb-8">

@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import { env } from "@/lib/env";
 import { locales } from "@/config/locales";
 import { BLOG_SLUGS } from "@/config/blog";
-import { availableLocales } from "@/lib/blog";
+import { availableLocales, localesWithBlog } from "@/lib/blog";
 import { SITE_LASTMOD } from "@/lib/seo-helpers";
 
 export async function GET() {
@@ -81,8 +81,8 @@ export async function GET() {
   <!-- Service Detail Pages - All 9 Languages (${languages.length * servicePages.length} URLs) -->
   ${servicePages.map((service) => generateUrlEntry(`/services/${service.slug}`, service.priority, service.changefreq)).join("")}
 
-  <!-- Blog index + articles - All 9 Languages (${languages.length * (1 + BLOG_SLUGS.length)} URLs) -->
-  ${generateUrlEntry("/blog", "0.7", "weekly")}
+  <!-- Blog index + articles - Only locales with real translated content -->
+  ${generateUrlEntry("/blog", "0.7", "weekly", false, localesWithBlog())}
   ${BLOG_SLUGS.map((slug) => generateUrlEntry(`/blog/${slug}`, "0.7", "monthly", false, availableLocales(slug))).join("")}
 
 </urlset>`;

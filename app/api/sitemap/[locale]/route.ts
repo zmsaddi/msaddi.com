@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import { env } from "@/lib/env";
 import { locales } from "@/config/locales";
 import { BLOG_SLUGS } from "@/config/blog";
-import { isArticleAvailable, availableLocales } from "@/lib/blog";
+import { isArticleAvailable, availableLocales, localesWithBlog } from "@/lib/blog";
 import { SITE_LASTMOD } from "@/lib/seo-helpers";
 
 /**
@@ -47,18 +47,22 @@ export async function GET(
   ];
 
   const allLocales = [...locales] as string[];
+  const blogLocales = localesWithBlog();
+  const localeArticles = BLOG_SLUGS.filter((slug) => isArticleAvailable(locale, slug));
 
-  // Blog index (all locales) + article pages only where the article renders in
-  // THIS locale; each article's alternates list only the locales it exists in.
-  const blogPages = [
-    { path: "/blog", priority: "0.7", changefreq: "weekly", alt: allLocales },
-    ...BLOG_SLUGS.filter((slug) => isArticleAvailable(locale, slug)).map((slug) => ({
-      path: `/blog/${slug}`,
-      priority: "0.7",
-      changefreq: "monthly",
-      alt: availableLocales(slug),
-    })),
-  ];
+  // Blog index (only where this locale has published articles) + article pages
+  // only where the article renders in THIS locale; alternates reflect real coverage.
+  const blogPages = localeArticles.length > 0
+    ? [
+        { path: "/blog", priority: "0.7", changefreq: "weekly", alt: blogLocales },
+        ...localeArticles.map((slug) => ({
+          path: `/blog/${slug}`,
+          priority: "0.7",
+          changefreq: "monthly",
+          alt: availableLocales(slug),
+        })),
+      ]
+    : [];
 
   // Generate all page URLs for this locale
   const allPages = [

@@ -21,7 +21,13 @@ export const SITE_URL = "https://www.msaddi.com";
  * both teach search engines to ignore lastmod. Bump this when site content
  * actually changes.
  */
-export const SITE_LASTMOD = "2026-12-09";
+export const SITE_LASTMOD = "2026-12-12";
+
+/**
+ * Fixed effective / last-updated date for legal policies (Privacy & Terms).
+ * Never compute this with `new Date()` at render/build time.
+ */
+export const LEGAL_EFFECTIVE_DATE = "2026-12-12";
 
 /**
  * Generate language alternates for a given path

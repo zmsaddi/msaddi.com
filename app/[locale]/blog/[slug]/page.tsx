@@ -168,7 +168,7 @@ export default async function BlogArticlePage({
               <Clock className="h-4 w-4" />
               <span className="num">{article.readTime}</span> {tIndex("minRead")}
             </span>
-            {post.download && (
+            {post.download && post.download.lang === locale && (
               <a
                 href="#download"
                 className="inline-flex items-center gap-1.5 rounded-full bg-steel-soft px-3 py-1 font-bold text-steel transition-colors hover:bg-steel/15"
@@ -192,7 +192,7 @@ export default async function BlogArticlePage({
 
           <ArticleProtection
             copyLabel={tIndex("copyLabel")}
-            pdfLabel={post.download ? tIndex("copyPdfLabel") : undefined}
+            pdfLabel={post.download && post.download.lang === locale ? tIndex("copyPdfLabel") : undefined}
           />
           <div className="article-body prose prose-slate lg:prose-lg max-w-none dark:prose-invert prose-headings:text-ink prose-a:text-steel prose-a:font-bold prose-th:text-start">
             <ReactMarkdown
@@ -248,7 +248,7 @@ export default async function BlogArticlePage({
             {tIndex("rightsNotice", { year: String(new Date(post.date).getFullYear()) })}
           </p>
 
-          {post.download && (
+          {post.download && post.download.lang === locale && (
             <a
               id="download"
               href={post.download.file}
