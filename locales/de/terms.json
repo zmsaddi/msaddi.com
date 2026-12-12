@@ -21,15 +21,15 @@
     },
     "ordering": {
       "title": "Bestellvorgang",
-      "content": "Alle Bestellungen unterliegen der Annahme und Verfügbarkeit. Wir behalten uns das Recht vor, den Service gegenüber jedermann zu verweigern. Angebote sind 30 Tage gültig, sofern nicht anders angegeben. Der endgültige Preis kann je nach Materialkosten und Projektspezifikationen variieren."
+      "content": "Alle Bestellungen unterliegen der Annahme und Verfügbarkeit, und wir behalten uns das Recht vor, einen Auftrag abzulehnen. Die auf unserer Website angezeigten Preise sind unverbindliche Richtwerte; für ein verbindliches Angebot kontaktieren Sie uns bitte. Ein offizielles Angebot ist 72 Stunden gültig, sofern nicht anders angegeben, und der Endbetrag kann je nach Materialkosten und Projektspezifikationen variieren."
     },
     "pricing": {
       "title": "Preise und Zahlung",
-      "content": "Preise können sich ohne Vorankündigung ändern. Die Zahlungsbedingungen betragen netto 30 Tage, sofern nicht anders vereinbart. Wir akzeptieren Banküberweisungen und Barzahlungen. Für große Bestellungen kann eine Anzahlung erforderlich sein."
+      "content": "Preise können sich ohne Vorankündigung ändern. Die Zahlungsbedingungen werden für jede Bestellung im Angebot oder in der Auftragsbestätigung festgelegt; ein Zahlungsaufschub gilt nur bei schriftlicher Vereinbarung. Derzeit akzeptieren wir Banküberweisungen und Barzahlungen; Online-Zahlungen können künftig angeboten werden. Für größere Bestellungen kann eine Anzahlung erforderlich sein."
     },
     "warranty": {
       "title": "Qualität und Gewährleistung",
-      "content": "Wir garantieren die Qualität unserer Arbeit gemäß den Industriestandards. Alle Mängel, die aus unserem Fertigungsprozess resultieren, werden ohne zusätzliche Kosten behoben. Diese Gewährleistung deckt keine normale Abnutzung oder Schäden durch unsachgemäßen Gebrauch ab."
+      "content": "Wir garantieren die Qualität unserer Leistungen und der verwendeten Materialien sowie die Lieferung jedes Teils gemäß den angeforderten und vereinbarten Spezifikationen. Unsere Verantwortung beschränkt sich auf die von uns nach freigegebenen Zeichnungen und Spezifikationen gefertigten Teile; Mängel, die auf unsere Fertigung zurückzuführen sind, beheben wir ohne zusätzliche Kosten. Wir haften nicht für Vorgänge außerhalb der Fertigung dieser Teile — etwa Montage, Endzusammenbau, normale Abnutzung oder unvollständige bzw. fehlerhafte Konstruktionen oder Unterlagen des Kunden. Wenn ein Kunde beispielsweise eine Baugruppe in Einzelteile aufteilt und Zuschnitt sowie Kanten bestellt, garantieren wir die Maßhaltigkeit jedes einzelnen Teils gemäß den vereinbarten Spezifikationen, übernehmen jedoch keine Verantwortung dafür, ob sich die gesamte Baugruppe montieren oder zusammenfügen lässt."
     },
     "liability": {
       "title": "Haftungsbeschränkung",

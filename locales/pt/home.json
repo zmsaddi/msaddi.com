@@ -69,7 +69,7 @@
   },
   "estimate": {
     "eyebrow": "Estimativa rápida",
-    "title": "Estime a sua peça",
+    "title": "Pedir orçamento",
     "subtitle": "Carregue o ficheiro do seu desenho e enviamos-lhe a nossa estimativa.",
     "name": "Nome",
     "namePlaceholder": "O seu nome completo",
@@ -85,7 +85,7 @@
     "tooManyFiles": "Máximo de 10 ficheiros.",
     "totalTooLarge": "O tamanho total dos ficheiros excede 40 MB.",
     "supported": "Suportados: DXF · DWG · STEP · STL · PDF",
-    "disclaimer": "O preço instantâneo chega em breve — por agora, enviamos-lhe a nossa estimativa rapidamente, sem número automático.",
+    "disclaimer": "Os preços apresentados no site são estimativas indicativas — para um orçamento oficial vinculativo (válido por 72 horas), contacte-nos. A cotação instantânea online chegará em breve.",
     "submit": "Enviar-nos o pedido",
     "sending": "A enviar…",
     "successTitle": "Recebemos o seu pedido",

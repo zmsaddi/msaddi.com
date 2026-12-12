@@ -69,7 +69,7 @@
   },
   "estimate": {
     "eyebrow": "Estimación rápida",
-    "title": "Estima tu pieza",
+    "title": "Solicitar presupuesto",
     "subtitle": "Sube tu archivo de diseño y te enviaremos nuestra estimación.",
     "name": "Nombre",
     "namePlaceholder": "Tu nombre completo",
@@ -85,7 +85,7 @@
     "tooManyFiles": "Máximo de 10 archivos.",
     "totalTooLarge": "El tamaño total de los archivos supera los 40 MB.",
     "supported": "Compatibles: DXF · DWG · STEP · STL · PDF",
-    "disclaimer": "El precio instantáneo llegará pronto — por ahora te enviamos nuestra estimación rápidamente, sin número automático.",
+    "disclaimer": "Los precios mostrados en el sitio son estimaciones orientativas — para un presupuesto oficial vinculante (válido 72 horas), contáctanos. El cálculo instantáneo en línea llegará pronto.",
     "submit": "Enviarnos la solicitud",
     "sending": "Enviando…",
     "successTitle": "Hemos recibido tu solicitud",

@@ -69,7 +69,7 @@
   },
   "estimate": {
     "eyebrow": "Snelle raming",
-    "title": "Raam uw onderdeel",
+    "title": "Offerte aanvragen",
     "subtitle": "Upload uw ontwerpbestand en wij sturen u onze raming.",
     "name": "Naam",
     "namePlaceholder": "Uw volledige naam",
@@ -85,7 +85,7 @@
     "tooManyFiles": "Maximaal 10 bestanden.",
     "totalTooLarge": "Totale bestandsgrootte overschrijdt 40 MB.",
     "supported": "Ondersteund: DXF · DWG · STEP · STL · PDF",
-    "disclaimer": "Directe prijsberekening komt binnenkort — voor nu sturen we u snel onze raming, zonder geautomatiseerd getal.",
+    "disclaimer": "De prijzen op de website zijn indicatieve ramingen — neem contact met ons op voor een bindende officiële offerte (72 uur geldig). Directe online prijsberekening volgt binnenkort.",
     "submit": "Verzoek naar ons verzenden",
     "sending": "Verzenden…",
     "successTitle": "We hebben uw verzoek ontvangen",

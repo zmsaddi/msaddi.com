@@ -21,15 +21,15 @@
     },
     "ordering": {
       "title": "Processus de commande",
-      "content": "Toutes les commandes sont soumises à acceptation et disponibilité. Nous nous réservons le droit de refuser le service à quiconque. Les devis sont valables 30 jours sauf indication contraire. Le prix final peut varier en fonction du coût des matériaux et des spécifications du projet."
+      "content": "Toutes les commandes sont soumises à acceptation et disponibilité, et nous nous réservons le droit de refuser le service. Les prix affichés sur notre site sont des estimations indicatives fournies à titre d'orientation uniquement ; pour un devis définitif, veuillez nous contacter. Un devis officiel est valable 72 heures sauf indication contraire, et le montant final peut varier selon le coût des matériaux et les spécifications du projet."
     },
     "pricing": {
       "title": "Tarification et paiement",
-      "content": "Les prix sont susceptibles d'être modifiés sans préavis. Les conditions de paiement sont de 30 jours nets sauf accord contraire. Nous acceptons les virements bancaires et les paiements en espèces. Un acompte peut être exigé pour les commandes importantes."
+      "content": "Les prix sont susceptibles d'être modifiés sans préavis. Les conditions de paiement sont fixées pour chaque commande dans le devis ou la confirmation de commande, et le paiement n'est pas différé sauf accord écrit. Nous acceptons actuellement les virements bancaires et les paiements en espèces, et le paiement en ligne pourra être proposé ultérieurement. Un acompte peut être exigé pour les commandes importantes."
     },
     "warranty": {
       "title": "Qualité et garantie",
-      "content": "Nous garantissons la qualité de notre savoir-faire conformément aux normes du secteur. Tout défaut résultant de notre processus de fabrication sera corrigé sans frais supplémentaires. Cette garantie ne couvre pas l'usure normale ni les dommages résultant d'une mauvaise utilisation."
+      "content": "Nous garantissons la qualité du service fourni et des matériaux utilisés, ainsi que la conformité de chaque pièce aux spécifications demandées et convenues. Notre responsabilité se limite aux pièces que nous fabriquons conformément aux plans et spécifications approuvés, et nous corrigerons sans frais supplémentaires tout défaut imputable à notre fabrication. Nous ne sommes pas responsables de ce qui dépasse la fabrication de ces pièces — notamment l'installation, l'assemblage final, l'usure normale ou les études/plans incomplets ou erronés fournis par le client. Par exemple, lorsqu'un client transmet un ensemble divisé en pièces et commande la découpe et le pliage, nous garantissons la conformité de chaque pièce aux spécifications convenues, mais nous ne sommes pas responsables de la faisabilité du montage ou de l'assemblage final."
     },
     "liability": {
       "title": "Limitation de responsabilité",

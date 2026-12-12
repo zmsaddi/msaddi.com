@@ -159,6 +159,13 @@ export default async function PrivacyPage({ params }: PrivacyPageProps) {
 
             <section className="mb-8">
               <h2 className="mb-4 text-2xl font-bold text-ink">
+                {t("sections.payment.title")}
+              </h2>
+              <p>{t("sections.payment.content")}</p>
+            </section>
+
+            <section className="mb-8">
+              <h2 className="mb-4 text-2xl font-bold text-ink">
                 {t("sections.contact.title")}
               </h2>
               <p>{t("sections.contact.content")}</p>

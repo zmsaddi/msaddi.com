@@ -21,15 +21,15 @@
     },
     "ordering": {
       "title": "Sipariş Süreci",
-      "content": "Tüm siparişler kabul ve müsaitliğe tabidir. Herkese hizmet vermeyi reddetme hakkımızı saklı tutarız. Teklifler, aksi belirtilmedikçe 30 gün geçerlidir. Nihai fiyatlandırma, malzeme maliyetlerine ve proje özelliklerine göre değişebilir."
+      "content": "Tüm siparişler kabul ve müsaitliğe tabidir; hizmet vermeyi reddetme hakkımızı saklı tutarız. Web sitemizde gösterilen fiyatlar yalnızca bilgi amaçlı tahmini tutarlardır; kesin fiyat teklifi için lütfen bizimle iletişime geçin. Resmi teklifler aksi belirtilmedikçe 72 saat geçerlidir ve nihai tutar malzeme maliyetlerine ve proje özelliklerine göre değişiklik gösterebilir."
     },
     "pricing": {
       "title": "Fiyatlandırma ve Ödeme",
-      "content": "Fiyatlar önceden haber verilmeksizin değiştirilebilir. Ödeme koşulları, aksi kararlaştırılmadıkça net 30 gündür. Banka transferleri ve nakit ödemeleri kabul ediyoruz. Büyük siparişler için depozito gerekebilir."
+      "content": "Fiyatlar önceden haber verilmeksizin değiştirilebilir. Ödeme koşulları her sipariş için teklif veya sipariş onayında belirlenir; yazılı olarak aksi kararlaştırılmadıkça vadeli ödeme yapılmaz. Şu anda banka havalesi ve nakit ödeme kabul ediyoruz; ileride çevrimiçi ödeme seçeneği sunulabilir. Büyük siparişler için ön ödeme talep edilebilir."
     },
     "warranty": {
       "title": "Kalite ve Garanti",
-      "content": "İşçiliğimizin kalitesini endüstri standartlarına göre garanti ederiz. Üretim sürecimizden kaynaklanan herhangi bir kusur ek ücret alınmadan düzeltilecektir. Bu garanti normal aşınma ve yıpranma veya yanlış kullanımdan kaynaklanan hasarları kapsamaz."
+      "content": "Sunduğumuz hizmetin ve kullandığımız malzemelerin kalitesini ve her parçanın talep edilen, mutabık kalınan teknik özelliklere uygun olarak teslim edilmesini garanti ederiz. Sorumluluğumuz, onaylı teknik resimlere ve özelliklere göre ürettiğimiz parçalarla sınırlıdır; üretimimizden kaynaklanan herhangi bir kusur ek ücret alınmadan düzeltilir. Bu parçaların üretimi dışındaki hususlardan — montaj, nihai birleştirme, normal aşınma ve yıpranma veya müşteri tarafından sağlanan eksik ya da hatalı etüt/tasarımlar gibi — sorumlu değiliz. Örneğin, bir müşteri bir montajı parçalara bölüp kesim ve büküm siparişi verdiğinde, her parçanın mutabık kalınan özelliklere uygunluğunu garanti ederiz; ancak nihai montajın kurulabilir veya birleştirilebilir olmasından sorumlu değiliz."
     },
     "liability": {
       "title": "Sorumluluk Sınırlaması",

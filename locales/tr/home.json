@@ -49,5 +49,9 @@
     "title": "Metal İşleme Projenizi Başlatın",
     "subtitle": "Özel lazer kesim ve sac metal işleme teklifleri alın",
     "button": "Ücretsiz Teklif İste"
+  },
+  "estimate": {
+    "title": "Teklif İsteyin",
+    "disclaimer": "Sitede gösterilen fiyatlar tahmini tutarlardır — bağlayıcı resmi teklif (72 saat geçerli) için lütfen bizimle iletişime geçin. Anlık çevrimiçi fiyatlandırma yakında."
   }
 }

@@ -27,6 +27,10 @@
       "title": "Protección de datos",
       "content": "Aplicamos medidas de seguridad conformes a los estándares del sector para proteger tu información personal frente a accesos no autorizados, divulgación o uso indebido. Tus datos se almacenan de forma segura y solo acceden a ellos personas autorizadas."
     },
+    "payment": {
+      "title": "Pagos",
+      "content": "Actualmente no cobramos ningún pago a través del sitio web; los pagos se realizan fuera del sitio mediante transferencia bancaria o en efectivo. Si en el futuro se añade el pago en línea, se gestionará a través de un proveedor de pagos seguro y no almacenaremos los datos de tu tarjeta."
+    },
     "contact": {
       "title": "Contáctanos",
       "content": "Si tienes alguna pregunta sobre nuestra política de privacidad o sobre cómo tratamos tus datos, contáctanos:",

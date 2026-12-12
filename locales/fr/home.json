@@ -69,7 +69,7 @@
   },
   "estimate": {
     "eyebrow": "Estimation rapide",
-    "title": "Estimez votre pièce",
+    "title": "Demander un devis",
     "subtitle": "Téléversez votre fichier de conception et nous vous enverrons notre estimation.",
     "name": "Nom",
     "namePlaceholder": "Votre nom complet",
@@ -85,7 +85,7 @@
     "tooManyFiles": "Maximum de 10 fichiers.",
     "totalTooLarge": "La taille totale des fichiers dépasse 40 Mo.",
     "supported": "Pris en charge : DXF · DWG · STEP · STL · PDF",
-    "disclaimer": "La tarification instantanée arrive bientôt — pour l'instant, nous vous envoyons rapidement notre estimation, sans chiffre automatisé.",
+    "disclaimer": "Les prix affichés sur le site sont des estimations indicatives — pour un devis officiel ferme (valable 72 heures), veuillez nous contacter. La tarification instantanée en ligne arrive bientôt.",
     "submit": "Nous envoyer la demande",
     "sending": "Envoi…",
     "successTitle": "Nous avons reçu votre demande",

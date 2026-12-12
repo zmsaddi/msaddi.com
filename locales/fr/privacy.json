@@ -27,6 +27,10 @@
       "title": "Protection des données",
       "content": "Nous mettons en œuvre des mesures de sécurité conformes aux normes du secteur pour protéger vos informations personnelles contre tout accès, divulgation ou usage abusif non autorisé. Vos données sont stockées en toute sécurité et accessibles uniquement par le personnel autorisé."
     },
+    "payment": {
+      "title": "Paiements",
+      "content": "Nous ne collectons actuellement aucun paiement via le site web ; les règlements s'effectuent hors site par virement bancaire ou en espèces. Si le paiement en ligne est ajouté à l'avenir, il sera traité par un prestataire de paiement sécurisé et nous ne conserverons pas vos données de carte."
+    },
     "contact": {
       "title": "Contactez-nous",
       "content": "Si vous avez des questions sur notre politique de confidentialité ou sur la façon dont nous traitons vos données, veuillez nous contacter :",

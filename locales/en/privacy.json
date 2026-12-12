@@ -27,6 +27,10 @@
       "title": "Data Protection",
       "content": "We implement industry-standard security measures to protect your personal information from unauthorized access, disclosure, or misuse. Your data is stored securely and accessed only by authorized personnel."
     },
+    "payment": {
+      "title": "Payments",
+      "content": "We currently do not collect any payments through the website; payments are made off-site by bank transfer or cash. If online payment is added in the future, it will be handled by a secure payment provider, and we will not store your card details."
+    },
     "contact": {
       "title": "Contact Us",
       "content": "If you have any questions about our privacy policy or how we handle your data, please contact us:",

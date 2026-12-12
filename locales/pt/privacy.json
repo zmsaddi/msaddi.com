@@ -27,6 +27,10 @@
       "title": "Proteção de dados",
       "content": "Aplicamos medidas de segurança padrão da indústria para proteger os seus dados pessoais contra o acesso não autorizado, a divulgação ou a utilização indevida. Os seus dados são armazenados de forma segura e acedidos apenas por pessoal autorizado."
     },
+    "payment": {
+      "title": "Pagamentos",
+      "content": "Atualmente não cobramos quaisquer pagamentos através do site; os pagamentos são efetuados fora do site por transferência bancária ou em numerário. Caso venha a ser adicionado pagamento online no futuro, este será processado por um fornecedor de pagamentos seguro e não armazenaremos os dados do seu cartão."
+    },
     "contact": {
       "title": "Contacte-nos",
       "content": "Se tiver alguma questão sobre a nossa política de privacidade ou sobre a forma como tratamos os seus dados, contacte-nos:",

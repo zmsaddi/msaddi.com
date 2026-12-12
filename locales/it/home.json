@@ -69,7 +69,7 @@
   },
   "estimate": {
     "eyebrow": "Stima rapida",
-    "title": "Stima il tuo pezzo",
+    "title": "Richiedi un preventivo",
     "subtitle": "Carica il file del tuo disegno e ti invieremo la nostra stima.",
     "name": "Nome",
     "namePlaceholder": "Il tuo nome completo",
@@ -85,7 +85,7 @@
     "tooManyFiles": "Massimo 10 file.",
     "totalTooLarge": "La dimensione totale dei file supera i 40 MB.",
     "supported": "Supportati: DXF · DWG · STEP · STL · PDF",
-    "disclaimer": "Il prezzo istantaneo arriverà presto — per ora ti inviamo rapidamente la nostra stima, senza un numero automatico.",
+    "disclaimer": "I prezzi indicati sul sito sono stime orientative — per un preventivo ufficiale vincolante (valido 72 ore), contattaci. Il calcolo istantaneo online sarà disponibile a breve.",
     "submit": "Inviaci la richiesta",
     "sending": "Invio in corso…",
     "successTitle": "Abbiamo ricevuto la tua richiesta",

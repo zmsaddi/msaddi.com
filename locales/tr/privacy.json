@@ -27,6 +27,10 @@
       "title": "Veri Koruması",
       "content": "Kişisel bilgilerinizi yetkisiz erişim, ifşa veya kötüye kullanımdan korumak için endüstri standardı güvenlik önlemleri uygularız. Verileriniz güvenli bir şekilde saklanır ve yalnızca yetkili personel tarafından erişilir."
     },
+    "payment": {
+      "title": "Ödemeler",
+      "content": "Şu anda web sitesi üzerinden herhangi bir ödeme almıyoruz; ödemeler site dışında banka havalesi veya nakit olarak yapılır. İleride çevrimiçi ödeme eklenirse, güvenli bir ödeme sağlayıcısı üzerinden işlenecek ve kart bilgileriniz tarafımızda saklanmayacaktır."
+    },
     "contact": {
       "title": "Bize Ulaşın",
       "content": "Gizlilik politikamız veya verilerinizi nasıl işlediğimiz hakkında sorularınız varsa, lütfen bizimle iletişime geçin:",

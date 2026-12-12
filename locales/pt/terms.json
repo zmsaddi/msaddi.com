@@ -21,15 +21,15 @@
     },
     "ordering": {
       "title": "Processo de encomenda",
-      "content": "Todas as encomendas estão sujeitas a aceitação e disponibilidade. Reservamo-nos o direito de recusar o serviço a qualquer pessoa. Os orçamentos são válidos por 30 dias, salvo indicação em contrário. O preço final pode variar consoante os custos dos materiais e as especificações do projeto."
+      "content": "Todas as encomendas estão sujeitas a aceitação e disponibilidade, reservando-nos o direito de recusar o serviço. Os preços apresentados no nosso site são estimativas indicativas apenas para orientação; para um orçamento definitivo, contacte-nos. Um orçamento oficial é válido por 72 horas, salvo indicação em contrário, e o valor final pode variar consoante os custos dos materiais e as especificações do projeto."
     },
     "pricing": {
       "title": "Preços e pagamento",
-      "content": "Os preços estão sujeitos a alteração sem aviso prévio. As condições de pagamento são a 30 dias, salvo acordo em contrário. Aceitamos transferências bancárias e pagamentos em numerário. Pode ser exigido um adiantamento para encomendas de grande dimensão."
+      "content": "Os preços estão sujeitos a alteração sem aviso prévio. As condições de pagamento são definidas para cada encomenda no orçamento ou na confirmação de encomenda, não sendo o pagamento diferido salvo acordo por escrito. Atualmente aceitamos transferências bancárias e pagamentos em numerário, podendo vir a disponibilizar pagamento online no futuro. Pode ser exigido um adiantamento para encomendas de grande dimensão."
     },
     "warranty": {
       "title": "Qualidade e garantia",
-      "content": "Garantimos a qualidade da nossa mão de obra de acordo com os padrões da indústria. Quaisquer defeitos resultantes do nosso processo de fabrico serão corrigidos sem custo adicional. Esta garantia não cobre o desgaste normal nem danos resultantes de utilização indevida."
+      "content": "Garantimos a qualidade do serviço prestado e dos materiais utilizados, bem como a entrega de cada peça conforme as especificações solicitadas e acordadas. A nossa responsabilidade limita-se às peças que fabricamos de acordo com os desenhos e especificações aprovados, corrigindo sem custo adicional qualquer defeito causado pelo nosso fabrico. Não somos responsáveis por nada além do fabrico dessas peças — tais como instalação, montagem final, desgaste normal ou estudos/desenhos incompletos ou incorretos fornecidos pelo cliente. Por exemplo, quando um cliente envia um conjunto dividido em peças e encomenda corte e quinagem, garantimos que cada peça cumpre as especificações acordadas, mas não somos responsáveis pela possibilidade de instalar ou montar o conjunto final."
     },
     "liability": {
       "title": "Limitação de responsabilidade",

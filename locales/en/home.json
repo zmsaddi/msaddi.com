@@ -69,7 +69,7 @@
   },
   "estimate": {
     "eyebrow": "Quick estimate",
-    "title": "Estimate your part",
+    "title": "Request a Quote",
     "subtitle": "Upload your design file and we'll send you our estimate.",
     "name": "Name",
     "namePlaceholder": "Your full name",
@@ -85,7 +85,7 @@
     "tooManyFiles": "Maximum of 10 files.",
     "totalTooLarge": "Total file size exceeds 40 MB.",
     "supported": "Supported: DXF · DWG · STEP · STL · PDF",
-    "disclaimer": "Instant pricing is coming soon — for now we send you our estimate quickly, with no automated number.",
+    "disclaimer": "Prices shown on the site are indicative estimates — for a binding official quote (valid 72 hours), please contact us. Instant online pricing is coming soon.",
     "submit": "Send request to us",
     "sending": "Sending…",
     "successTitle": "We received your request",

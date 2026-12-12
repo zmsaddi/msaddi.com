@@ -21,15 +21,15 @@
     },
     "ordering": {
       "title": "Proceso de pedido",
-      "content": "Todos los pedidos están sujetos a aceptación y disponibilidad. Nos reservamos el derecho de rechazar el servicio a cualquier persona. Los presupuestos son válidos durante 30 días salvo que se indique lo contrario. El precio final puede variar según el coste de los materiales y las especificaciones del proyecto."
+      "content": "Todos los pedidos están sujetos a aceptación y disponibilidad, y nos reservamos el derecho de rechazar el servicio. Los precios mostrados en nuestro sitio web son estimaciones orientativas únicamente; para un presupuesto definitivo, contáctanos. Un presupuesto oficial es válido durante 72 horas salvo que se indique lo contrario, y el importe final puede variar según el coste de los materiales y las especificaciones del proyecto."
     },
     "pricing": {
       "title": "Precios y pago",
-      "content": "Los precios están sujetos a cambios sin previo aviso. Las condiciones de pago son a 30 días netos salvo acuerdo contrario. Aceptamos transferencias bancarias y pagos en efectivo. Para pedidos grandes puede requerirse un depósito."
+      "content": "Los precios están sujetos a cambios sin previo aviso. Las condiciones de pago se establecen para cada pedido en el presupuesto o en la confirmación del pedido, y el pago no es aplazado salvo acuerdo por escrito. Actualmente aceptamos transferencias bancarias y pagos en efectivo, y en el futuro podrá ofrecerse pago en línea. Para pedidos grandes puede requerirse un anticipo."
     },
     "warranty": {
       "title": "Calidad y garantía",
-      "content": "Garantizamos la calidad de nuestra mano de obra conforme a los estándares del sector. Cualquier defecto derivado de nuestro proceso de fabricación se corregirá sin coste adicional. Esta garantía no cubre el desgaste normal ni los daños por uso indebido."
+      "content": "Garantizamos la calidad del servicio prestado y de los materiales utilizados, así como la entrega de cada pieza conforme a las especificaciones solicitadas y acordadas. Nuestra responsabilidad se limita a las piezas que fabricamos según los planos y especificaciones aprobados, y corregiremos sin coste adicional cualquier defecto causado por nuestra fabricación. No somos responsables de nada ajeno a la fabricación de dichas piezas, como la instalación, el ensamblaje final, el desgaste normal o estudios/diseños incompletos o incorrectos proporcionados por el cliente. Por ejemplo, cuando un cliente envía un conjunto dividido en piezas y solicita corte y plegado, garantizamos que cada pieza cumple las especificaciones acordadas, pero no somos responsables de que el conjunto final pueda instalarse o ensamblarse."
     },
     "liability": {
       "title": "Limitación de responsabilidad",

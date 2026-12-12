@@ -21,15 +21,15 @@
     },
     "ordering": {
       "title": "Ordering Process",
-      "content": "All orders are subject to acceptance and availability. We reserve the right to refuse service to anyone. Quotes are valid for 30 days unless otherwise specified. Final pricing may vary based on material costs and project specifications."
+      "content": "All orders are subject to acceptance and availability, and we reserve the right to refuse service. Prices shown on our website are indicative estimates for guidance only; for a final quote, please contact us. An official quote is valid for 72 hours unless otherwise stated, and the final amount may vary based on material costs and project specifications."
     },
     "pricing": {
       "title": "Pricing and Payment",
-      "content": "Prices are subject to change without notice. Payment terms are net 30 days unless otherwise agreed. We accept bank transfers and cash payments. A deposit may be required for large orders."
+      "content": "Prices are subject to change without notice. Payment terms are set for each order in the quote or order confirmation, and payment is not deferred unless agreed in writing. We currently accept bank transfers and cash payments, and online payment may be offered in the future. A deposit may be required for large orders."
     },
     "warranty": {
       "title": "Quality and Warranty",
-      "content": "We guarantee the quality of our workmanship according to industry standards. Any defects resulting from our manufacturing process will be corrected at no additional charge. This warranty does not cover normal wear and tear or damage from misuse."
+      "content": "We guarantee the quality of the service we provide and the materials we use, and that each part is delivered to the requested, agreed specifications. Our responsibility is limited to the parts we manufacture according to the approved drawings/specifications, and we will correct any defect caused by our manufacturing at no additional charge. We are not responsible for anything beyond manufacturing those parts — such as installation, final assembly, normal wear and tear, or incomplete or incorrect studies/designs supplied by the customer. For example, when a customer sends an assembly split into parts and orders cutting and bending, we guarantee that each part matches the agreed specifications, but we are not responsible for whether the final assembly can be installed or assembled."
     },
     "liability": {
       "title": "Limitation of Liability",

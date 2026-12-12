@@ -69,7 +69,7 @@
   },
   "estimate": {
     "eyebrow": "Schnelle Schätzung",
-    "title": "Schätzen Sie Ihr Teil",
+    "title": "Angebot anfordern",
     "subtitle": "Laden Sie Ihre Designdatei hoch und wir senden Ihnen unseren Kostenvoranschlag.",
     "name": "Name",
     "namePlaceholder": "Ihr vollständiger Name",
@@ -85,7 +85,7 @@
     "tooManyFiles": "Maximal 10 Dateien.",
     "totalTooLarge": "Die Gesamtgröße der Dateien überschreitet 40 MB.",
     "supported": "Unterstützt: DXF · DWG · STEP · STL · PDF",
-    "disclaimer": "Sofortige Preisberechnung kommt bald — vorerst senden wir Ihnen schnell unseren Kostenvoranschlag, ohne automatisierte Zahl.",
+    "disclaimer": "Die auf der Website angezeigten Preise sind unverbindliche Richtwerte — für ein verbindliches offizielles Angebot (72 Stunden gültig) kontaktieren Sie uns bitte. Die sofortige Online-Preisberechnung folgt in Kürze.",
     "submit": "Anfrage an uns senden",
     "sending": "Wird gesendet…",
     "successTitle": "Wir haben Ihre Anfrage erhalten",

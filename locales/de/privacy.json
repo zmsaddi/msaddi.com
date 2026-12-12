@@ -27,6 +27,10 @@
       "title": "Datenschutz",
       "content": "Wir setzen branchenübliche Sicherheitsmaßnahmen ein, um Ihre personenbezogenen Daten vor unbefugtem Zugriff, Offenlegung oder Missbrauch zu schützen. Ihre Daten werden sicher gespeichert und nur von autorisiertem Personal abgerufen."
     },
+    "payment": {
+      "title": "Zahlungen",
+      "content": "Derzeit erheben wir keine Zahlungen über die Website; Zahlungen erfolgen außerhalb der Website per Banküberweisung oder bar. Sollte künftig eine Online-Zahlung angeboten werden, wird diese über einen sicheren Zahlungsdienstleister abgewickelt und wir speichern keine Kartendaten."
+    },
     "contact": {
       "title": "Kontaktieren Sie uns",
       "content": "Wenn Sie Fragen zu unserer Datenschutzerklärung oder zum Umgang mit Ihren Daten haben, kontaktieren Sie uns bitte:",

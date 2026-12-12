@@ -8,7 +8,8 @@
     "requestQuote": "Teklif Al",
     "darkMode": "Karanlık Mod",
     "lightMode": "Aydınlık Mod",
-    "language": "Dil"
+    "language": "Dil",
+    "estimate": "Teklif İsteyin"
   },
   "footer": {
     "companyName": "MSADDI.EST",
