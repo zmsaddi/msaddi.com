@@ -3,7 +3,7 @@
 > يحكم العمل **playbook المالك**: `D:\Claude-Playbook\PLAYBOOK-ar.md` — Claude مديرٌ هندسي (رفع الإنتاجية، خفض التكلفة/التوكنز، رفع الجودة). افتح فقط القسم الذي تلمسه مهمة اليوم (§2 إعداد، §3‑6 تشغيل الوكلاء، §4 توفير التوكنز، §5 الجودة، §6 السلامة، §7 التواصل، §10/§11 دروس). القاعدة الأشدّ تُقدَّم عند أي تعارض.
 
 ## المشروع
-- موقع **msaddi.com** — Next.js 14.2 App Router · next-intl · **9 لغات** (ar هي الأساس، البقية ترث عبر deepMerge).
+- موقع **msaddi.com** — Next.js 14.2 App Router · next-intl · **9 لغات** (أساس `deepMerge` هو `en`، و`ar` لغة محتوى كاملة ترث `en` عند النقص).
 - النشر: `git push origin preview` ثم `git push origin preview:main` (fast-forward) → Vercel. **انشر الكود أولًا ثم البيانات؛ لا رفع بوجود ملاحظة واحدة.**
 - المستودع: `d:\msaddi\msaddi-website-tmp`. سجلّ القرارات: `docs/owner-decisions.md`. وثيقة التصميم: `docs/superpowers/specs/2026-12-09-redesign-and-estimate-design.md`. الحالة: `STATE.md`.
 
