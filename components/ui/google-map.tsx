@@ -21,7 +21,7 @@ export function GoogleMap({ className }: GoogleMapProps) {
       <Card className="overflow-hidden">
         {/* Map Header */}
         <div className="border-b border-line bg-canvas-2 px-6 py-4">
-          <h3 className="text-lg font-bold text-ink">{t("map.title")}</h3>
+          <h2 className="text-lg font-bold text-ink">{t("map.title")}</h2>
           <p className="mt-1 text-sm text-ink-2">{t("map.address")}</p>
         </div>
 

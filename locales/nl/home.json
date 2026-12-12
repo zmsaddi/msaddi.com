@@ -80,10 +80,10 @@
     "note": "Opmerking (optioneel)",
     "notePlaceholder": "Materiaal, dikte, aantal…",
     "uploadTitle": "Ontwerpbestanden uploaden",
-    "uploadHint": "Klik om er een of meer te kiezen · tot 20 MB per stuk",
+    "uploadHint": "Klik om er een of meer te kiezen · tot 4 MB in totaal",
     "addMore": "Meer bestanden toevoegen",
     "tooManyFiles": "Maximaal 10 bestanden.",
-    "totalTooLarge": "Totale bestandsgrootte overschrijdt 40 MB.",
+    "totalTooLarge": "De totale grootte overschrijdt 4 MB. Stuur grotere bestanden via WhatsApp of naar info@msaddi.com.",
     "supported": "Ondersteund: DXF · DWG · STEP · STL · PDF",
     "disclaimer": "De prijzen op de website zijn indicatieve ramingen — neem contact met ons op voor een bindende officiële offerte (72 uur geldig). Directe online prijsberekening volgt binnenkort.",
     "submit": "Verzoek naar ons verzenden",
@@ -93,7 +93,7 @@
     "errorTitle": "Kon niet verzenden",
     "errorDesc": "Probeer het opnieuw of neem rechtstreeks contact met ons op.",
     "fileRequired": "Voeg uw ontwerpbestand toe.",
-    "fileTooLarge": "Bestand overschrijdt 20 MB.",
+    "fileTooLarge": "Het bestand overschrijdt 4 MB. Stuur grotere bestanden via WhatsApp of naar info@msaddi.com.",
     "fileType": "Niet-ondersteund formaat. Gebruik DXF, DWG, STEP, STL of PDF."
   }
 }

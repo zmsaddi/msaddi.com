@@ -84,7 +84,7 @@ export async function POST(request: NextRequest) {
 
     // Extract files if present (multiple attachments supported).
     const MAX_ATTACHMENTS = 10;
-    const MAX_TOTAL_BYTES = 40 * 1024 * 1024; // 40 MB across all files
+    const MAX_TOTAL_BYTES = 4 * 1024 * 1024; // 4 MB total — fits inside Vercel Serverless 4.5 MB body cap
     const attachmentFiles = formData
       .getAll('attachments')
       .filter((f): f is File => f instanceof File && f.size > 0);
@@ -103,7 +103,7 @@ export async function POST(request: NextRequest) {
       totalBytes += file.size;
       if (totalBytes > MAX_TOTAL_BYTES) {
         return NextResponse.json(
-          { error: "Total file size exceeds the 40 MB limit." },
+          { error: "Total file size exceeds the 4 MB limit." },
           { status: 400 }
         );
       }
@@ -254,13 +254,12 @@ export async function POST(request: NextRequest) {
       }
     );
 
-    // Send confirmation email to user with attachment
+    // Send confirmation email to user (without echoing raw file buffers back)
     const userEmailResult = await resend.emails.send({
       from: env.EMAIL_FROM,
       to: validatedData.email,
       subject: userEmail.subject,
       html: userEmail.html,
-      attachments: attachments.length > 0 ? attachments : undefined,
     });
 
     // Log if user confirmation email failed (but don't block the request since main email succeeded)

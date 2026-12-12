@@ -47,12 +47,12 @@
     },
     "attachment": {
       "label": "Pièce jointe (facultatif)",
-      "upload": "Cliquez pour téléverser un fichier (max 20 Mo)",
-      "supported": "Pris en charge : images, PDF, Word, Excel, CSV, fichiers CAO (AutoCAD, SolidWorks, Inventor, STEP, IGES, STL), archives — max 20 Mo",
-      "errorSize": "La taille du fichier doit être inférieure à 20 Mo",
+      "upload": "Cliquez pour téléverser un fichier (max 4 Mo au total)",
+      "supported": "Pris en charge : images, PDF, Word (.docx), Excel (.xlsx), fichiers CAO (DXF, DWG, STEP, STL), ZIP — max 4 Mo au total",
+      "errorSize": "Le fichier dépasse 4 Mo. Pour les fichiers plus volumineux, envoyez-les via WhatsApp ou à info@msaddi.com.",
       "errorType": "Type de fichier non pris en charge. Veuillez téléverser des images, un PDF, des documents, des fichiers CAO ou des archives compressées.",
       "errorTooMany": "Maximum de 10 fichiers.",
-      "errorTotalSize": "La taille totale des fichiers dépasse 40 Mo.",
+      "errorTotalSize": "La taille totale dépasse 4 Mo. Pour les fichiers plus volumineux, envoyez-les via WhatsApp ou à info@msaddi.com.",
       "addMore": "Ajouter d'autres fichiers",
       "remove": "Retirer le fichier"
     }

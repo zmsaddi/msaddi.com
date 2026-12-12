@@ -10,10 +10,13 @@ import { GoogleReCaptchaProvider, useGoogleReCaptcha } from "react-google-recapt
 import { envPublic } from "@/lib/env-public";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
+import { cn } from "@/lib/utils";
 
-const MAX_SIZE = 20 * 1024 * 1024; // 20 MB per file — matches server cap
-const MAX_TOTAL_SIZE = 40 * 1024 * 1024; // 40 MB across all files — matches server cap
-const MAX_FILES = 10; // matches server cap
+// Aligned with Vercel Serverless Function's ~4.5 MB request body ceiling so
+// uploads succeed reliably instead of failing at the platform edge with HTTP 413.
+const MAX_SIZE = 4 * 1024 * 1024; // 4 MB per file
+const MAX_TOTAL_SIZE = 4 * 1024 * 1024; // 4 MB total across all attached files
+const MAX_FILES = 10;
 const ACCEPT = ".dxf,.dwg,.step,.stp,.stl,.pdf";
 const ALLOWED_EXT = ["dxf", "dwg", "step", "stp", "stl", "pdf"];
 
@@ -26,6 +29,7 @@ type EstimateFields = {
 
 function EstimateCardContent() {
   const t = useTranslations("home.estimate");
+  const tFields = useTranslations("contact.form.fields");
   const tBtn = useTranslations("common.buttons");
   const locale = useLocale();
   const { executeRecaptcha } = useGoogleReCaptcha();
@@ -38,12 +42,12 @@ function EstimateCardContent() {
   const schema = useMemo(
     () =>
       z.object({
-        name: z.string().min(2),
-        email: z.string().email(),
-        phone: z.string().min(6),
+        name: z.string().min(2, tFields("name.error")),
+        email: z.string().email(tFields("email.error")),
+        phone: z.string().min(6, tFields("phone.error")),
         note: z.string().optional(),
       }),
-    [],
+    [tFields],
   );
 
   const {
@@ -65,7 +69,6 @@ function EstimateCardContent() {
         err = t("tooManyFiles");
         break;
       }
-      // Skip duplicates already picked (same name + size).
       if (next.some((x) => x.name === f.name && x.size === f.size)) continue;
       const ext = f.name.split(".").pop()?.toLowerCase() ?? "";
       if (!ALLOWED_EXT.includes(ext)) {
@@ -89,12 +92,18 @@ function EstimateCardContent() {
 
   const onFileChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     addFiles(e.target.files);
-    e.target.value = ""; // allow re-picking the same file after removal
+    e.target.value = "";
   };
 
   const removeFile = (index: number) => {
     setFileError("");
     setFiles((prev) => prev.filter((_, i) => i !== index));
+  };
+
+  const onInvalid = () => {
+    if (files.length === 0) {
+      setFileError(t("fileRequired"));
+    }
   };
 
   const onSubmit = async (data: EstimateFields) => {
@@ -122,6 +131,8 @@ function EstimateCardContent() {
         setStatus("success");
         reset();
         setFiles([]);
+      } else if (res.status === 413) {
+        setFileError(t("totalTooLarge"));
       } else {
         setStatus("error");
       }
@@ -134,7 +145,9 @@ function EstimateCardContent() {
 
   const fieldClass =
     "w-full min-h-[44px] rounded border border-line-2 bg-canvas px-3 py-2.5 text-ink " +
-    "placeholder:text-ink-3 focus:border-steel focus:outline-none focus:ring-2 focus:ring-steel/30 transition-colors";
+    "placeholder:text-ink-3 focus:border-steel focus:outline-none focus:ring-2 focus:ring-steel/30 " +
+    "aria-[invalid=true]:border-red-600 aria-[invalid=true]:focus:border-red-600 aria-[invalid=true]:focus:ring-red-600/20 transition-colors";
+  const errorTextClass = "mt-1 text-xs font-medium text-red-600";
 
   if (status === "success") {
     return (
@@ -151,10 +164,10 @@ function EstimateCardContent() {
   return (
     <Card id="estimate" className="scroll-mt-28 p-6 sm:p-8">
       <p className="eyebrow">{t("eyebrow")}</p>
-      <h3 className="mt-2 text-2xl font-extrabold text-ink">{t("title")}</h3>
+      <h2 className="mt-2 text-2xl font-extrabold text-ink">{t("title")}</h2>
       <p className="mt-1 text-ink-2">{t("subtitle")}</p>
 
-      <form onSubmit={handleSubmit(onSubmit)} className="mt-6 space-y-4" noValidate>
+      <form onSubmit={handleSubmit(onSubmit, onInvalid)} className="mt-6 space-y-4" noValidate>
         {/* Upload dropzone — multiple files, add/remove */}
         <div>
           <input
@@ -168,9 +181,14 @@ function EstimateCardContent() {
           {files.length < MAX_FILES ? (
             <label
               htmlFor="estimate-file"
-              className="flex cursor-pointer flex-col items-center justify-center gap-2 rounded-lg border-2 border-dashed border-line-2 bg-canvas px-4 py-8 text-center transition-colors hover:border-steel hover:bg-steel-soft"
+              className={cn(
+                "flex cursor-pointer flex-col items-center justify-center gap-2 rounded-lg border-2 border-dashed px-4 py-7 text-center transition-colors",
+                fileError
+                  ? "border-red-500 bg-red-50/50 hover:border-red-600"
+                  : "border-line-2 bg-canvas hover:border-steel hover:bg-steel-soft",
+              )}
             >
-              <UploadCloud className="h-7 w-7 text-steel" />
+              <UploadCloud className={cn("h-7 w-7", fileError ? "text-red-600" : "text-steel")} />
               <span className="font-bold text-ink">
                 {files.length === 0 ? t("uploadTitle") : t("addMore")}
               </span>
@@ -203,7 +221,7 @@ function EstimateCardContent() {
             </ul>
           ) : null}
 
-          {fileError ? <p role="alert" className="mt-1.5 text-sm text-red-600">{fileError}</p> : null}
+          {fileError ? <p role="alert" className={errorTextClass}>{fileError}</p> : null}
           <p className="mt-1.5 text-xs text-ink-3">{t("supported")}</p>
         </div>
 
@@ -211,16 +229,56 @@ function EstimateCardContent() {
         <div className="grid gap-4 sm:grid-cols-2">
           <div>
             <label htmlFor="estimate-name" className="mb-1.5 block text-sm font-medium text-ink">{t("name")}</label>
-            <input id="estimate-name" {...register("name")} className={fieldClass} placeholder={t("namePlaceholder")} aria-invalid={errors.name ? "true" : undefined} />
+            <input
+              id="estimate-name"
+              {...register("name")}
+              className={fieldClass}
+              placeholder={t("namePlaceholder")}
+              aria-invalid={errors.name ? "true" : undefined}
+              aria-describedby={errors.name ? "estimate-name-error" : undefined}
+            />
+            {errors.name?.message ? (
+              <p id="estimate-name-error" role="alert" className={errorTextClass}>
+                {errors.name.message}
+              </p>
+            ) : null}
           </div>
           <div>
             <label htmlFor="estimate-phone" className="mb-1.5 block text-sm font-medium text-ink">{t("phone")}</label>
-            <input id="estimate-phone" type="tel" dir="ltr" {...register("phone")} className={fieldClass} placeholder={t("phonePlaceholder")} aria-invalid={errors.phone ? "true" : undefined} />
+            <input
+              id="estimate-phone"
+              type="tel"
+              dir="ltr"
+              {...register("phone")}
+              className={fieldClass}
+              placeholder={t("phonePlaceholder")}
+              aria-invalid={errors.phone ? "true" : undefined}
+              aria-describedby={errors.phone ? "estimate-phone-error" : undefined}
+            />
+            {errors.phone?.message ? (
+              <p id="estimate-phone-error" role="alert" className={errorTextClass}>
+                {errors.phone.message}
+              </p>
+            ) : null}
           </div>
         </div>
         <div>
           <label htmlFor="estimate-email" className="mb-1.5 block text-sm font-medium text-ink">{t("email")}</label>
-          <input id="estimate-email" type="email" dir="ltr" {...register("email")} className={fieldClass} placeholder={t("emailPlaceholder")} aria-invalid={errors.email ? "true" : undefined} />
+          <input
+            id="estimate-email"
+            type="email"
+            dir="ltr"
+            {...register("email")}
+            className={fieldClass}
+            placeholder={t("emailPlaceholder")}
+            aria-invalid={errors.email ? "true" : undefined}
+            aria-describedby={errors.email ? "estimate-email-error" : undefined}
+          />
+          {errors.email?.message ? (
+            <p id="estimate-email-error" role="alert" className={errorTextClass}>
+              {errors.email.message}
+            </p>
+          ) : null}
         </div>
         <div>
           <label htmlFor="estimate-note" className="mb-1.5 block text-sm font-medium text-ink">{t("note")}</label>

@@ -21,8 +21,8 @@ import { validateFile } from "@/lib/file-validator";
  * estimate. Until then this returns no price — it only relays the request.
  */
 
-const MAX_FILE_BYTES = 20 * 1024 * 1024; // 20 MB per file — matches the shared validateFile() hard cap.
-const MAX_TOTAL_BYTES = 40 * 1024 * 1024; // 40 MB across all attachments.
+const MAX_FILE_BYTES = 4 * 1024 * 1024; // 4 MB per file — fits inside Vercel Serverless Function 4.5 MB payload cap.
+const MAX_TOTAL_BYTES = 4 * 1024 * 1024; // 4 MB total across all attachments per request.
 const MAX_FILES = 10; // cap the number of attachments per request.
 
 // Text/binary CAD formats carry no reliable magic bytes, so file-type cannot
@@ -97,11 +97,11 @@ export async function POST(request: NextRequest) {
     const validated: { file: File; mime: string }[] = [];
     for (const file of files) {
       if (file.size > MAX_FILE_BYTES) {
-        return NextResponse.json({ error: "A file exceeds the 20 MB limit." }, { status: 400 });
+        return NextResponse.json({ error: "A file exceeds the 4 MB limit." }, { status: 400 });
       }
       totalBytes += file.size;
       if (totalBytes > MAX_TOTAL_BYTES) {
-        return NextResponse.json({ error: "Total file size exceeds the 40 MB limit." }, { status: 400 });
+        return NextResponse.json({ error: "Total file size exceeds the 4 MB limit." }, { status: 400 });
       }
 
       const ext = (file.name.split(".").pop() ?? "").toLowerCase();

@@ -80,10 +80,10 @@
     "note": "Note (facultatif)",
     "notePlaceholder": "Matière, épaisseur, quantité…",
     "uploadTitle": "Téléverser les fichiers de conception",
-    "uploadHint": "Cliquez pour en choisir un ou plusieurs · jusqu'à 20 Mo chacun",
+    "uploadHint": "Cliquez pour en choisir un ou plusieurs · jusqu'à 4 Mo au total",
     "addMore": "Ajouter d'autres fichiers",
     "tooManyFiles": "Maximum de 10 fichiers.",
-    "totalTooLarge": "La taille totale des fichiers dépasse 40 Mo.",
+    "totalTooLarge": "La taille totale dépasse 4 Mo. Pour les fichiers plus volumineux, envoyez-les via WhatsApp ou à info@msaddi.com.",
     "supported": "Pris en charge : DXF · DWG · STEP · STL · PDF",
     "disclaimer": "Les prix affichés sur le site sont des estimations indicatives — pour un devis officiel ferme (valable 72 heures), veuillez nous contacter. La tarification instantanée en ligne arrive bientôt.",
     "submit": "Nous envoyer la demande",
@@ -93,7 +93,7 @@
     "errorTitle": "Échec de l'envoi",
     "errorDesc": "Veuillez réessayer ou nous contacter directement.",
     "fileRequired": "Veuillez joindre votre fichier de conception.",
-    "fileTooLarge": "Le fichier dépasse 20 Mo.",
+    "fileTooLarge": "Le fichier dépasse 4 Mo. Pour les fichiers plus volumineux, envoyez-les via WhatsApp ou à info@msaddi.com.",
     "fileType": "Format non pris en charge. Utilisez DXF, DWG, STEP, STL ou PDF."
   }
 }

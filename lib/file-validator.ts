@@ -26,7 +26,7 @@ const ALLOWED_FILE_TYPES: {
   images: {
     mimeTypes: ["image/jpeg", "image/png", "image/gif", "image/webp"],
     extensions: ["jpg", "jpeg", "png", "gif", "webp"],
-    maxSize: 5 * 1024 * 1024, // 5MB
+    maxSize: 4 * 1024 * 1024, // 4MB (aligned with Vercel Serverless 4.5MB body cap)
   },
   // Documents - for specifications, quotes
   documents: {
@@ -36,7 +36,7 @@ const ALLOWED_FILE_TYPES: {
       "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", // .xlsx
     ],
     extensions: ["pdf", "docx", "xlsx"],
-    maxSize: 10 * 1024 * 1024, // 10MB
+    maxSize: 4 * 1024 * 1024, // 4MB
   },
   // CAD Files - for technical drawings
   cad: {
@@ -47,13 +47,13 @@ const ALLOWED_FILE_TYPES: {
       "application/sla", // STL
     ],
     extensions: ["dwg", "dxf", "step", "stp", "stl"],
-    maxSize: 20 * 1024 * 1024, // 20MB (CAD files can be large)
+    maxSize: 4 * 1024 * 1024, // 4MB
   },
   // Archives - for multiple files
   archives: {
     mimeTypes: ["application/zip"],
     extensions: ["zip"],
-    maxSize: 15 * 1024 * 1024, // 15MB
+    maxSize: 4 * 1024 * 1024, // 4MB
     // Note: We explicitly exclude RAR and 7z for security reasons
   },
 };

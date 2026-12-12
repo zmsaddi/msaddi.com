@@ -47,12 +47,12 @@
     },
     "attachment": {
       "label": "Adjunto (opcional)",
-      "upload": "Haz clic para subir un archivo (máx. 20 MB)",
-      "supported": "Compatibles: imágenes, PDF, Word, Excel, CSV, archivos CAD (AutoCAD, SolidWorks, Inventor, STEP, IGES, STL), archivos comprimidos — máx. 20 MB",
-      "errorSize": "El tamaño del archivo debe ser inferior a 20 MB",
+      "upload": "Haz clic para subir un archivo (máx. 4 MB en total)",
+      "supported": "Compatibles: imágenes, PDF, Word (.docx), Excel (.xlsx), archivos CAD (DXF, DWG, STEP, STL), ZIP — máx. 4 MB en total",
+      "errorSize": "El archivo supera los 4 MB. Para archivos más grandes, envíalo por WhatsApp o a info@msaddi.com.",
       "errorType": "Tipo de archivo no compatible. Sube imágenes, PDF, documentos, archivos CAD o archivos comprimidos.",
       "errorTooMany": "Máximo de 10 archivos.",
-      "errorTotalSize": "El tamaño total de los archivos supera los 40 MB.",
+      "errorTotalSize": "El tamaño total supera los 4 MB. Para archivos más grandes, envíalos por WhatsApp o a info@msaddi.com.",
       "addMore": "Añadir más archivos",
       "remove": "Eliminar archivo"
     }

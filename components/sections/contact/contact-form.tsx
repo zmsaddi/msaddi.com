@@ -16,12 +16,13 @@ import { Card } from "@/components/ui/card";
 
 // Shared field styling for the redesign — hairline border, steel focus ring.
 const inputClass =
-  "w-full rounded-[8px] border border-line-2 bg-card px-4 py-3 text-ink placeholder:text-ink-3 transition-colors focus:border-steel focus:outline-none focus:ring-2 focus:ring-steel/25";
+  "w-full rounded-[8px] border border-line-2 bg-card px-4 py-3 text-ink placeholder:text-ink-3 transition-colors focus:border-steel focus:outline-none focus:ring-2 focus:ring-steel/25 aria-[invalid=true]:border-red-600 aria-[invalid=true]:focus:border-red-600 aria-[invalid=true]:focus:ring-red-600/20";
 const labelClass = "mb-2 block text-sm font-bold text-ink";
 const fieldErrorClass = "mt-1 text-sm text-red-600";
 
-const MAX_FILE_SIZE = 20 * 1024 * 1024; // 20 MB per file
-const MAX_TOTAL_SIZE = 40 * 1024 * 1024; // 40 MB across all files
+// Aligned with Vercel Serverless Function's ~4.5 MB request body ceiling.
+const MAX_FILE_SIZE = 4 * 1024 * 1024; // 4 MB per file
+const MAX_TOTAL_SIZE = 4 * 1024 * 1024; // 4 MB across all files
 const MAX_FILES = 10;
 
 type FormData = {
@@ -208,7 +209,7 @@ function ContactFormContent() {
 
   return (
     <Card className="p-8">
-      <h3 className="mb-2 text-2xl font-bold text-ink">{t("title")}</h3>
+      <h2 className="mb-2 text-2xl font-bold text-ink">{t("title")}</h2>
       <p className="mb-6 leading-relaxed text-ink-2">{t("subtitle")}</p>
 
       <form onSubmit={handleSubmit(onSubmit)} className="space-y-6">

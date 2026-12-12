@@ -80,10 +80,10 @@
     "note": "Nota (opcional)",
     "notePlaceholder": "Material, espessura, quantidade…",
     "uploadTitle": "Carregar ficheiros de desenho",
-    "uploadHint": "Clique para escolher um ou mais · até 20 MB cada",
+    "uploadHint": "Clique para escolher um ou mais · até 4 MB no total",
     "addMore": "Adicionar mais ficheiros",
     "tooManyFiles": "Máximo de 10 ficheiros.",
-    "totalTooLarge": "O tamanho total dos ficheiros excede 40 MB.",
+    "totalTooLarge": "O tamanho total excede 4 MB. Para ficheiros maiores, envie por WhatsApp ou para info@msaddi.com.",
     "supported": "Suportados: DXF · DWG · STEP · STL · PDF",
     "disclaimer": "Os preços apresentados no site são estimativas indicativas — para um orçamento oficial vinculativo (válido por 72 horas), contacte-nos. A cotação instantânea online chegará em breve.",
     "submit": "Enviar-nos o pedido",
@@ -93,7 +93,7 @@
     "errorTitle": "Não foi possível enviar",
     "errorDesc": "Por favor, tente novamente ou contacte-nos diretamente.",
     "fileRequired": "Por favor, anexe o ficheiro do seu desenho.",
-    "fileTooLarge": "O ficheiro excede 20 MB.",
+    "fileTooLarge": "O ficheiro excede 4 MB. Para ficheiros maiores, envie por WhatsApp ou para info@msaddi.com.",
     "fileType": "Formato não suportado. Use DXF, DWG, STEP, STL ou PDF."
   }
 }

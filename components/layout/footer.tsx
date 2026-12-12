@@ -42,7 +42,7 @@ export function Footer() {
 
           {/* Quick Links */}
           <div>
-            <h3 className="mb-6 text-lg font-bold text-ink">{t("quickLinks")}</h3>
+            <h2 className="mb-6 text-lg font-bold text-ink">{t("quickLinks")}</h2>
             <ul className="space-y-3">
               {quickLinks.map((link) => (
                 <li key={link.href}>
@@ -59,7 +59,7 @@ export function Footer() {
 
           {/* Contact Info */}
           <div>
-            <h3 className="mb-6 text-lg font-bold text-ink">{t("contactInfo")}</h3>
+            <h2 className="mb-6 text-lg font-bold text-ink">{t("contactInfo")}</h2>
             <ul className="space-y-4">
               <li className="flex items-center gap-3">
                 <Mail className="h-5 w-5 flex-shrink-0 text-steel" />
@@ -97,7 +97,7 @@ export function Footer() {
 
           {/* Business Hours */}
           <div>
-            <h3 className="mb-6 text-lg font-bold text-ink">{t("businessHours")}</h3>
+            <h2 className="mb-6 text-lg font-bold text-ink">{t("businessHours")}</h2>
             <div className="flex gap-3">
               <Clock className="mt-0.5 h-5 w-5 flex-shrink-0 text-steel" />
               <dl className="space-y-3 text-sm">

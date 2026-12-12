@@ -50,7 +50,7 @@ export function ContactInfo() {
     <div className="space-y-6">
       {/* Contact info */}
       <Card className="p-8">
-        <h3 className="mb-6 text-xl font-bold text-ink">{t("title")}</h3>
+        <h2 className="mb-6 text-xl font-bold text-ink">{t("title")}</h2>
         <div className="space-y-2">
           {contactItems.map((item) => {
             const Icon = item.icon;
@@ -91,7 +91,7 @@ export function ContactInfo() {
           <span className="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-[8px] bg-steel-soft">
             <Clock className="h-5 w-5 text-steel" />
           </span>
-          <h3 className="text-lg font-bold text-ink">{tHours("title")}</h3>
+          <h2 className="text-lg font-bold text-ink">{tHours("title")}</h2>
         </div>
         <div className="space-y-2">
           <div className="flex justify-between gap-4">
@@ -108,7 +108,7 @@ export function ContactInfo() {
       {/* WhatsApp CTA */}
       <div className="grid-hairline rounded-[10px] bg-steel-dark p-6 text-center text-white">
         <MessageCircle className="mx-auto mb-3 h-10 w-10 text-steel-light" />
-        <h4 className="mb-1 font-bold">{tCommon("label")}</h4>
+        <h2 className="mb-1 text-base font-bold">{tCommon("label")}</h2>
         <p className="mb-4 text-sm text-steel-light">{tCommon("quickResponse")}</p>
         <a
           href={`https://wa.me/963944244604?text=${encodeURIComponent(tCommon("message"))}`}

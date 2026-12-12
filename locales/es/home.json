@@ -80,10 +80,10 @@
     "note": "Nota (opcional)",
     "notePlaceholder": "Material, espesor, cantidad…",
     "uploadTitle": "Sube tus archivos de diseño",
-    "uploadHint": "Haz clic para elegir uno o varios · hasta 20 MB cada uno",
+    "uploadHint": "Haz clic para elegir uno o varios · hasta 4 MB en total",
     "addMore": "Añadir más archivos",
     "tooManyFiles": "Máximo de 10 archivos.",
-    "totalTooLarge": "El tamaño total de los archivos supera los 40 MB.",
+    "totalTooLarge": "El tamaño total supera los 4 MB. Para archivos más grandes, envíalos por WhatsApp o a info@msaddi.com.",
     "supported": "Compatibles: DXF · DWG · STEP · STL · PDF",
     "disclaimer": "Los precios mostrados en el sitio son estimaciones orientativas — para un presupuesto oficial vinculante (válido 72 horas), contáctanos. El cálculo instantáneo en línea llegará pronto.",
     "submit": "Enviarnos la solicitud",
@@ -93,7 +93,7 @@
     "errorTitle": "No se pudo enviar",
     "errorDesc": "Inténtalo de nuevo o contáctanos directamente.",
     "fileRequired": "Adjunta tu archivo de diseño.",
-    "fileTooLarge": "El archivo supera los 20 MB.",
+    "fileTooLarge": "El archivo supera los 4 MB. Para archivos más grandes, envíalo por WhatsApp o a info@msaddi.com.",
     "fileType": "Formato no compatible. Usa DXF, DWG, STEP, STL o PDF."
   }
 }

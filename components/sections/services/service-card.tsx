@@ -67,11 +67,11 @@ export function ServiceCard({ service, index = 0, priority = false }: ServiceCar
 
         {/* Body */}
         <div className="flex flex-1 flex-col p-5 sm:p-6">
-          <h3 className="text-xl font-bold text-ink">
+          <h2 className="text-xl font-bold text-ink">
             <Link href={href} className="transition-colors hover:text-steel">
               {title}
             </Link>
-          </h3>
+          </h2>
           <p className="mb-5 mt-2 text-ink-2 line-clamp-3">{t(service.descKey)}</p>
 
           <div className="mt-auto flex items-center gap-3">

@@ -47,12 +47,12 @@
     },
     "attachment": {
       "label": "Bijlage (optioneel)",
-      "upload": "Klik om een bestand te uploaden (max. 20 MB)",
-      "supported": "Ondersteund: afbeeldingen, PDF, Word, Excel, CSV, CAD-bestanden (AutoCAD, SolidWorks, Inventor, STEP, IGES, STL), archieven — max. 20 MB",
-      "errorSize": "Bestandsgrootte moet kleiner zijn dan 20 MB",
+      "upload": "Klik om een bestand te uploaden (max. 4 MB in totaal)",
+      "supported": "Ondersteund: afbeeldingen, PDF, Word (.docx), Excel (.xlsx), CAD-bestanden (DXF, DWG, STEP, STL), ZIP — max. 4 MB in totaal",
+      "errorSize": "Het bestand overschrijdt 4 MB. Stuur grotere bestanden via WhatsApp of naar info@msaddi.com.",
       "errorType": "Bestandstype niet ondersteund. Upload afbeeldingen, PDF, documenten, CAD-bestanden of gecomprimeerde archieven.",
       "errorTooMany": "Maximaal 10 bestanden.",
-      "errorTotalSize": "Totale bestandsgrootte overschrijdt 40 MB.",
+      "errorTotalSize": "De totale grootte overschrijdt 4 MB. Stuur grotere bestanden via WhatsApp of naar info@msaddi.com.",
       "addMore": "Meer bestanden toevoegen",
       "remove": "Bestand verwijderen"
     }
