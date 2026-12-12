@@ -5,6 +5,13 @@
     "description": "Komplette Metallverarbeitungsdienste in Aleppo: Präzisions-Laserschneiden bis 40mm, CNC-Abkanten, maßgeschneiderte Blechlösungen für industrielle Anwendungen",
     "imageAlt": "MSADDI Laserschneid- und CNC-Dienste - Industriewerkstatt Aleppo Syrien"
   },
+  "chips": {
+    "fiber": "Faserlaser",
+    "cut": "Schneiden",
+    "bend": "Biegen",
+    "weld": "Schweißen",
+    "finish": "Finish"
+  },
   "services": {
     "laserCutting": {
       "title": "Laserschneiddienste",

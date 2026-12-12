@@ -5,6 +5,13 @@
     "description": "Complete metaalbewerkingsdiensten in Aleppo: precisielasersnijden tot 40mm, CNC-kanten, op maat gemaakte plaatwerkoplossingen voor industriële toepassingen",
     "imageAlt": "MSADDI lasersnij- en CNC-diensten - industriële werkplaats Aleppo Syrië"
   },
+  "chips": {
+    "fiber": "Fiber",
+    "cut": "Snijden",
+    "bend": "Zetten",
+    "weld": "Lassen",
+    "finish": "Afwerking"
+  },
   "services": {
     "laserCutting": {
       "title": "Lasersnijdiensten",

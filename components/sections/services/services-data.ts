@@ -4,6 +4,10 @@
 
 export const CONTACT_PHONE = "963944244604";
 
+export type ServiceSpecChip =
+  | { kind: "num"; value: string }
+  | { kind: "label"; key: "fiber" | "cut" | "bend" | "weld" | "finish" };
+
 export type ServiceCardData = {
   id: string;
   slug: string;
@@ -11,8 +15,8 @@ export type ServiceCardData = {
   titleKey: string;
   descKey: string;
   image: string;
-  /** compact, language-neutral technical specs shown as chips */
-  specs: string[];
+  /** technical specs & localized operation chips */
+  specs: ServiceSpecChip[];
 };
 
 export const SERVICES: ServiceCardData[] = [
@@ -22,7 +26,12 @@ export const SERVICES: ServiceCardData[] = [
     titleKey: "laserCutting.title",
     descKey: "laserCutting.description",
     image: "/images/demo/service-laser-cutting-demo.webp",
-    specs: ["40mm", "6000×2500mm", "±0.1mm", "Fiber"],
+    specs: [
+      { kind: "num", value: "40mm" },
+      { kind: "num", value: "6000×2500mm" },
+      { kind: "num", value: "±0.1mm" },
+      { kind: "label", key: "fiber" },
+    ],
   },
   {
     id: "bending",
@@ -30,7 +39,11 @@ export const SERVICES: ServiceCardData[] = [
     titleKey: "bending.title",
     descKey: "bending.description",
     image: "/images/demo/service-cnc-bending-demo.webp",
-    specs: ["135T", "3200mm", "±0.5°"],
+    specs: [
+      { kind: "num", value: "135T" },
+      { kind: "num", value: "3200mm" },
+      { kind: "num", value: "±0.5°" },
+    ],
   },
   {
     id: "flanging",
@@ -38,7 +51,11 @@ export const SERVICES: ServiceCardData[] = [
     titleKey: "flanging.title",
     descKey: "flanging.description",
     image: "/images/demo/service-flanging-dishing-demo.webp",
-    specs: ["Ø2000mm", "1–10mm", "30°–180°"],
+    specs: [
+      { kind: "num", value: "Ø2000mm" },
+      { kind: "num", value: "1–10mm" },
+      { kind: "num", value: "30°–180°" },
+    ],
   },
   {
     id: "custom",
@@ -46,6 +63,11 @@ export const SERVICES: ServiceCardData[] = [
     titleKey: "customFabrication.title",
     descKey: "customFabrication.description",
     image: "/images/demo/service-custom-fabrication-demo.webp",
-    specs: ["Cut", "Bend", "Weld", "Finish"],
+    specs: [
+      { kind: "label", key: "cut" },
+      { kind: "label", key: "bend" },
+      { kind: "label", key: "weld" },
+      { kind: "label", key: "finish" },
+    ],
   },
 ];

@@ -5,6 +5,13 @@
     "description": "Servizi completi di lavorazione metalli ad Aleppo: taglio laser di precisione fino a 40mm, piegatura CNC, soluzioni di lamiera personalizzate per applicazioni industriali",
     "imageAlt": "Servizi di Taglio Laser e CNC MSADDI - Officina Industriale ad Aleppo, Siria"
   },
+  "chips": {
+    "fiber": "Fibra",
+    "cut": "Taglio",
+    "bend": "Piegatura",
+    "weld": "Saldatura",
+    "finish": "Finitura"
+  },
   "services": {
     "laserCutting": {
       "title": "Servizi di Taglio Laser",

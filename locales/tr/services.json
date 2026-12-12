@@ -5,6 +5,13 @@
     "description": "Halep'te komple metal işleme hizmetleri: 40mm'ye kadar hassas lazer kesim, CNC bükme, endüstriyel uygulamalar için özel sac metal çözümleri",
     "imageAlt": "MSADDI Lazer Kesim ve CNC Hizmetleri - Endüstriyel Atölye Halep Suriye"
   },
+  "chips": {
+    "fiber": "Fiber",
+    "cut": "Kesim",
+    "bend": "Büküm",
+    "weld": "Kaynak",
+    "finish": "Yüzey İşlem"
+  },
   "services": {
     "laserCutting": {
       "title": "Lazer Kesim Hizmetleri",

@@ -50,8 +50,50 @@
     "subtitle": "Özel lazer kesim ve sac metal işleme teklifleri alın",
     "button": "Ücretsiz Teklif İste"
   },
+  "how": {
+    "eyebrow": "Nasıl çalışır",
+    "title": "Dosyadan fiyata üç adımda",
+    "subtitle": "Tasarımınızı yükleyin — gerisini sistemimiz halleder.",
+    "step1": {
+      "title": "Dosyanızı yükleyin",
+      "desc": "Parça çiziminizi DXF, DWG, STEP veya STL formatında gönderin."
+    },
+    "step2": {
+      "title": "Sistem yerleşimi ve maliyeti hesaplar",
+      "desc": "Nesting (yerleşim) sistemimiz parçaları levhaya dizerek fire oranını, sac adedini ve maliyeti hesaplar."
+    },
+    "step3": {
+      "title": "Tahmini teklifinizi alın",
+      "desc": "Tahmini fiyatı görürsünüz — onayladığınızda siparişiniz doğrudan bize ulaşır."
+    }
+  },
   "estimate": {
+    "eyebrow": "Hızlı teklif",
     "title": "Teklif İsteyin",
-    "disclaimer": "Sitede gösterilen fiyatlar tahmini tutarlardır — bağlayıcı resmi teklif (72 saat geçerli) için lütfen bizimle iletişime geçin. Anlık çevrimiçi fiyatlandırma yakında."
+    "subtitle": "Tasarım dosyanızı yükleyin, fiyat teklifimizi size iletelim.",
+    "name": "Ad Soyad",
+    "namePlaceholder": "Adınız ve soyadınız",
+    "email": "E-posta",
+    "emailPlaceholder": "ornek@firma.com",
+    "phone": "Telefon",
+    "phonePlaceholder": "Size ulaşabileceğimiz numara",
+    "note": "Not (isteğe bağlı)",
+    "notePlaceholder": "Malzeme, kalınlık, adet…",
+    "uploadTitle": "Tasarım dosyalarını yükleyin",
+    "uploadHint": "Bir veya birden fazla dosya seçmek için tıklayın · dosya başına en fazla 20 MB",
+    "addMore": "Başka dosya ekle",
+    "tooManyFiles": "En fazla 10 dosya yüklenebilir.",
+    "totalTooLarge": "Toplam dosya boyutu 40 MB sınırını aşıyor.",
+    "supported": "Desteklenen formatlar: DXF · DWG · STEP · STL · PDF",
+    "disclaimer": "Sitede gösterilen fiyatlar tahmini tutarlardır — bağlayıcı resmi teklif (72 saat geçerli) için lütfen bizimle iletişime geçin. Anlık çevrimiçi fiyatlandırma yakında.",
+    "submit": "Talebi bize gönderin",
+    "sending": "Gönderiliyor…",
+    "successTitle": "Talebiniz bize ulaştı",
+    "successDesc": "Fiyat teklifimiz en kısa sürede e-posta adresinize iletilecektir.",
+    "errorTitle": "Gönderilemedi",
+    "errorDesc": "Lütfen tekrar deneyin veya doğrudan bizimle iletişime geçin.",
+    "fileRequired": "Lütfen tasarım dosyanızı ekleyin.",
+    "fileTooLarge": "Dosya boyutu 20 MB sınırını aşıyor.",
+    "fileType": "Desteklenmeyen format. Lütfen DXF, DWG, STEP, STL veya PDF kullanın."
   }
 }

@@ -5,6 +5,13 @@
     "description": "Services complets de fabrication métallique à Alep : découpe laser de précision jusqu'à 40mm, pliage CNC, solutions de tôlerie sur mesure pour applications industrielles",
     "imageAlt": "Services de découpe laser et CNC MSADDI - Atelier industriel à Alep, Syrie"
   },
+  "chips": {
+    "fiber": "Fibre",
+    "cut": "Découpe",
+    "bend": "Pliage",
+    "weld": "Soudage",
+    "finish": "Finition"
+  },
   "services": {
     "laserCutting": {
       "title": "Services de Découpe Laser",
@@ -42,7 +49,7 @@
       ]
     },
     "flanging": {
-      "title": "Services de Bordage et Emboutissage",
+      "title": "Services de Bordage et Bombage",
       "description": "Formage métallique industriel pour réservoirs, appareils à pression et fabrication d'équipements lourds en Syrie",
       "applications": [
         "Fabrication de fonds de réservoir pour le pétrole et le gaz",

@@ -2,7 +2,7 @@
 
 import { useTranslations } from "next-intl";
 import { motion } from "@/components/ui/motion";
-import { Award, Lightbulb, Shield } from "lucide-react";
+import { Award, Lightbulb, Shield, HardHat } from "lucide-react";
 import { Card } from "@/components/ui/card";
 
 export function ValuesSection() {
@@ -12,6 +12,7 @@ export function ValuesSection() {
     { icon: Award, title: t("items.quality.title"), description: t("items.quality.description") },
     { icon: Lightbulb, title: t("items.innovation.title"), description: t("items.innovation.description") },
     { icon: Shield, title: t("items.integrity.title"), description: t("items.integrity.description") },
+    { icon: HardHat, title: t("items.safety.title"), description: t("items.safety.description") },
   ];
 
   return (
@@ -26,7 +27,7 @@ export function ValuesSection() {
           {t("title")}
         </motion.h2>
 
-        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {values.map((value, index) => {
             const Icon = value.icon;
             return (

@@ -27,7 +27,9 @@
     "businessHours": "Çalışma Saatleri",
     "workDays": "Cumartesi - Perşembe",
     "friday": "Cuma",
-    "closed": "Kapalı"
+    "closed": "Kapalı",
+    "copyright": "MSADDI.EST — Tüm hakları saklıdır",
+    "developer": "Tasarım ve geliştirme: Imprexus.es"
   },
   "buttons": {
     "learnMore": "Daha Fazla Bilgi",
@@ -53,7 +55,7 @@
     "quickQuote": "Anında teklif ve destek alın",
     "chatNow": "Sohbeti Başlat",
     "quickResponse": "Hızlı yanıt garantili",
-    "message": "Merhaba, metal fabrikasyon hizmetlerinizle ilgileniyorum."
+    "message": "Merhaba, sac metal imalat ve lazer kesim hizmetleriniz hakkında bilgi almak istiyorum."
   },
   "theme": {
     "lightMode": "Aydınlık Mod",
@@ -70,7 +72,7 @@
     "easyAccess": "Kolay Erişim",
     "alShaqeef": "Al-Shaqeef Bölgesi",
     "address": "Al-Shaqeef Sanayi Bölgesi, Halep, Suriye",
-    "companyName": "MSADDI.EST Metal Fabrikasyon"
+    "companyName": "MSADDI.EST Sac Metal İmalatı"
   },
   "accessibility": {
     "contactWhatsApp": "WhatsApp ile iletişim",

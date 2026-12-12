@@ -34,7 +34,13 @@ const NAMES = [
 const load = (loc, name) => JSON.parse(readFileSync(join(ROOT, loc, name + '.json'), 'utf8'));
 const kind = (v) => (Array.isArray(v) ? 'array' : v && typeof v === 'object' ? 'object' : 'leaf');
 
-function check(en, loc, path, orphans, collisions) {
+function check(en, loc, path, orphans, collisions, missing) {
+  for (const k of Object.keys(en)) {
+    const p = path ? `${path}.${k}` : k;
+    if (!(loc && typeof loc === 'object' && !Array.isArray(loc) && k in loc)) {
+      missing.push(p);
+    }
+  }
   for (const k of Object.keys(loc)) {
     const p = path ? `${path}.${k}` : k;
     if (!(en && typeof en === 'object' && !Array.isArray(en) && k in en)) {
@@ -44,7 +50,7 @@ function check(en, loc, path, orphans, collisions) {
     if (kind(en[k]) !== kind(loc[k])) {
       collisions.push(`${p}: en=${kind(en[k])} locale=${kind(loc[k])}`);
     } else if (kind(en[k]) === 'object') {
-      check(en[k], loc[k], p, orphans, collisions);
+      check(en[k], loc[k], p, orphans, collisions, missing);
     }
   }
 }
@@ -63,11 +69,13 @@ for (const loc of locales) {
     }
     const orphans = [];
     const collisions = [];
-    check(en, load(loc, name), '', orphans, collisions);
-    if (orphans.length || collisions.length) {
-      violations += orphans.length + collisions.length;
+    const missing = [];
+    check(en, load(loc, name), '', orphans, collisions, missing);
+    if (orphans.length || collisions.length || missing.length) {
+      violations += orphans.length + collisions.length + missing.length;
       console.error(`\n✖ ${loc}/${name}.json`);
       orphans.forEach((o) => console.error(`    orphan key (absent from en): ${o}`));
+      missing.forEach((m) => console.error(`    missing key (present in en): ${m}`));
       collisions.forEach((c) => console.error(`    shape collision: ${c}`));
     }
   }

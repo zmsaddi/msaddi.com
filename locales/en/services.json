@@ -5,6 +5,13 @@
     "description": "Complete metal fabrication services in Aleppo: precision laser cutting up to 40mm, CNC bending, custom sheet metal solutions for industrial applications",
     "imageAlt": "MSADDI Laser Cutting and CNC Services - Industrial Workshop Aleppo Syria"
   },
+  "chips": {
+    "fiber": "Fiber",
+    "cut": "Cut",
+    "bend": "Bend",
+    "weld": "Weld",
+    "finish": "Finish"
+  },
   "services": {
     "laserCutting": {
       "title": "Laser Cutting Services",

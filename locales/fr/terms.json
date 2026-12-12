@@ -15,7 +15,7 @@
       "items": {
         "laser": "Découpe laser jusqu'à 40mm d'épaisseur",
         "bending": "Pliage CNC d'une capacité de 135T/3200mm",
-        "flanging": "Services de bordage et emboutissage",
+        "flanging": "Services de bordage et bombage",
         "custom": "Solutions de fabrication métallique sur mesure"
       }
     },

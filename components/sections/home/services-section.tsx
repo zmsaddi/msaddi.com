@@ -14,6 +14,7 @@ import { cn } from "@/lib/utils";
 export function ServicesSection() {
   const t = useTranslations("home.services");
   const tSvc = useTranslations("services.services");
+  const tChips = useTranslations("services.chips");
   const locale = useLocale();
   const isRTL = locale === "ar";
 
@@ -48,14 +49,20 @@ export function ServicesSection() {
                       {tSvc(service.descKey)}
                     </p>
                     <div className="mt-4 flex flex-wrap gap-2">
-                      {service.specs.map((spec) => (
-                        <span
-                          key={spec}
-                          className="num rounded border border-line bg-steel-soft px-2 py-1 text-xs text-steel"
-                        >
-                          {spec}
-                        </span>
-                      ))}
+                      {service.specs.map((spec) => {
+                        const text = spec.kind === "num" ? spec.value : tChips(spec.key);
+                        return (
+                          <span
+                            key={spec.kind === "num" ? spec.value : spec.key}
+                            className={cn(
+                              "rounded border border-line bg-steel-soft px-2 py-1 text-xs font-semibold text-steel",
+                              spec.kind === "num" && "num",
+                            )}
+                          >
+                            {text}
+                          </span>
+                        );
+                      })}
                     </div>
                   </div>
                 </Card>

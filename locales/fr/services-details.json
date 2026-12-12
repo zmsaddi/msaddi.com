@@ -277,24 +277,24 @@
   },
   "flangingDishing": {
     "meta": {
-      "title": "Services de Bordage et Emboutissage - MSADDI | MSADDI.EST",
-      "description": "Services professionnels de bordage et emboutissage pour métaux. Formage de bords précis et mise en forme des métaux à Alep, Syrie."
+      "title": "Services de Bordage et Bombage - MSADDI | MSADDI.EST",
+      "description": "Services professionnels de bordage et bombage pour métaux. Formage de bords précis et fonds bombés à Alep, Syrie."
     },
     "hero": {
-      "title": "Bordage et Emboutissage",
-      "subtitle": "Formage professionnel des bords métalliques",
-      "description": "Nous fournissons des services spécialisés de bordage et d'emboutissage pour le formage et le pliage précis des bords métalliques avec une grande exactitude"
+      "title": "Bordage et Bombage",
+      "subtitle": "Formage professionnel des fonds et bords métalliques",
+      "description": "Nous fournissons des services spécialisés de bordage et de bombage pour le formage précis des fonds de réservoirs et bords métalliques avec une grande exactitude"
     },
     "features": {
-      "title": "Caractéristiques du service de bordage et emboutissage",
+      "title": "Caractéristiques du service de bordage et bombage",
       "items": {
         "flanging": {
           "title": "Bordage précis",
           "description": "Formage et pliage des bords métalliques selon des angles spécifiés"
         },
         "dishing": {
-          "title": "Emboutissage expert",
-          "description": "Création de courbures circulaires et concaves"
+          "title": "Bombage expert",
+          "description": "Création de fonds bombés et de courbures concaves régulières"
         },
         "quality": {
           "title": "Haute qualité",
@@ -340,7 +340,7 @@
           "description": "Évaluation de la géométrie de la pièce et des exigences en matériaux"
         },
         "dishing": {
-          "title": "Opération d'emboutissage",
+          "title": "Opération de bombage",
           "description": "Formage de la forme bombée ou concave à l'aide d'une presse hydraulique"
         },
         "flanging": {
@@ -376,30 +376,30 @@
     },
     "gallery": {
       "title": "Galerie de projets",
-      "imageAlt": "Échantillons de travaux de bordage et emboutissage - MSADDI"
+      "imageAlt": "Échantillons de travaux de bordage et bombage - MSADDI"
     },
     "cta": {
-      "title": "Besoin de services de bordage et emboutissage ?",
+      "title": "Besoin de services de bordage et bombage ?",
       "description": "Obtenez un devis gratuit pour votre projet",
       "button": "Demander un devis"
     },
     "faq": {
-      "title": "Bordage et emboutissage — Foire aux questions",
+      "title": "Bordage et bombage — Foire aux questions",
       "items": [
         {
-          "q": "Quelles dimensions pouvez-vous border et emboutir ?",
-          "a": "Nous bordons et emboutissons des fonds jusqu'à 2000 mm de diamètre, dans une épaisseur de matériau de 1–10 mm, avec des angles de formage de 30° à 180°."
+          "q": "Quelles dimensions pouvez-vous border et bomber ?",
+          "a": "Nous bordons et bombons des fonds jusqu'à 2000 mm de diamètre, dans une épaisseur de matériau de 1–10 mm, avec des angles de formage de 30° à 180°."
         },
         {
-          "q": "Quels matériaux pouvez-vous border et emboutir ?",
+          "q": "Quels matériaux pouvez-vous border et bomber ?",
           "a": "Acier, acier inoxydable, aluminium et cuivre."
         },
         {
-          "q": "À quoi sert le bordage et l'emboutissage ?",
-          "a": "Ils forment des fonds emboutis et des fonds bordés pour les réservoirs, les appareils à pression, les chaudières et fabrications similaires."
+          "q": "À quoi servent le bordage et le bombage ?",
+          "a": "Ils forment des fonds bombés et des fonds bordés pour les réservoirs, les appareils à pression, les chaudières et fabrications similaires."
         },
         {
-          "q": "Où fournissez-vous les services de bordage et emboutissage ?",
+          "q": "Où fournissez-vous les services de bordage et bombage ?",
           "a": "Nous les réalisons dans notre atelier d'Alep et nous vous servons où que vous soyez. Contactez-nous via WhatsApp, par téléphone (+963 944 244 604) ou par email (info@msaddi.com)."
         }
       ]
@@ -555,7 +555,7 @@
       "items": [
         {
           "q": "Que comprend votre fabrication métallique sur mesure ?",
-          "a": "Une fabrication de tôlerie de bout en bout : découpe laser, pliage CNC, bordage et emboutissage, soudage, assemblage et finition — réalisée d'après vos plans."
+          "a": "Une fabrication de tôlerie de bout en bout : découpe laser, pliage CNC, bordage et bombage, soudage, assemblage et finition — réalisée d'après vos plans."
         },
         {
           "q": "Pouvez-vous fabriquer des pièces à partir de mes propres plans ?",

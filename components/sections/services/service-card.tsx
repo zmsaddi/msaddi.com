@@ -18,6 +18,7 @@ interface ServiceCardProps {
 
 export function ServiceCard({ service, index = 0, priority = false }: ServiceCardProps) {
   const t = useTranslations("services.services");
+  const tChips = useTranslations("services.chips");
   const tCta = useTranslations("services");
   const tCommon = useTranslations("common");
   const tWhats = useTranslations("common.whatsapp");
@@ -46,15 +47,21 @@ export function ServiceCard({ service, index = 0, priority = false }: ServiceCar
             sizes="(max-width: 640px) 100vw, 50vw"
             className="object-cover transition-transform duration-500 group-hover:scale-105"
           />
-          <div className="absolute inset-x-3 bottom-3 flex flex-wrap gap-1.5">
-            {service.specs.map((spec) => (
-              <span
-                key={spec}
-                className="num rounded bg-white/90 px-2 py-1 text-[11px] font-semibold text-ink backdrop-blur-sm"
-              >
-                {spec}
-              </span>
-            ))}
+          <div className="absolute inset-x-3 top-3 flex flex-wrap gap-1.5">
+            {service.specs.map((spec) => {
+              const text = spec.kind === "num" ? spec.value : tChips(spec.key);
+              return (
+                <span
+                  key={spec.kind === "num" ? spec.value : spec.key}
+                  className={cn(
+                    "rounded bg-white/90 px-2 py-1 text-[11px] font-semibold text-ink backdrop-blur-sm",
+                    spec.kind === "num" && "num",
+                  )}
+                >
+                  {text}
+                </span>
+              );
+            })}
           </div>
         </Link>
 

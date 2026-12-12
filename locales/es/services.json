@@ -5,6 +5,13 @@
     "description": "Servicios completos de fabricación de metal en Alepo: corte láser de precisión hasta 40mm, plegado CNC y soluciones de chapa a medida para aplicaciones industriales",
     "imageAlt": "Servicios de corte láser y CNC MSADDI - Taller industrial en Alepo, Siria"
   },
+  "chips": {
+    "fiber": "Fibra",
+    "cut": "Corte",
+    "bend": "Plegado",
+    "weld": "Soldadura",
+    "finish": "Acabado"
+  },
   "services": {
     "laserCutting": {
       "title": "Servicios de Corte Láser",
